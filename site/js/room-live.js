@@ -478,7 +478,11 @@ export function MessagePart({ node, self, marks = false, wishes, mine }) {
 // --- Affichage des messages (client texte et overlay) ---------------------------------------
 // `lieux` : lieu où un objet envoyé a été trouvé ; `heure` : heure de chaque message ; `resumes` : un objet sans
 // importance envoyé (ou un indice sur un tel objet) tient en une ligne courte, et ceux qui arrivent à la suite s'y cumulent.
-export const MESSAGE_OPTIONS = { lieux: true, heure: false, resumes: false };
+// `console` : messages du serveur sur les clients (voir CONSOLE_EVENTS ; client texte seulement, l'overlay ne les reçoit pas).
+export const MESSAGE_OPTIONS = { lieux: true, heure: false, resumes: false, console: true };
+// Événements d'archipelago.js des messages de console : un client rejoint la partie (« … tracking/playing … has
+// joined »), la quitte, change de tags, et le tutoriel envoyé à la connexion.
+const CONSOLE_EVENTS = ["connected", "disconnected", "tagsUpdated", "tutorial"];
 
 const isHintLine = (nodes) => String(nodes[0]?.text || "").startsWith("[Hint]");
 
@@ -521,6 +525,7 @@ export function displayLines(lines, options, wishes) {
   const out = [];
   for (const line of lines) {
     if (line.info) { out.push(line); continue; }
+    if (line.console && !options.console) continue;
     const wish = wishHit(wishes, line.nodes);
     const kind = options.resumes && !wish && fillerKind(line.nodes);
     if (kind) {
@@ -553,6 +558,7 @@ function MessageOptions({ options, onChange }) {
     ${box("lieux", "Lieu des objets envoyés")}
     ${box("heure", "Heure des messages")}
     ${box("resumes", "Résumer les objets sans importance")}
+    ${box("console", "Messages de console (connexions, tracking, tags)")}
   </div>`;
 }
 
@@ -589,7 +595,10 @@ export function TextClient({ room, status, mine, wishlists, tracker }) {
       const fresh = await apRoomStatus(room.code, room.ap_room_url);
       if (!fresh.port) throw new Error("Le serveur de la partie ne répond pas encore : réessayez dans quelques secondes.");
       const next = new Client();
-      next.messages.on("message", (text, nodes) => push({ nodes }));
+      // Messages de console (arrivées, départs, tags, tutoriel) : leur événement passe juste avant « message ».
+      let fromConsole = false;
+      for (const event of CONSOLE_EVENTS) next.messages.on(event, () => { fromConsole = true; });
+      next.messages.on("message", (text, nodes) => { push({ nodes, console: fromConsole }); fromConsole = false; });
       next.socket.on("disconnected", () => { if (client.current === next) setState("closed"); });
       client.current = next;
       push({ info: `Connexion à ${fresh.host}:${fresh.port} en tant que ${slot}…` });

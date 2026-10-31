@@ -203,7 +203,7 @@ leur nom dans la partie, qui sert à retrouver leurs fichiers.
    envoyés par vos joueurs (et le joueur connecté) y sont surlignés, sauf les objets sans importance, et un aperçu
    épuré de l'inventaire du joueur choisi (progression, utiles, pièges, indices à trouver, inventaire de départ
    replié) s'affiche à côté. Des cases (gardées dans le navigateur) masquent le lieu des objets envoyés, ajoutent
-   l'heure des messages, ou résument les objets sans importance (envoyés, ou indiqués par un indice) en une ligne qui cumule ceux qui se suivent
+   l'heure des messages, masquent les messages de console (connexions, tracking, tags, tutoriel), ou résument les objets sans importance (envoyés, ou indiqués par un indice) en une ligne qui cumule ceux qui se suivent
    (`displayLines`, commun avec l'overlay). Les **indices** de chaque joueur (API du tracker : objet, lieu, monde où il se trouve,
    pour qui, trouvé ou non, priorité choisie) sont aussi listés avec ses objets reçus dans « Progression » (une case masque ceux sur des objets sans importance).
    Chaque joueur remplit aussi sa **wishlist** (onglet « Wishlist ») parmi les objets de son jeu : en rouge tant
