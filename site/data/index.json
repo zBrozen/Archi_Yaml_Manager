@@ -1,6 +1,6 @@
 {
  "ap_version": "0.6.8",
- "generated_at": "2026-11-27T14:50:22+00:00",
+ "generated_at": "2026-11-28T14:00:40+00:00",
  "games": [
   {
    "game": "'Weird Al' Yankovic Discography",
@@ -2630,7 +2630,7 @@
    "file": "games/dragon-quest-iii-hd-2d-remake.json",
    "source": "custom",
    "apworld": "dq3.apworld",
-   "world_version": "0.5.1",
+   "world_version": "0.6.0",
    "guides": "guides/dragon-quest-iii-hd-2d-remake.json",
    "sheet": {
     "game": "Dragon Quest III HD-2D Remake",
@@ -4492,7 +4492,7 @@
    "file": "games/kingdom-hearts-dream-drop-distance.json",
    "source": "custom",
    "apworld": "khddd.apworld",
-   "world_version": null,
+   "world_version": "0.0.7",
    "guides": "guides/kingdom-hearts-dream-drop-distance.json",
    "sheet": {
     "game": "Kingdom Hearts Dream Drop Distance",
@@ -5683,6 +5683,18 @@
    }
   },
   {
+   "game": "MONOMOON",
+   "file": "games/monomoon.json",
+   "source": "custom",
+   "apworld": "monomoon.apworld",
+   "world_version": "0.1.2",
+   "guides": "guides/monomoon.json",
+   "sheet": {
+    "game": "MONOMOON",
+    "stability": "Unstable"
+   }
+  },
+  {
    "game": "Monster Hunter Freedom Unite",
    "file": "games/monster-hunter-freedom-unite.json",
    "source": "custom",
@@ -5894,7 +5906,7 @@
    "guides": "guides/nicktoons-battle-for-volcano-island.json",
    "sheet": {
     "game": "Nicktoons: Battle for Volcano Island",
-    "stability": "Stable",
+    "stability": "Unstable",
     "platform": "GBA"
    }
   },
@@ -5903,7 +5915,7 @@
    "file": "games/nine-sols.json",
    "source": "custom",
    "apworld": "nine_sols.apworld",
-   "world_version": "0.7.1",
+   "world_version": "0.7.2",
    "guides": "guides/nine-sols.json",
    "sheet": {
     "game": "Nine Sols",
@@ -6371,7 +6383,7 @@
    "file": "games/paper-mario.json",
    "source": "custom",
    "apworld": "papermario.apworld",
-   "world_version": "0.6.10",
+   "world_version": "0.7.0",
    "guides": "guides/paper-mario.json",
    "sheet": {
     "game": "Paper Mario 64",
@@ -6792,8 +6804,9 @@
    "world_version": "0.2.0",
    "guides": "guides/pokemon-heartgold.json",
    "sheet": {
-    "game": "Pokémon HeartGold & SoulSilver (Singe)",
-    "stability": "Unstable"
+    "game": "Pokémon HeartGold and SoulSilver (Singe's Version)",
+    "platform": "DS",
+    "list": "index"
    }
   },
   {
@@ -8460,7 +8473,7 @@
    "file": "games/spirit-island.json",
    "source": "custom",
    "apworld": "spirit_island.apworld",
-   "world_version": "0.1.5",
+   "world_version": "0.1.6",
    "guides": "guides/spirit-island.json",
    "sheet": {
     "game": "Spirit Island",
@@ -9104,7 +9117,7 @@
    "file": "games/team-fortress-2-mann-vs-machine.json",
    "source": "custom",
    "apworld": "tf2_mvm.apworld",
-   "world_version": "1.18.10",
+   "world_version": "1.18.11",
    "guides": "guides/team-fortress-2-mann-vs-machine.json",
    "sheet": {
     "game": "Team Fortress 2 (Mann vs Machine)",
@@ -9274,9 +9287,9 @@
    "guides": "guides/the-henry-stickmin-collection.json",
    "sheet": {
     "game": "The Henry Stickmin Collection",
-    "stability": "Unstable",
     "playable": "unofficial",
-    "platform": "PC"
+    "platform": "PC",
+    "list": "index"
    }
   },
   {
@@ -9521,7 +9534,7 @@
    "file": "games/timesplitters-2.json",
    "source": "custom",
    "apworld": "timesplitters_2.apworld",
-   "world_version": "1.2.1",
+   "world_version": "1.3.0",
    "guides": "guides/timesplitters-2.json",
    "sheet": {
     "game": "Timesplitters 2 (CaptPurpleHeart)",
@@ -9533,7 +9546,7 @@
    "file": "games/timesplitters-future-perfect.json",
    "source": "custom",
    "apworld": "timesplitters_future_perfect.apworld",
-   "world_version": "1.5.0",
+   "world_version": "1.6.0",
    "guides": "guides/timesplitters-future-perfect.json",
    "sheet": {
     "game": "TimeSplitters: Future Perfect (CaptPurpleHeart)",
@@ -9817,8 +9830,8 @@
    "guides": "guides/twiddly-gems.json",
    "sheet": {
     "game": "Twiddly Gems",
-    "platform": "Web",
-    "list": "index"
+    "stability": "Unstable",
+    "platform": "Web"
    }
   },
   {
@@ -11035,7 +11048,7 @@
   "pokemon_hgss": "worlds.Files.ImproperlyConfiguredAutoPatchError: Two auto patch containers are using the same file extension: <class 'worlds.pokemon_hgss.rom.PokemonHeartgoldPatch'>, <class 'output_patch.HeartGoldProcedurePatch'>",
   "pokemon_xy": "ModuleNotFoundError: No module named 'worlds.pokemon_xy'",
   "postal2": "AssertionError: Choice option 'random' cannot be manually assigned.",
-  "Salt and Sanctuary": "Did not load /tmp/tmp5pdt6__i/tmprec72w3n/custom_worlds/salt_and_sanctuary.apworld as its maximum core version Version(major=0, minor=6, build=6) is lower than current core version Version(major=0, minor=6, build=8).",
+  "Salt and Sanctuary": "Did not load /tmp/tmpdzznahbk/tmp2i407wiz/custom_worlds/salt_and_sanctuary.apworld as its maximum core version Version(major=0, minor=6, build=6) is lower than current core version Version(major=0, minor=6, build=8).",
   "scooby_doo_unmasked": "AssertionError: Choice option 'random' cannot be manually assigned.",
   "shapez_2": "TypeError: unsupported operand type(s) for +: 'NoneType' and 'str'",
   "smash64": "AssertionError: Choice option 'random' cannot be manually assigned.",

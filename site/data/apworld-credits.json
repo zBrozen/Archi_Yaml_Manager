@@ -4489,7 +4489,7 @@
  },
  {
   "game": "Dragon Quest III HD-2D Remake",
-  "version": "0.5.1",
+  "version": "0.6.0",
   "authors": [
    "ZigzagAwaka"
   ],
@@ -4503,8 +4503,8 @@
    "stability": "Stable",
    "platform": "PC"
   },
-  "download": "https://github.com/ZigzagAwaka/DQ3AP/releases/download/v0.5.1/dq3.apworld",
-  "release": "https://github.com/ZigzagAwaka/DQ3AP/releases/tag/v0.5.1",
+  "download": "https://github.com/ZigzagAwaka/DQ3AP/releases/download/v0.6.0/dq3.apworld",
+  "release": "https://github.com/ZigzagAwaka/DQ3AP/releases/tag/v0.6.0",
   "links": [
    "https://github.com/ZigzagAwaka/DQ3AP/releases/latest"
   ]
@@ -7812,8 +7812,10 @@
  },
  {
   "game": "Kingdom Hearts Dream Drop Distance",
-  "version": null,
-  "authors": [],
+  "version": "0.0.7",
+  "authors": [
+   "LuxMake"
+  ],
   "file": "khddd.apworld",
   "source": "https://github.com/LuxMake/Archipelago-KHDDD",
   "license": "MIT",
@@ -7828,8 +7830,8 @@
    "game": "Kingdom Hearts Dream Drop Distance",
    "stability": "Unstable"
   },
-  "download": "https://github.com/LuxMake/Archipelago-KHDDD/releases/download/0.0.6/khddd.apworld",
-  "release": "https://github.com/LuxMake/Archipelago-KHDDD/releases/tag/0.0.6",
+  "download": "https://github.com/LuxMake/Archipelago-KHDDD/releases/download/0.0.7/khddd.apworld",
+  "release": "https://github.com/LuxMake/Archipelago-KHDDD/releases/tag/0.0.7",
   "links": [
    "https://github.com/LuxMake/Archipelago-KHDDD/releases/latest"
   ]
@@ -9867,6 +9869,32 @@
   ]
  },
  {
+  "game": "MONOMOON",
+  "version": "0.1.2",
+  "authors": [
+   "chickentuna"
+  ],
+  "file": "monomoon.apworld",
+  "source": "https://github.com/chickentuna/MonomoonApworld",
+  "license": "MIT",
+  "license_url": "https://github.com/chickentuna/MonomoonApworld/blob/HEAD/LICENSE",
+  "copyright": [
+   "Copyright (c) 2017 LLCoolDave",
+   "Copyright (c) 2025 Berserker66",
+   "Copyright (c) 2022 CaitSith2",
+   "Copyright (c) 2021 LegendaryLinux"
+  ],
+  "sheet": {
+   "game": "MONOMOON",
+   "stability": "Unstable"
+  },
+  "download": "https://github.com/chickentuna/MonomoonApworld/releases/download/v0.1.2/monomoon.apworld",
+  "release": "https://github.com/chickentuna/MonomoonApworld/releases/tag/v0.1.2",
+  "links": [
+   "https://github.com/chickentuna/MonomoonApworld/releases/latest"
+  ]
+ },
+ {
   "game": "Monster Hunter Freedom Unite",
   "version": "0.0.3",
   "authors": [
@@ -10280,7 +10308,7 @@
   "copyright": [],
   "sheet": {
    "game": "Nicktoons: Battle for Volcano Island",
-   "stability": "Stable",
+   "stability": "Unstable",
    "platform": "GBA"
   },
   "download": "https://github.com/dylpill999/Nicktoons-BFVI-GBA-AP/releases/download/Archipelago/nicktoons_bfvi.apworld",
@@ -10291,7 +10319,7 @@
  },
  {
   "game": "Nine Sols",
-  "version": "0.7.1",
+  "version": "0.7.2",
   "authors": [],
   "file": "nine_sols.apworld",
   "source": "https://github.com/Ixrec/NineSolsArchipelagoRandomizer",
@@ -10306,8 +10334,8 @@
    "pr_status": "Not PRing",
    "platform": "PC"
   },
-  "download": "https://github.com/IxrecsRandomizers/NineSolsArchipelagoRandomizer/releases/download/0.7.1/nine_sols.apworld",
-  "release": "https://github.com/IxrecsRandomizers/NineSolsArchipelagoRandomizer/releases/tag/0.7.1",
+  "download": "https://github.com/IxrecsRandomizers/NineSolsArchipelagoRandomizer/releases/download/0.7.2/nine_sols.apworld",
+  "release": "https://github.com/IxrecsRandomizers/NineSolsArchipelagoRandomizer/releases/tag/0.7.2",
   "links": [
    "https://github.com/Ixrec/NineSolsArchipelagoRandomizer/releases/latest"
   ]
@@ -11147,7 +11175,7 @@
  },
  {
   "game": "Paper Mario",
-  "version": "0.6.10",
+  "version": "0.7.0",
   "authors": [],
   "file": "papermario.apworld",
   "source": "https://github.com/icebound777/PMR_APWorld",
@@ -11161,8 +11189,8 @@
    "game": "Paper Mario 64",
    "stability": "Stable"
   },
-  "download": "https://github.com/icebound777/PMR_APWorld/releases/download/0.6.10/papermario.apworld",
-  "release": "https://github.com/icebound777/PMR_APWorld/releases/tag/0.6.10",
+  "download": "https://github.com/icebound777/PMR_APWorld/releases/download/0.7.0/papermario.apworld",
+  "release": "https://github.com/icebound777/PMR_APWorld/releases/tag/0.7.0",
   "links": [
    "https://github.com/icebound777/PMR_APWorld/releases/latest"
   ]
@@ -11941,8 +11969,9 @@
   ],
   "license_file": "pokemon_heartgold/LICENSE",
   "sheet": {
-   "game": "Pokémon HeartGold & SoulSilver (Singe)",
-   "stability": "Unstable"
+   "game": "Pokémon HeartGold and SoulSilver (Singe's Version)",
+   "platform": "DS",
+   "list": "index"
   },
   "download": "https://github.com/SingeKiller/Pok-HeartGold_Apworld/releases/download/v0.2.0/pokemon_heartgold.apworld",
   "release": "https://github.com/SingeKiller/Pok-HeartGold_Apworld/releases/tag/v0.2.0",
@@ -13914,7 +13943,7 @@
  },
  {
   "game": "shapez 2",
-  "version": "1.1.0",
+  "version": "1.1.1",
   "authors": [
    "BlastSlimey"
   ],
@@ -13930,8 +13959,8 @@
    "stability": "Unstable",
    "platform": "PC"
   },
-  "download": "https://github.com/BlastSlimey/2hapezipelago/releases/download/1.1.0-apworld/shapez_2.apworld",
-  "release": "https://github.com/BlastSlimey/2hapezipelago/releases/tag/1.1.0-apworld",
+  "download": "https://github.com/BlastSlimey/2hapezipelago/releases/download/1.1.1/shapez_2.apworld",
+  "release": "https://github.com/BlastSlimey/2hapezipelago/releases/tag/1.1.1",
   "links": [
    "https://github.com/BlastSlimey/2hapezipelago/releases"
   ]
@@ -15068,7 +15097,7 @@
  },
  {
   "game": "Spirit Island",
-  "version": "0.1.5",
+  "version": "0.1.6",
   "authors": [
    "Wouter17"
   ],
@@ -15082,8 +15111,8 @@
    "stability": "Unstable",
    "platform": "PC"
   },
-  "download": "https://github.com/Wouter17/Spirit-Archipelago/releases/download/0.1.5/spirit_island.apworld",
-  "release": "https://github.com/Wouter17/Spirit-Archipelago/releases/tag/0.1.5",
+  "download": "https://github.com/Wouter17/Spirit-Archipelago/releases/download/0.1.6/spirit_island.apworld",
+  "release": "https://github.com/Wouter17/Spirit-Archipelago/releases/tag/0.1.6",
   "links": [
    "https://github.com/Wouter17/Spirit-Archipelago/releases"
   ]
@@ -15904,8 +15933,9 @@
   "license_url": null,
   "copyright": [],
   "sheet": {
-   "game": "Super Smash Bros. (N64)",
-   "stability": "Unstable"
+   "game": "Super Smash Bros. 64",
+   "platform": "N64",
+   "list": "index"
   },
   "download": "https://github.com/IncidiousJacob/Smashipelago/releases/download/BTP/RTTF/smash64.apworld",
   "release": "https://github.com/IncidiousJacob/Smashipelago/releases/tag/BTP/RTTF",
@@ -16138,7 +16168,7 @@
  },
  {
   "game": "Team Fortress 2 Mann vs Machine",
-  "version": "1.18.10",
+  "version": "1.18.11",
   "authors": [
    "mathis"
   ],
@@ -16154,8 +16184,8 @@
    "stability": "Unstable",
    "platform": "PC"
   },
-  "download": "https://github.com/m-this/tf2-archipelago/releases/download/v1.18.10/tf2_mvm.apworld",
-  "release": "https://github.com/m-this/tf2-archipelago/releases/tag/v1.18.10",
+  "download": "https://github.com/m-this/tf2-archipelago/releases/download/v1.18.11/tf2_mvm.apworld",
+  "release": "https://github.com/m-this/tf2-archipelago/releases/tag/v1.18.11",
   "links": [
    "https://github.com/m-this/tf2-archipelago/releases/latest"
   ]
@@ -16442,9 +16472,9 @@
   "copyright": [],
   "sheet": {
    "game": "The Henry Stickmin Collection",
-   "stability": "Unstable",
    "playable": "unofficial",
-   "platform": "PC"
+   "platform": "PC",
+   "list": "index"
   },
   "download": "https://github.com/funjeff/HenryStickminArchipelagoIntegration/releases/download/0.5/henry.apworld",
   "release": "https://github.com/funjeff/HenryStickminArchipelagoIntegration/releases/tag/0.5",
@@ -16814,7 +16844,7 @@
  },
  {
   "game": "TimeSplitters 2",
-  "version": "1.2.1",
+  "version": "1.3.0",
   "authors": [
    "CaptPurpleHeart"
   ],
@@ -16829,8 +16859,8 @@
    "game": "Timesplitters 2 (CaptPurpleHeart)",
    "stability": "Unstable"
   },
-  "download": "https://github.com/captpurpleheart/ts2-archipelago/releases/download/v1.2.1/timesplitters_2.apworld",
-  "release": "https://github.com/captpurpleheart/ts2-archipelago/releases/tag/v1.2.1",
+  "download": "https://github.com/captpurpleheart/ts2-archipelago/releases/download/v1.3.0/timesplitters_2.apworld",
+  "release": "https://github.com/captpurpleheart/ts2-archipelago/releases/tag/v1.3.0",
   "links": [
    "https://github.com/captpurpleheart/ts2-archipelago/releases/latest"
   ]
@@ -16860,7 +16890,7 @@
  },
  {
   "game": "TimeSplitters Future Perfect",
-  "version": "1.5.0",
+  "version": "1.6.0",
   "authors": [
    "CaptPurpleHeart"
   ],
@@ -16877,8 +16907,8 @@
    "pr_status": "Not PRing",
    "adult": true
   },
-  "download": "https://github.com/captpurpleheart/tsfp-archipelago/releases/download/v1.5.0/timesplitters_future_perfect.apworld",
-  "release": "https://github.com/captpurpleheart/tsfp-archipelago/releases/tag/v1.5.0",
+  "download": "https://github.com/captpurpleheart/tsfp-archipelago/releases/download/v1.6.0/timesplitters_future_perfect.apworld",
+  "release": "https://github.com/captpurpleheart/tsfp-archipelago/releases/tag/v1.6.0",
   "links": [
    "https://github.com/captpurpleheart/tsfp-archipelago/releases/latest"
   ]
@@ -17425,13 +17455,13 @@
   "license_file": "twiddlygems/LICENSE",
   "sheet": {
    "game": "Twiddly Gems",
-   "platform": "Web",
-   "list": "index"
+   "stability": "Unstable",
+   "platform": "Web"
   },
   "download": "https://github.com/mooinglemur/twiddlygems/releases/download/v0.1.2/twiddlygems.apworld",
   "release": "https://github.com/mooinglemur/twiddlygems/releases/tag/v0.1.2",
   "links": [
-   "https://github.com/mooinglemur/twiddlygems/releases"
+   "https://github.com/mooinglemur/twiddlygems/releases/latest"
   ]
  },
  {
