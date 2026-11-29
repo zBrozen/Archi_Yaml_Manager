@@ -337,7 +337,7 @@
  },
  {
   "game": "Alundra",
-  "version": "0.2.3",
+  "version": "0.2.8",
   "authors": [
    "Lunesar"
   ],
@@ -354,8 +354,8 @@
    "stability": "Unstable",
    "platform": "PSX"
   },
-  "download": "https://github.com/Lunesar/alundra-apworld/releases/download/v0.2.3/alundra.apworld",
-  "release": "https://github.com/Lunesar/alundra-apworld/releases/tag/v0.2.3",
+  "download": "https://github.com/Lunesar/alundra-apworld/releases/download/v0.2.8/alundra.apworld",
+  "release": "https://github.com/Lunesar/alundra-apworld/releases/tag/v0.2.8",
   "links": [
    "https://github.com/Lunesar/alundra-apworld/releases/latest"
   ]
@@ -1937,7 +1937,7 @@
  },
  {
   "game": "Bubble Bobble",
-  "version": "1.2.3",
+  "version": "1.2.4",
   "authors": [
    "Sensokaeru"
   ],
@@ -1951,8 +1951,8 @@
    "stability": "Unstable",
    "platform": "NES"
   },
-  "download": "https://github.com/sensokaeru/bubblebobbleAP/releases/download/v1.2.3/bubblebobble.apworld",
-  "release": "https://github.com/sensokaeru/bubblebobbleAP/releases/tag/v1.2.3",
+  "download": "https://github.com/sensokaeru/bubblebobbleAP/releases/download/v1.2.4/bubblebobble.apworld",
+  "release": "https://github.com/sensokaeru/bubblebobbleAP/releases/tag/v1.2.4",
   "links": [
    "https://github.com/sensokaeru/bubblebobbleAP/releases"
   ]
@@ -2372,12 +2372,12 @@
   ]
  },
  {
-  "game": "Castlevania: Order of Ecclesia",
-  "version": "2.1.0",
+  "game": "Castlevania: Portrait of Ruin",
+  "version": "2.0.1",
   "authors": [
    "Pink Switch"
   ],
-  "file": "cv_ooe.apworld",
+  "file": "cv_por.apworld",
   "source": "https://github.com/PinkSwitch/Archipelago",
   "license": "MIT",
   "license_url": "https://github.com/PinkSwitch/Archipelago/blob/HEAD/LICENSE",
@@ -2392,8 +2392,8 @@
    "stability": "Stable",
    "platform": "DS"
   },
-  "download": "https://github.com/PinkSwitch/Archipelago/releases/download/cvooe2.1/cv_ooe.apworld",
-  "release": "https://github.com/PinkSwitch/Archipelago/releases/tag/cvooe2.1",
+  "download": "https://github.com/PinkSwitch/Archipelago/releases/download/cvpor2.0.1/cv_por.apworld",
+  "release": "https://github.com/PinkSwitch/Archipelago/releases/tag/cvpor2.0.1",
   "links": [
    "https://github.com/PinkSwitch/Archipelago/releases?q=castlevania:%20dawn%20of%20sorrow&expanded=true"
   ]
@@ -2492,7 +2492,7 @@
  },
  {
   "game": "C&C Reloaded",
-  "version": "2.4.0",
+  "version": "2.5.0",
   "authors": [
    "C&C Reloaded Randomizer contributors"
   ],
@@ -2508,8 +2508,8 @@
    "stability": "Unstable",
    "pr_status": "Not PRing"
   },
-  "download": "https://github.com/Heinki/Reloaded-Randomizer/releases/download/V2.4/cnc_reloaded.apworld",
-  "release": "https://github.com/Heinki/Reloaded-Randomizer/releases/tag/V2.4",
+  "download": "https://github.com/Heinki/Reloaded-Randomizer/releases/download/V2.5/cnc_reloaded.apworld",
+  "release": "https://github.com/Heinki/Reloaded-Randomizer/releases/tag/V2.5",
   "links": [
    "https://github.com/Heinki/Reloaded-Randomizer/releases"
   ]
@@ -4073,7 +4073,7 @@
  },
  {
   "game": "Dicey Dungeons",
-  "version": "0.7.0",
+  "version": "0.8.0",
   "authors": [
    "Fylcoast"
   ],
@@ -4091,8 +4091,8 @@
    "game": "Dicey Dungeons",
    "stability": "Unstable"
   },
-  "download": "https://github.com/Fylcoast/AP_diceydungeons/releases/download/v0.7.0-beta/diceydungeons.apworld",
-  "release": "https://github.com/Fylcoast/AP_diceydungeons/releases/tag/v0.7.0-beta",
+  "download": "https://github.com/Fylcoast/AP_diceydungeons/releases/download/v0.8.0-beta/diceydungeons.apworld",
+  "release": "https://github.com/Fylcoast/AP_diceydungeons/releases/tag/v0.8.0-beta",
   "links": [
    "https://github.com/Fylcoast/AP_diceydungeons/releases"
   ]
@@ -4511,7 +4511,7 @@
  },
  {
   "game": "Dragon Quest Monsters 2",
-  "version": "0.2.1",
+  "version": "0.2.2",
   "authors": [
    "Whizzlefern"
   ],
@@ -4530,8 +4530,8 @@
    "platform": "GBC",
    "list": "index"
   },
-  "download": "https://github.com/Whizzlefern/Archipelago/releases/download/dqm2-v0.2.1/dqm2.apworld",
-  "release": "https://github.com/Whizzlefern/Archipelago/releases/tag/dqm2-v0.2.1",
+  "download": "https://github.com/Whizzlefern/Archipelago/releases/download/dqm2-v0.2.2/dqm2.apworld",
+  "release": "https://github.com/Whizzlefern/Archipelago/releases/tag/dqm2-v0.2.2",
   "links": [
    "https://github.com/Whizzlefern/Archipelago/releases?q=DQM2&expanded=true"
   ]
@@ -5067,7 +5067,7 @@
  },
  {
   "game": "Factorio: Platformer",
-  "version": "0.5.2",
+  "version": "0.5.3",
   "authors": [],
   "file": "factorio_platformer.apworld",
   "source": "https://github.com/lepideble/factorio-apworld",
@@ -5082,8 +5082,8 @@
    "stability": "Unstable",
    "platform": "PC"
   },
-  "download": "https://github.com/lepideble/factorio-apworld/releases/download/platformer-0.5.2/factorio_platformer.apworld",
-  "release": "https://github.com/lepideble/factorio-apworld/releases/tag/platformer-0.5.2",
+  "download": "https://github.com/lepideble/factorio-apworld/releases/download/platformer-0.5.3/factorio_platformer.apworld",
+  "release": "https://github.com/lepideble/factorio-apworld/releases/tag/platformer-0.5.3",
   "links": [
    "https://github.com/lepideble/factorio-apworld/releases"
   ]
@@ -6653,7 +6653,7 @@
  },
  {
   "game": "Here Comes Niko!",
-  "version": "0.8.5",
+  "version": "0.8.6",
   "authors": [
    "nieli"
   ],
@@ -6672,8 +6672,8 @@
    "stability": "Stable",
    "platform": "PC"
   },
-  "download": "https://github.com/niieli/Niko-Archipelago/releases/download/0.8.5/hcniko.apworld",
-  "release": "https://github.com/niieli/Niko-Archipelago/releases/tag/0.8.5",
+  "download": "https://github.com/niieli/Niko-Archipelago/releases/download/0.8.6/hcniko.apworld",
+  "release": "https://github.com/niieli/Niko-Archipelago/releases/tag/0.8.6",
   "links": [
    "https://github.com/niieli/Niko-Archipelago/releases/latest"
   ]
@@ -9258,7 +9258,7 @@
  },
  {
   "game": "Mental Omega",
-  "version": "1.51.0",
+  "version": "1.52.0",
   "authors": [
    "Mental Omega Randomizer contributors"
   ],
@@ -9274,8 +9274,8 @@
    "stability": "Unstable",
    "pr_status": "Not PRing"
   },
-  "download": "https://github.com/Heinki/Mental-Omega-Randomizer/releases/download/V1.51/mental_omega.apworld",
-  "release": "https://github.com/Heinki/Mental-Omega-Randomizer/releases/tag/V1.51",
+  "download": "https://github.com/Heinki/Mental-Omega-Randomizer/releases/download/V1.52/mental_omega.apworld",
+  "release": "https://github.com/Heinki/Mental-Omega-Randomizer/releases/tag/V1.52",
   "links": [
    "https://github.com/Heinki/Mental-Omega-Randomizer/releases/latest"
   ]
@@ -9537,7 +9537,7 @@
  },
  {
   "game": "Mike Tyson's Punch-Out!!",
-  "version": "0.1.2",
+  "version": "0.1.3",
   "authors": [
    "Landa"
   ],
@@ -9554,8 +9554,8 @@
    "platform": "NES",
    "list": "index"
   },
-  "download": "https://github.com/Landapanda/Mike-Tysons-Punch-Out-Archipelago/releases/download/v0.1.2/mtpo.apworld",
-  "release": "https://github.com/Landapanda/Mike-Tysons-Punch-Out-Archipelago/releases/tag/v0.1.2",
+  "download": "https://github.com/Landapanda/Mike-Tysons-Punch-Out-Archipelago/releases/download/v0.1.3/mtpo.apworld",
+  "release": "https://github.com/Landapanda/Mike-Tysons-Punch-Out-Archipelago/releases/tag/v0.1.3",
   "links": [
    "https://github.com/Landapanda/Mike-Tysons-Punch-Out-Archipelago/releases"
   ]
@@ -9870,7 +9870,7 @@
  },
  {
   "game": "MONOMOON",
-  "version": "0.1.2",
+  "version": "0.1.3",
   "authors": [
    "chickentuna"
   ],
@@ -9888,8 +9888,8 @@
    "game": "MONOMOON",
    "stability": "Unstable"
   },
-  "download": "https://github.com/chickentuna/MonomoonApworld/releases/download/v0.1.2/monomoon.apworld",
-  "release": "https://github.com/chickentuna/MonomoonApworld/releases/tag/v0.1.2",
+  "download": "https://github.com/chickentuna/MonomoonApworld/releases/download/v0.1.4/monomoon.apworld",
+  "release": "https://github.com/chickentuna/MonomoonApworld/releases/tag/v0.1.4",
   "links": [
    "https://github.com/chickentuna/MonomoonApworld/releases/latest"
   ]
@@ -10738,7 +10738,7 @@
  },
  {
   "game": "One Piece Unlimited Cruise 1",
-  "version": "1.1.0",
+  "version": "1.1.3",
   "authors": [
    "CaptPurpleHeart"
   ],
@@ -10753,8 +10753,8 @@
    "game": "ONE PIECE: Unlimited Cruise 1: The Treasure Beneath The Waves",
    "stability": "Unstable"
   },
-  "download": "https://github.com/captpurpleheart/opuc1-archipelago/releases/download/v1.1.0/opuc1.apworld",
-  "release": "https://github.com/captpurpleheart/opuc1-archipelago/releases/tag/v1.1.0",
+  "download": "https://github.com/captpurpleheart/opuc1-archipelago/releases/download/v1.1.3/opuc1.apworld",
+  "release": "https://github.com/captpurpleheart/opuc1-archipelago/releases/tag/v1.1.3",
   "links": [
    "https://github.com/captpurpleheart/opuc1-archipelago/releases/latest"
   ]
@@ -11829,8 +11829,10 @@
  },
  {
   "game": "Pokeclicker",
-  "version": null,
-  "authors": [],
+  "version": "2.0.0",
+  "authors": [
+   "Hallstead"
+  ],
   "file": "pokeclicker.apworld",
   "source": "https://github.com/Hallstead/AP-Pokeclicker",
   "license": null,
@@ -11842,8 +11844,8 @@
    "platform": "Web",
    "list": "index"
   },
-  "download": "https://github.com/Hallstead/AP-Pokeclicker/releases/download/Apworld-v0.1.2/pokeclicker.apworld",
-  "release": "https://github.com/Hallstead/AP-Pokeclicker/releases/tag/Apworld-v0.1.2",
+  "download": "https://github.com/Hallstead/AP-Pokeclicker/releases/download/Apworld-v0.2.0/pokeclicker.apworld",
+  "release": "https://github.com/Hallstead/AP-Pokeclicker/releases/tag/Apworld-v0.2.0",
   "links": [
    "https://github.com/Hallstead/AP-Pokeclicker/releases"
   ]
@@ -12924,8 +12926,8 @@
    "stability": "Stable",
    "platform": "PC"
   },
-  "download": "https://github.com/spinerak/refunct-tas-archipelago/releases/download/v1.8.0d/refunct.apworld",
-  "release": "https://github.com/spinerak/refunct-tas-archipelago/releases/tag/v1.8.0d",
+  "download": "https://github.com/spinerak/refunct-tas-archipelago/releases/download/v1.8.0f/refunct.apworld",
+  "release": "https://github.com/spinerak/refunct-tas-archipelago/releases/tag/v1.8.0f",
   "links": [
    "https://github.com/spinerak/refunct-tas-archipelago/releases"
   ]
@@ -14340,7 +14342,7 @@
  },
  {
   "game": "Slay the Spire II",
-  "version": "1.4.2",
+  "version": "1.4.3",
   "authors": [
    "Kirbyfanner",
    "Platano Bailando",
@@ -14357,8 +14359,8 @@
    "game": "Slay the Spire 2",
    "stability": "Unstable"
   },
-  "download": "https://github.com/dlueben1/Slay-the-Spire-2-Archipelago/releases/download/2.2.4/spire2.apworld",
-  "release": "https://github.com/dlueben1/Slay-the-Spire-2-Archipelago/releases/tag/2.2.4",
+  "download": "https://github.com/dlueben1/Slay-the-Spire-2-Archipelago/releases/download/2.2.5/spire2.apworld",
+  "release": "https://github.com/dlueben1/Slay-the-Spire-2-Archipelago/releases/tag/2.2.5",
   "links": [
    "https://github.com/dlueben1/Slay-the-Spire-2-Archipelago/releases"
   ]
@@ -16406,7 +16408,7 @@
  },
  {
   "game": "The Grinch",
-  "version": "1.6.5",
+  "version": "1.6.6",
   "authors": [
    "MarioSpore",
    "SomeJakeGuy"
@@ -16426,8 +16428,8 @@
    "stability": "Stable",
    "platform": "PSX"
   },
-  "download": "https://github.com/MarioSpore/Grinch-AP/releases/download/v1.6.5/grinch.apworld",
-  "release": "https://github.com/MarioSpore/Grinch-AP/releases/tag/v1.6.5",
+  "download": "https://github.com/MarioSpore/Grinch-AP/releases/download/v1.6.6/grinch.apworld",
+  "release": "https://github.com/MarioSpore/Grinch-AP/releases/tag/v1.6.6",
   "links": [
    "https://github.com/MarioSpore/Grinch-AP/releases/latest"
   ]
