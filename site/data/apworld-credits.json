@@ -1339,22 +1339,24 @@
    "Lorecrafter703"
   ],
   "file": "batim.apworld",
-  "source": "https://github.com/Lorecrafter703/BendyAndTheArchipelagoMachine",
+  "source": "https://github.com/Lorecrafter703/Archipelago",
   "license": "MIT",
-  "license_url": "https://github.com/Lorecrafter703/BendyAndTheArchipelagoMachine/blob/HEAD/LICENSE.txt",
+  "license_url": "https://github.com/Lorecrafter703/Archipelago/blob/HEAD/LICENSE",
   "copyright": [
-   "Copyright (c) 2022 alwaysintreble",
-   "Copyright (c) 2026 Lorecrafter703"
+   "Copyright (c) 2017 LLCoolDave",
+   "Copyright (c) 2025 Berserker66",
+   "Copyright (c) 2022 CaitSith2",
+   "Copyright (c) 2021 LegendaryLinux"
   ],
   "sheet": {
    "game": "Bendy and the Ink Machine",
-   "platform": "PC",
-   "list": "index"
+   "stability": "Unstable",
+   "platform": "PC"
   },
-  "download": "https://github.com/Lorecrafter703/BendyAndTheArchipelagoMachine/releases/download/v2.0.1/batim.apworld",
-  "release": "https://github.com/Lorecrafter703/BendyAndTheArchipelagoMachine/releases/tag/v2.0.1",
+  "download": "https://github.com/Lorecrafter703/Archipelago/releases/download/v2.0.2/batim.apworld",
+  "release": "https://github.com/Lorecrafter703/Archipelago/releases/tag/v2.0.2",
   "links": [
-   "https://github.com/Lorecrafter703/BendyAndTheArchipelagoMachine/releases"
+   "https://github.com/Lorecrafter703/Archipelago/releases"
   ]
  },
  {
@@ -2400,7 +2402,7 @@
  },
  {
   "game": "Casualties: Unknown",
-  "version": "0.13.2",
+  "version": "0.14.0",
   "authors": [
    "Nichologeam"
   ],
@@ -2415,8 +2417,8 @@
    "pr_status": "Not PRing",
    "adult": true
   },
-  "download": "https://github.com/Nichologeam/CUAP/releases/download/v0.13.2/casualtiesunknown.apworld",
-  "release": "https://github.com/Nichologeam/CUAP/releases/tag/v0.13.2",
+  "download": "https://github.com/Nichologeam/CUAP/releases/download/v0.14.0/casualtiesunknown.apworld",
+  "release": "https://github.com/Nichologeam/CUAP/releases/tag/v0.14.0",
   "links": [
    "https://github.com/Nichologeam/CUAP/releases/"
   ]
@@ -3792,8 +3794,8 @@
    "stability": "Unstable",
    "platform": "PC"
   },
-  "download": "https://github.com/ArchipelagoBrad/deadlockipelago/releases/download/1.2.1/deadlock.apworld",
-  "release": "https://github.com/ArchipelagoBrad/deadlockipelago/releases/tag/1.2.1",
+  "download": "https://github.com/ArchipelagoBrad/deadlockipelago/releases/download/1.2.2/deadlock.apworld",
+  "release": "https://github.com/ArchipelagoBrad/deadlockipelago/releases/tag/1.2.2",
   "links": [
    "https://github.com/ArchipelagoBrad/deadlockipelago/releases/latest"
   ]
@@ -6653,7 +6655,7 @@
  },
  {
   "game": "Here Comes Niko!",
-  "version": "0.8.6",
+  "version": "0.8.7",
   "authors": [
    "nieli"
   ],
@@ -6672,8 +6674,8 @@
    "stability": "Stable",
    "platform": "PC"
   },
-  "download": "https://github.com/niieli/Niko-Archipelago/releases/download/0.8.6/hcniko.apworld",
-  "release": "https://github.com/niieli/Niko-Archipelago/releases/tag/0.8.6",
+  "download": "https://github.com/niieli/Niko-Archipelago/releases/download/0.8.7/hcniko.apworld",
+  "release": "https://github.com/niieli/Niko-Archipelago/releases/tag/0.8.7",
   "links": [
    "https://github.com/niieli/Niko-Archipelago/releases/latest"
   ]
@@ -7830,8 +7832,8 @@
    "game": "Kingdom Hearts Dream Drop Distance",
    "stability": "Unstable"
   },
-  "download": "https://github.com/LuxMake/Archipelago-KHDDD/releases/download/0.0.7/khddd.apworld",
-  "release": "https://github.com/LuxMake/Archipelago-KHDDD/releases/tag/0.0.7",
+  "download": "https://github.com/LuxMake/Archipelago-KHDDD/releases/download/0.7.1/khddd.apworld",
+  "release": "https://github.com/LuxMake/Archipelago-KHDDD/releases/tag/0.7.1",
   "links": [
    "https://github.com/LuxMake/Archipelago-KHDDD/releases/latest"
   ]
@@ -8500,9 +8502,9 @@
  },
  {
   "game": "Love Live! School idol festival",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "authors": [
-   "heylookitsweb"
+   "Web (heylookitsweb)"
   ],
   "file": "llsif.apworld",
   "source": "https://github.com/heylookitsweb/LLSIF-AP",
@@ -8517,8 +8519,8 @@
    "platform": "Android/iOS",
    "list": "index"
   },
-  "download": "https://github.com/heylookitsweb/LLSIF-AP/releases/download/v0.1.1/llsif.apworld",
-  "release": "https://github.com/heylookitsweb/LLSIF-AP/releases/tag/v0.1.1",
+  "download": "https://github.com/heylookitsweb/LLSIF-AP/releases/download/v0.2.0/llsif.apworld",
+  "release": "https://github.com/heylookitsweb/LLSIF-AP/releases/tag/v0.2.0",
   "links": [
    "https://github.com/heylookitsweb/LLSIF-AP/releases"
   ]
@@ -9460,7 +9462,7 @@
  },
  {
   "game": "Metroid: Samus Returns",
-  "version": "0.3.2",
+  "version": "0.4.0",
   "authors": [
    "lil David"
   ],
@@ -9474,8 +9476,8 @@
    "stability": "Unstable",
    "platform": "3DS"
   },
-  "download": "https://github.com/lilDavid/AP-SamusReturns/releases/download/0.3.2/msr.apworld",
-  "release": "https://github.com/lilDavid/AP-SamusReturns/releases/tag/0.3.2",
+  "download": "https://github.com/lilDavid/AP-SamusReturns/releases/download/0.4.0/msr.apworld",
+  "release": "https://github.com/lilDavid/AP-SamusReturns/releases/tag/0.4.0",
   "links": [
    "https://github.com/lilDavid/AP-SamusReturns/releases/latest"
   ]
@@ -10159,8 +10161,8 @@
    "platform": "PSX",
    "list": "index"
   },
-  "download": "https://github.com/heatblayze/ArchipelagoMuppetMonsterAdventure/releases/download/v0.2.0/muppet_monster_adventure.apworld",
-  "release": "https://github.com/heatblayze/ArchipelagoMuppetMonsterAdventure/releases/tag/v0.2.0",
+  "download": "https://github.com/heatblayze/ArchipelagoMuppetMonsterAdventure/releases/download/v0.3.0/muppet_monster_adventure.apworld",
+  "release": "https://github.com/heatblayze/ArchipelagoMuppetMonsterAdventure/releases/tag/v0.3.0",
   "links": [
    "https://github.com/heatblayze/ArchipelagoMuppetMonsterAdventure/releases"
   ]
@@ -10527,8 +10529,8 @@
    "stability": "Unstable",
    "platform": "PC"
   },
-  "download": "https://github.com/SsL2727/nubbys-number-factory-archipelago/releases/download/v1.3.1/nubbys_number_factory.apworld",
-  "release": "https://github.com/SsL2727/nubbys-number-factory-archipelago/releases/tag/v1.3.1",
+  "download": "https://github.com/SsL2727/nubbys-number-factory-archipelago/releases/download/v1.4.0/nubbys_number_factory.apworld",
+  "release": "https://github.com/SsL2727/nubbys-number-factory-archipelago/releases/tag/v1.4.0",
   "links": [
    "https://github.com/SsL2727/nubbys-number-factory-apworld/releases/latest"
   ]
@@ -11175,7 +11177,7 @@
  },
  {
   "game": "Paper Mario",
-  "version": "0.7.0",
+  "version": "0.7.1",
   "authors": [],
   "file": "papermario.apworld",
   "source": "https://github.com/icebound777/PMR_APWorld",
@@ -11189,8 +11191,8 @@
    "game": "Paper Mario 64",
    "stability": "Stable"
   },
-  "download": "https://github.com/icebound777/PMR_APWorld/releases/download/0.7.0/papermario.apworld",
-  "release": "https://github.com/icebound777/PMR_APWorld/releases/tag/0.7.0",
+  "download": "https://github.com/icebound777/PMR_APWorld/releases/download/0.7.1/papermario.apworld",
+  "release": "https://github.com/icebound777/PMR_APWorld/releases/tag/0.7.1",
   "links": [
    "https://github.com/icebound777/PMR_APWorld/releases/latest"
   ]
@@ -11435,7 +11437,7 @@
  },
  {
   "game": "Persona 5 Royal (luigiarc)",
-  "version": "0.2.0",
+  "version": "0.3.0",
   "authors": [
    "luigiarc"
   ],
@@ -11454,8 +11456,8 @@
    "stability": "Unstable",
    "pr_status": "Not PRing"
   },
-  "download": "https://github.com/LuigiARC/Archipelago-P5R/releases/download/V0.2.5/p5r-luigiarc.apworld",
-  "release": "https://github.com/LuigiARC/Archipelago-P5R/releases/tag/V0.2.5",
+  "download": "https://github.com/LuigiARC/Archipelago-P5R/releases/download/V0.3.0/p5r-luigiarc.apworld",
+  "release": "https://github.com/LuigiARC/Archipelago-P5R/releases/tag/V0.3.0",
   "links": [
    "https://github.com/LuigiARC/Archipelago-P5R/releases/latest"
   ]
@@ -14675,6 +14677,27 @@
   ]
  },
  {
+  "game": "Sonic 3 & Knuckles",
+  "version": "0.1.0",
+  "authors": [
+   "murshies"
+  ],
+  "file": "s3k.apworld",
+  "source": "https://github.com/murshies/S3K_Archipelago",
+  "license": null,
+  "license_url": null,
+  "copyright": [],
+  "sheet": {
+   "game": "Sonic 3 & Knuckles",
+   "stability": "Unstable"
+  },
+  "download": "https://github.com/murshies/S3K_Archipelago/releases/download/v0.1.0/s3k.apworld",
+  "release": "https://github.com/murshies/S3K_Archipelago/releases/tag/v0.1.0",
+  "links": [
+   "https://github.com/murshies/S3K_Archipelago/releases/latest"
+  ]
+ },
+ {
   "game": "Sonic Advance 2",
   "version": "0.1.0",
   "authors": "Niwatori",
@@ -16408,7 +16431,7 @@
  },
  {
   "game": "The Grinch",
-  "version": "1.6.6",
+  "version": "1.6.7",
   "authors": [
    "MarioSpore",
    "SomeJakeGuy"
@@ -16428,8 +16451,8 @@
    "stability": "Stable",
    "platform": "PSX"
   },
-  "download": "https://github.com/MarioSpore/Grinch-AP/releases/download/v1.6.6/grinch.apworld",
-  "release": "https://github.com/MarioSpore/Grinch-AP/releases/tag/v1.6.6",
+  "download": "https://github.com/MarioSpore/Grinch-AP/releases/download/v1.6.7/grinch.apworld",
+  "release": "https://github.com/MarioSpore/Grinch-AP/releases/tag/v1.6.7",
   "links": [
    "https://github.com/MarioSpore/Grinch-AP/releases/latest"
   ]
@@ -16538,7 +16561,7 @@
  },
  {
   "game": "The Legend of Zelda: Four Swords Adventures",
-  "version": "0.1.0",
+  "version": "0.1.2",
   "authors": [
    "Drogings"
   ],
@@ -16556,8 +16579,8 @@
    "game": "The Legend of Zelda: Four Swords Adventure",
    "stability": "Unstable"
   },
-  "download": "https://github.com/Drogebot/Archipelago-zfsa/releases/download/v0.1.0/ZeldaFSA.apworld",
-  "release": "https://github.com/Drogebot/Archipelago-zfsa/releases/tag/v0.1.0",
+  "download": "https://github.com/Drogebot/Archipelago-zfsa/releases/download/v0.1.2/ZeldaFSA.apworld",
+  "release": "https://github.com/Drogebot/Archipelago-zfsa/releases/tag/v0.1.2",
   "links": [
    "https://github.com/Drogebot/Archipelago-zfsa/releases/latest"
   ]
@@ -17143,7 +17166,7 @@
  },
  {
   "game": "Total War Warhammer III",
-  "version": "0.11.7",
+  "version": "0.11.8",
   "authors": [
    "jordansds"
   ],
@@ -17161,8 +17184,8 @@
    "game": "Total War: Warhammer III",
    "stability": "Unstable"
   },
-  "download": "https://github.com/jordansds/Archipelago_TWW3_Alt/releases/download/v0.11.7/tww3.apworld",
-  "release": "https://github.com/jordansds/Archipelago_TWW3_Alt/releases/tag/v0.11.7",
+  "download": "https://github.com/jordansds/Archipelago_TWW3_Alt/releases/download/v0.11.8/tww3.apworld",
+  "release": "https://github.com/jordansds/Archipelago_TWW3_Alt/releases/tag/v0.11.8",
   "links": [
    "https://github.com/jordansds/Archipelago_TWW3_Alt"
   ]
@@ -18254,6 +18277,27 @@
   ]
  },
  {
+  "game": "Viva Pinata: Trouble in Paradise",
+  "version": "0.0.1",
+  "authors": [
+   "Kirbyfanner"
+  ],
+  "file": "vp_tip.apworld",
+  "source": "https://github.com/dlueben1/Viva-Pinata-TiP-Archipelago",
+  "license": null,
+  "license_url": null,
+  "copyright": [],
+  "sheet": {
+   "game": "Viva Piñata: Trouble in Paradise",
+   "stability": "Unstable"
+  },
+  "download": "https://github.com/dlueben1/Viva-Pinata-TiP-Archipelago/releases/download/v0.0.1-alpha/vp_tip.apworld",
+  "release": "https://github.com/dlueben1/Viva-Pinata-TiP-Archipelago/releases/tag/v0.0.1-alpha",
+  "links": [
+   "https://github.com/dlueben1/Viva-Pinata-TiP-Archipelago/releases/latest"
+  ]
+ },
+ {
   "game": "VIVIDLOPE",
   "version": "1.0.0",
   "authors": [
@@ -18468,8 +18512,8 @@
    "pr_status": "In Review",
    "platform": "PC"
   },
-  "download": "https://github.com/FlySniper/Archipelago/releases/download/wargroove2-1.1.13/wargroove2.apworld",
-  "release": "https://github.com/FlySniper/Archipelago/releases/tag/wargroove2-1.1.13",
+  "download": "https://github.com/FlySniper/Archipelago/releases/download/wargroove2-1.1.14/wargroove2.apworld",
+  "release": "https://github.com/FlySniper/Archipelago/releases/tag/wargroove2-1.1.14",
   "links": [
    "https://github.com/FlySniper/Archipelago/releases"
   ]
@@ -19057,7 +19101,7 @@
  },
  {
   "game": "Y2ROLL",
-  "version": "0.0.6",
+  "version": "0.0.7",
   "authors": [
    "josephwhite"
   ],
@@ -19074,8 +19118,8 @@
    "platform": "PC",
    "list": "index"
   },
-  "download": "https://github.com/josephwhite/Y2ROLL-mods/releases/download/0.0.6/y2roll.apworld",
-  "release": "https://github.com/josephwhite/Y2ROLL-mods/releases/tag/0.0.6",
+  "download": "https://github.com/josephwhite/Y2ROLL-mods/releases/download/0.0.7/y2roll.apworld",
+  "release": "https://github.com/josephwhite/Y2ROLL-mods/releases/tag/0.0.7",
   "links": [
    "https://github.com/josephwhite/Y2ROLL-mods/releases"
   ]

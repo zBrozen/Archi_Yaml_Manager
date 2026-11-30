@@ -1,6 +1,6 @@
 {
  "ap_version": "0.6.8",
- "generated_at": "2026-11-29T14:05:54+00:00",
+ "generated_at": "2026-11-30T16:43:24+00:00",
  "games": [
   {
    "game": "'Weird Al' Yankovic Discography",
@@ -817,8 +817,8 @@
    "guides": "guides/bendy-and-the-ink-machine.json",
    "sheet": {
     "game": "Bendy and the Ink Machine",
-    "platform": "PC",
-    "list": "index"
+    "stability": "Unstable",
+    "platform": "PC"
    }
   },
   {
@@ -1395,7 +1395,7 @@
    "file": "games/casualties-unknown.json",
    "source": "custom",
    "apworld": "casualtiesunknown.apworld",
-   "world_version": "0.13.2",
+   "world_version": "0.14.0",
    "guides": "guides/casualties-unknown.json",
    "sheet": {
     "game": "Casualties: Unknown (Scav Prototype Demo)",
@@ -3825,7 +3825,7 @@
    "file": "games/here-comes-niko.json",
    "source": "custom",
    "apworld": "hcniko.apworld",
-   "world_version": "0.8.6",
+   "world_version": "0.8.7",
    "guides": "guides/here-comes-niko.json",
    "sheet": {
     "game": "Here Comes Niko!",
@@ -4880,7 +4880,7 @@
    "file": "games/love-live-school-idol-festival.json",
    "source": "custom",
    "apworld": "llsif.apworld",
-   "world_version": "0.1.0",
+   "world_version": "0.2.0",
    "guides": "guides/love-live-school-idol-festival.json",
    "sheet": {
     "game": "Love Live! School idol festival",
@@ -5494,7 +5494,7 @@
    "file": "games/metroid-samus-returns.json",
    "source": "custom",
    "apworld": "msr.apworld",
-   "world_version": "0.3.2",
+   "world_version": "0.4.0",
    "guides": "guides/metroid-samus-returns.json",
    "sheet": {
     "game": "Metroid: Samus Returns",
@@ -6383,7 +6383,7 @@
    "file": "games/paper-mario.json",
    "source": "custom",
    "apworld": "papermario.apworld",
-   "world_version": "0.7.0",
+   "world_version": "0.7.1",
    "guides": "guides/paper-mario.json",
    "sheet": {
     "game": "Paper Mario 64",
@@ -6532,7 +6532,7 @@
    "file": "games/persona-5-royal-luigiarc.json",
    "source": "custom",
    "apworld": "p5r-luigiarc.apworld",
-   "world_version": "0.2.0",
+   "world_version": "0.3.0",
    "guides": "guides/persona-5-royal-luigiarc.json",
    "sheet": {
     "game": "Persona 5 Royal (luigiarc)",
@@ -8223,6 +8223,18 @@
    }
   },
   {
+   "game": "Sonic 3 & Knuckles",
+   "file": "games/sonic-3-knuckles.json",
+   "source": "custom",
+   "apworld": "s3k.apworld",
+   "world_version": "0.1.0",
+   "guides": "guides/sonic-3-knuckles.json",
+   "sheet": {
+    "game": "Sonic 3 & Knuckles",
+    "stability": "Unstable"
+   }
+  },
+  {
    "game": "Sonic Advance 2",
    "file": "games/sonic-advance-2.json",
    "source": "custom",
@@ -9254,7 +9266,7 @@
    "file": "games/the-grinch.json",
    "source": "custom",
    "apworld": "grinch.apworld",
-   "world_version": "1.6.6",
+   "world_version": "1.6.7",
    "guides": "guides/the-grinch.json",
    "sheet": {
     "game": "The Grinch",
@@ -9374,7 +9386,7 @@
    "file": "games/the-legend-of-zelda-four-swords-adventures.json",
    "source": "custom",
    "apworld": "ZeldaFSA.apworld",
-   "world_version": "0.1.0",
+   "world_version": "0.1.2",
    "guides": "guides/the-legend-of-zelda-four-swords-adventures.json",
    "sheet": {
     "game": "The Legend of Zelda: Four Swords Adventure",
@@ -10249,6 +10261,18 @@
    }
   },
   {
+   "game": "Viva Pinata: Trouble in Paradise",
+   "file": "games/viva-pinata-trouble-in-paradise.json",
+   "source": "custom",
+   "apworld": "vp_tip.apworld",
+   "world_version": "0.0.1",
+   "guides": "guides/viva-pinata-trouble-in-paradise.json",
+   "sheet": {
+    "game": "Viva Piñata: Trouble in Paradise",
+    "stability": "Unstable"
+   }
+  },
+  {
    "game": "VIVIDLOPE",
    "file": "games/vividlope.json",
    "source": "custom",
@@ -10668,7 +10692,7 @@
    "file": "games/y2roll.json",
    "source": "custom",
    "apworld": "y2roll.apworld",
-   "world_version": "0.0.6",
+   "world_version": "0.0.7",
    "guides": "guides/y2roll.json",
    "sheet": {
     "game": "Y2ROLL",
@@ -11048,7 +11072,7 @@
   "pokemon_hgss": "worlds.Files.ImproperlyConfiguredAutoPatchError: Two auto patch containers are using the same file extension: <class 'worlds.pokemon_hgss.rom.PokemonHeartgoldPatch'>, <class 'output_patch.HeartGoldProcedurePatch'>",
   "pokemon_xy": "ModuleNotFoundError: No module named 'worlds.pokemon_xy'",
   "postal2": "AssertionError: Choice option 'random' cannot be manually assigned.",
-  "Salt and Sanctuary": "Did not load /tmp/tmp8n4pnwnl/tmpy5g0b363/custom_worlds/salt_and_sanctuary.apworld as its maximum core version Version(major=0, minor=6, build=6) is lower than current core version Version(major=0, minor=6, build=8).",
+  "Salt and Sanctuary": "Did not load /tmp/tmpya4ucwaf/tmp35pbh1r9/custom_worlds/salt_and_sanctuary.apworld as its maximum core version Version(major=0, minor=6, build=6) is lower than current core version Version(major=0, minor=6, build=8).",
   "scooby_doo_unmasked": "AssertionError: Choice option 'random' cannot be manually assigned.",
   "shapez_2": "TypeError: unsupported operand type(s) for +: 'NoneType' and 'str'",
   "smash64": "AssertionError: Choice option 'random' cannot be manually assigned.",
