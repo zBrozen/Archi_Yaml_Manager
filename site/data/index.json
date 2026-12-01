@@ -1,6 +1,6 @@
 {
  "ap_version": "0.6.8",
- "generated_at": "2026-11-30T16:43:24+00:00",
+ "generated_at": "2026-12-01T23:36:36+00:00",
  "games": [
   {
    "game": "'Weird Al' Yankovic Discography",
@@ -247,7 +247,7 @@
    "file": "games/alabaster-dawn.json",
    "source": "custom",
    "apworld": "alabaster_dawn.apworld",
-   "world_version": "0.2.2",
+   "world_version": "0.3.0",
    "guides": "guides/alabaster-dawn.json",
    "sheet": {
     "game": "Alabaster Dawn",
@@ -1064,6 +1064,19 @@
    }
   },
   {
+   "game": "Bomberman Land Touch! 2",
+   "file": "games/bomberman-land-touch-2.json",
+   "source": "custom",
+   "apworld": "bomberman_land_2.apworld",
+   "world_version": "0.0.1",
+   "guides": "guides/bomberman-land-touch-2.json",
+   "sheet": {
+    "game": "Bomberman Land Touch! 2",
+    "stability": "Unstable",
+    "pr_status": "Not PRing"
+   }
+  },
+  {
    "game": "Bomberman Quest",
    "file": "games/bomberman-quest.json",
    "source": "custom",
@@ -1262,7 +1275,7 @@
    "file": "games/c-c-reloaded.json",
    "source": "custom",
    "apworld": "cnc_reloaded.apworld",
-   "world_version": "2.5.0",
+   "world_version": "2.6.0",
    "guides": "guides/c-c-reloaded.json",
    "sheet": {
     "game": "C&C Reloaded",
@@ -1856,7 +1869,7 @@
    "file": "games/crash-bandicoot-n-sane-trilogy.json",
    "source": "custom",
    "apworld": "crash_nst.apworld",
-   "world_version": "1.0.8",
+   "world_version": "1.1.0",
    "guides": "guides/crash-bandicoot-n-sane-trilogy.json",
    "sheet": {
     "game": "Crash Bandicoot N. Sane Trilogy",
@@ -2424,7 +2437,7 @@
    "file": "games/dome-keeper.json",
    "source": "custom",
    "apworld": "dome_keeper.apworld",
-   "world_version": "2.1.3",
+   "world_version": "2.1.4",
    "guides": "guides/dome-keeper.json",
    "sheet": {
     "game": "Dome Keeper",
@@ -3982,7 +3995,7 @@
    "file": "games/homura-hime.json",
    "source": "custom",
    "apworld": "homura_hime.apworld",
-   "world_version": "0.4.4",
+   "world_version": "0.4.5",
    "guides": "guides/homura-hime.json",
    "sheet": {
     "game": "Homura-Hime",
@@ -4917,6 +4930,18 @@
    "guides": "guides/lufia-ii-ancient-cave.json"
   },
   {
+   "game": "Luftrausers",
+   "file": "games/luftrausers.json",
+   "source": "custom",
+   "apworld": "luftrausers.apworld",
+   "world_version": "0.1.2",
+   "guides": "guides/luftrausers.json",
+   "sheet": {
+    "game": "Luftrausers",
+    "stability": "Unstable"
+   }
+  },
+  {
    "game": "Luigi's Mansion",
    "file": "games/luigi-s-mansion.json",
    "source": "custom",
@@ -4978,7 +5003,7 @@
    "guides": "guides/manic-miners.json",
    "sheet": {
     "game": "LEGO Rock Raiders/Manic Miners",
-    "stability": "Unstable"
+    "stability": "Stable"
    }
   },
   {
@@ -5375,7 +5400,7 @@
    "file": "games/mental-omega.json",
    "source": "custom",
    "apworld": "mental_omega.apworld",
-   "world_version": "1.52.0",
+   "world_version": "1.53.0",
    "guides": "guides/mental-omega.json",
    "sheet": {
     "game": "Command & Conquer: Mental Omega",
@@ -6287,7 +6312,7 @@
    "file": "games/outer-wilds.json",
    "source": "custom",
    "apworld": "outer_wilds.apworld",
-   "world_version": "1.4.2",
+   "world_version": "1.4.3",
    "guides": "guides/outer-wilds.json",
    "sheet": {
     "game": "Outer Wilds",
@@ -6635,7 +6660,7 @@
    "file": "games/pizza-tower.json",
    "source": "custom",
    "apworld": "pizza_tower.apworld",
-   "world_version": "1.3.3",
+   "world_version": "4.0.0",
    "guides": "guides/pizza-tower.json",
    "sheet": {
     "game": "Pizza Tower",
@@ -6753,7 +6778,7 @@
    "file": "games/pokemon-black-and-white.json",
    "source": "custom",
    "apworld": "pokemon_bw.apworld",
-   "world_version": "0.4.6",
+   "world_version": "0.4.7",
    "guides": "guides/pokemon-black-and-white.json",
    "sheet": {
     "game": "Pokémon Black and White",
@@ -6766,7 +6791,7 @@
    "file": "games/pokemon-crystal.json",
    "source": "custom",
    "apworld": "pokemon_crystal.apworld",
-   "world_version": "6.0.6",
+   "world_version": "6.0.7",
    "guides": "guides/pokemon-crystal.json",
    "sheet": {
     "game": "Pokémon Crystal",
@@ -8065,7 +8090,7 @@
    "guides": "guides/slay-the-spire-ii.json",
    "sheet": {
     "game": "Slay the Spire 2",
-    "stability": "Unstable"
+    "stability": "Stable"
    }
   },
   {
@@ -9386,7 +9411,7 @@
    "file": "games/the-legend-of-zelda-four-swords-adventures.json",
    "source": "custom",
    "apworld": "ZeldaFSA.apworld",
-   "world_version": "0.1.2",
+   "world_version": "0.1.3",
    "guides": "guides/the-legend-of-zelda-four-swords-adventures.json",
    "sheet": {
     "game": "The Legend of Zelda: Four Swords Adventure",
@@ -9639,7 +9664,7 @@
    "file": "games/tony-hawk-s-pro-skater-3.json",
    "source": "custom",
    "apworld": "thps3.apworld",
-   "world_version": "1.0.7",
+   "world_version": "1.0.8",
    "guides": "guides/tony-hawk-s-pro-skater-3.json",
    "sheet": {
     "game": "Tony Hawk's Pro Skater 3",
@@ -9726,7 +9751,7 @@
    "file": "games/toy-story-2.json",
    "source": "custom",
    "apworld": "toystory2.apworld",
-   "world_version": "3.4.0",
+   "world_version": "3.4.1",
    "guides": "guides/toy-story-2.json",
    "sheet": {
     "game": "Toy Story 2 (PS1)",
@@ -10265,7 +10290,7 @@
    "file": "games/viva-pinata-trouble-in-paradise.json",
    "source": "custom",
    "apworld": "vp_tip.apworld",
-   "world_version": "0.0.1",
+   "world_version": "0.0.2",
    "guides": "guides/viva-pinata-trouble-in-paradise.json",
    "sheet": {
     "game": "Viva Piñata: Trouble in Paradise",
@@ -11072,7 +11097,7 @@
   "pokemon_hgss": "worlds.Files.ImproperlyConfiguredAutoPatchError: Two auto patch containers are using the same file extension: <class 'worlds.pokemon_hgss.rom.PokemonHeartgoldPatch'>, <class 'output_patch.HeartGoldProcedurePatch'>",
   "pokemon_xy": "ModuleNotFoundError: No module named 'worlds.pokemon_xy'",
   "postal2": "AssertionError: Choice option 'random' cannot be manually assigned.",
-  "Salt and Sanctuary": "Did not load /tmp/tmpya4ucwaf/tmp35pbh1r9/custom_worlds/salt_and_sanctuary.apworld as its maximum core version Version(major=0, minor=6, build=6) is lower than current core version Version(major=0, minor=6, build=8).",
+  "Salt and Sanctuary": "Did not load /tmp/tmpyekzz15o/tmpa7y8zbi3/custom_worlds/salt_and_sanctuary.apworld as its maximum core version Version(major=0, minor=6, build=6) is lower than current core version Version(major=0, minor=6, build=8).",
   "scooby_doo_unmasked": "AssertionError: Choice option 'random' cannot be manually assigned.",
   "shapez_2": "TypeError: unsupported operand type(s) for +: 'NoneType' and 'str'",
   "smash64": "AssertionError: Choice option 'random' cannot be manually assigned.",

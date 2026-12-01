@@ -264,14 +264,14 @@
  },
  {
   "game": "Alabaster Dawn",
-  "version": "0.2.2",
+  "version": "0.3.0",
   "authors": [
    "Satisha"
   ],
   "file": "alabaster_dawn.apworld",
   "source": "https://github.com/Satisha10/AlabasterDawnAPClient",
   "license": "MIT",
-  "license_url": "https://github.com/Satisha10/AlabasterDawnAPClient/blob/HEAD/LICENCE",
+  "license_url": "https://github.com/Satisha10/AlabasterDawnAPClient/blob/HEAD/LICENSE",
   "copyright": [
    "Copyright (c) 2026 Satisha10"
   ],
@@ -280,8 +280,8 @@
    "stability": "Stable",
    "platform": "PC"
   },
-  "download": "https://github.com/Satisha10/AlabasterDawnAPClient/releases/download/v0.2.3/alabaster_dawn.apworld",
-  "release": "https://github.com/Satisha10/AlabasterDawnAPClient/releases/tag/v0.2.3",
+  "download": "https://github.com/Satisha10/AlabasterDawnAPClient/releases/download/v0.3.0/alabaster_dawn.apworld",
+  "release": "https://github.com/Satisha10/AlabasterDawnAPClient/releases/tag/v0.3.0",
   "links": [
    "https://github.com/Satisha10/AlabasterDawnAPClient/releases/latest"
   ]
@@ -1814,6 +1814,33 @@
   ]
  },
  {
+  "game": "Bomberman Land Touch! 2",
+  "version": "0.0.1",
+  "authors": [
+   "Pika"
+  ],
+  "file": "bomberman_land_2.apworld",
+  "source": "https://github.com/frieseca/APBombermanLand2Touch",
+  "license": "MIT",
+  "license_url": "https://github.com/frieseca/APBombermanLand2Touch/blob/HEAD/LICENSE",
+  "copyright": [
+   "Copyright (c) 2017 LLCoolDave",
+   "Copyright (c) 2025 Berserker66",
+   "Copyright (c) 2022 CaitSith2",
+   "Copyright (c) 2021 LegendaryLinux"
+  ],
+  "sheet": {
+   "game": "Bomberman Land Touch! 2",
+   "stability": "Unstable",
+   "pr_status": "Not PRing"
+  },
+  "download": "https://github.com/frieseca/APBombermanLand2Touch/releases/download/v1.0.0/bomberman_land_2.apworld",
+  "release": "https://github.com/frieseca/APBombermanLand2Touch/releases/tag/v1.0.0",
+  "links": [
+   "https://github.com/frieseca/APBombermanLand2Touch/releases/latest"
+  ]
+ },
+ {
   "game": "Bomberman Quest",
   "version": "0.1.2",
   "authors": [
@@ -2494,7 +2521,7 @@
  },
  {
   "game": "C&C Reloaded",
-  "version": "2.5.0",
+  "version": "2.6.0",
   "authors": [
    "C&C Reloaded Randomizer contributors"
   ],
@@ -2510,8 +2537,8 @@
    "stability": "Unstable",
    "pr_status": "Not PRing"
   },
-  "download": "https://github.com/Heinki/Reloaded-Randomizer/releases/download/V2.5/cnc_reloaded.apworld",
-  "release": "https://github.com/Heinki/Reloaded-Randomizer/releases/tag/V2.5",
+  "download": "https://github.com/Heinki/Reloaded-Randomizer/releases/download/V2.6/cnc_reloaded.apworld",
+  "release": "https://github.com/Heinki/Reloaded-Randomizer/releases/tag/V2.6",
   "links": [
    "https://github.com/Heinki/Reloaded-Randomizer/releases"
   ]
@@ -3156,7 +3183,7 @@
  },
  {
   "game": "Crash Bandicoot N. Sane Trilogy",
-  "version": "1.0.8",
+  "version": "1.1.0",
   "authors": [
    "Rando"
   ],
@@ -3170,8 +3197,8 @@
    "stability": "Unstable",
    "platform": "PC"
   },
-  "download": "https://github.com/randomcodegen/CrashNST-AP/releases/download/1.0.8/crash_nst.apworld",
-  "release": "https://github.com/randomcodegen/CrashNST-AP/releases/tag/1.0.8",
+  "download": "https://github.com/randomcodegen/CrashNST-AP/releases/download/1.1.0/crash_nst.apworld",
+  "release": "https://github.com/randomcodegen/CrashNST-AP/releases/tag/1.1.0",
   "links": [
    "https://github.com/randomcodegen/CrashNST-AP/releases/latest"
   ]
@@ -4207,7 +4234,7 @@
  },
  {
   "game": "Dome Keeper",
-  "version": "2.1.3",
+  "version": "2.1.4",
   "authors": [
    "Arrcival"
   ],
@@ -4226,8 +4253,8 @@
    "stability": "Stable",
    "platform": "PC"
   },
-  "download": "https://github.com/Arrcival/ArchipelagoDK/releases/download/v2.1.3/dome_keeper.apworld",
-  "release": "https://github.com/Arrcival/ArchipelagoDK/releases/tag/v2.1.3",
+  "download": "https://github.com/Arrcival/ArchipelagoDK/releases/download/v2.1.4/dome_keeper.apworld",
+  "release": "https://github.com/Arrcival/ArchipelagoDK/releases/tag/v2.1.4",
   "links": [
    "https://github.com/Arrcival/ArchipelagoDK/releases/latest"
   ]
@@ -5910,8 +5937,8 @@
    "stability": "Unstable",
    "pr_status": "Not PRing"
   },
-  "download": "https://github.com/remigranotier/geoguessr-archipelago/releases/download/v0.2.3/geoguessr.apworld",
-  "release": "https://github.com/remigranotier/geoguessr-archipelago/releases/tag/v0.2.3",
+  "download": "https://github.com/remigranotier/geoguessr-archipelago/releases/download/v0.2.4/geoguessr.apworld",
+  "release": "https://github.com/remigranotier/geoguessr-archipelago/releases/tag/v0.2.4",
   "links": [
    "https://github.com/remigranotier/geoguessr-archipelago/releases/latest"
   ]
@@ -6913,7 +6940,7 @@
  },
  {
   "game": "Homura-Hime",
-  "version": "0.4.4",
+  "version": "0.4.5",
   "authors": [
    "Kevin Anderson"
   ],
@@ -6929,8 +6956,8 @@
    "stability": "Unstable",
    "platform": "PC"
   },
-  "download": "https://github.com/Kevanderson97/homura-hime-archipelago/releases/download/v0.4.4/homura_hime.apworld",
-  "release": "https://github.com/Kevanderson97/homura-hime-archipelago/releases/tag/v0.4.4",
+  "download": "https://github.com/Kevanderson97/homura-hime-archipelago/releases/download/v0.4.5/homura_hime.apworld",
+  "release": "https://github.com/Kevanderson97/homura-hime-archipelago/releases/tag/v0.4.5",
   "links": [
    "https://github.com/Kevanderson97/homura-hime-archipelago/releases"
   ]
@@ -7505,8 +7532,8 @@
    "stability": "Unstable",
    "platform": "PS2"
   },
-  "download": "https://github.com/narramoment/Archipelago/releases/download/1.2.0/jakii.apworld",
-  "release": "https://github.com/narramoment/Archipelago/releases/tag/1.2.0",
+  "download": "https://github.com/narramoment/Archipelago/releases/download/1.2.1/jakii.apworld",
+  "release": "https://github.com/narramoment/Archipelago/releases/tag/1.2.1",
   "links": [
    "https://github.com/narramoment/Archipelago/releases/latest"
   ]
@@ -7832,8 +7859,8 @@
    "game": "Kingdom Hearts Dream Drop Distance",
    "stability": "Unstable"
   },
-  "download": "https://github.com/LuxMake/Archipelago-KHDDD/releases/download/0.7.1/khddd.apworld",
-  "release": "https://github.com/LuxMake/Archipelago-KHDDD/releases/tag/0.7.1",
+  "download": "https://github.com/LuxMake/Archipelago-KHDDD/releases/download/0.7.2/khddd.apworld",
+  "release": "https://github.com/LuxMake/Archipelago-KHDDD/releases/tag/0.7.2",
   "links": [
    "https://github.com/LuxMake/Archipelago-KHDDD/releases/latest"
   ]
@@ -8165,8 +8192,8 @@
    "game": "LEGO Star Wars III (Wii)",
    "stability": "Unstable"
   },
-  "download": "https://github.com/Newtboy/Newtboy-LSW3-Archipelago/releases/download/Release-1.4/lsw3.apworld",
-  "release": "https://github.com/Newtboy/Newtboy-LSW3-Archipelago/releases/tag/Release-1.4",
+  "download": "https://github.com/Newtboy/LSW3-Archipelago/releases/download/Release-1.4/lsw3.apworld",
+  "release": "https://github.com/Newtboy/LSW3-Archipelago/releases/tag/Release-1.4",
   "links": [
    "https://github.com/Newtboy/Newtboy-LSW3-Archipelago/releases/latest"
   ]
@@ -8519,8 +8546,8 @@
    "platform": "Android/iOS",
    "list": "index"
   },
-  "download": "https://github.com/heylookitsweb/LLSIF-AP/releases/download/v0.2.0/llsif.apworld",
-  "release": "https://github.com/heylookitsweb/LLSIF-AP/releases/tag/v0.2.0",
+  "download": "https://github.com/heylookitsweb/LLSIF-AP/releases/download/v0.2.1/llsif.apworld",
+  "release": "https://github.com/heylookitsweb/LLSIF-AP/releases/tag/v0.2.1",
   "links": [
    "https://github.com/heylookitsweb/LLSIF-AP/releases"
   ]
@@ -8545,6 +8572,29 @@
   "release": "https://github.com/Littlemuzz5/Luck-Be-a-Landlord-AP/releases/tag/Beta_1.3.3",
   "links": [
    "https://github.com/Littlemuzz5/Luck-Be-a-Landlord-AP/releases"
+  ]
+ },
+ {
+  "game": "Luftrausers",
+  "version": "0.1.2",
+  "authors": [
+   "lindenk"
+  ],
+  "file": "luftrausers.apworld",
+  "source": "https://github.com/Lindenk/luftrapelago",
+  "license": "MIT",
+  "license_url": "https://github.com/Lindenk/luftrapelago/blob/HEAD/LICENSE",
+  "copyright": [
+   "Copyright (c) [year] [fullname]"
+  ],
+  "sheet": {
+   "game": "Luftrausers",
+   "stability": "Unstable"
+  },
+  "download": "https://github.com/Lindenk/luftrapelago/releases/download/v0.1.2/luftrausers.apworld",
+  "release": "https://github.com/Lindenk/luftrapelago/releases/tag/v0.1.2",
+  "links": [
+   "https://github.com/Lindenk/luftrapelago/releases/latest"
   ]
  },
  {
@@ -8642,7 +8692,7 @@
   ],
   "sheet": {
    "game": "LEGO Rock Raiders/Manic Miners",
-   "stability": "Unstable"
+   "stability": "Stable"
   },
   "download": "https://github.com/fogmike/Archipelago_ManicMiners/releases/download/v1.6.1/manicminers.apworld",
   "release": "https://github.com/fogmike/Archipelago_ManicMiners/releases/tag/v1.6.1",
@@ -9260,7 +9310,7 @@
  },
  {
   "game": "Mental Omega",
-  "version": "1.52.0",
+  "version": "1.53.0",
   "authors": [
    "Mental Omega Randomizer contributors"
   ],
@@ -9276,8 +9326,8 @@
    "stability": "Unstable",
    "pr_status": "Not PRing"
   },
-  "download": "https://github.com/Heinki/Mental-Omega-Randomizer/releases/download/V1.52/mental_omega.apworld",
-  "release": "https://github.com/Heinki/Mental-Omega-Randomizer/releases/tag/V1.52",
+  "download": "https://github.com/Heinki/Mental-Omega-Randomizer/releases/download/V1.53/mental_omega.apworld",
+  "release": "https://github.com/Heinki/Mental-Omega-Randomizer/releases/tag/V1.53",
   "links": [
    "https://github.com/Heinki/Mental-Omega-Randomizer/releases/latest"
   ]
@@ -9405,8 +9455,8 @@
    "stability": "Stable",
    "platform": "GBA"
   },
-  "download": "https://github.com/StalledStorm/ArchipelagoMine/releases/download/v1.23.0/metroidfusion.apworld",
-  "release": "https://github.com/StalledStorm/ArchipelagoMine/releases/tag/v1.23.0",
+  "download": "https://github.com/StalledStorm/ArchipelagoMine/releases/download/v1.23.2/metroidfusion.apworld",
+  "release": "https://github.com/StalledStorm/ArchipelagoMine/releases/tag/v1.23.2",
   "links": [
    "https://github.com/StalledStorm/ArchipelagoMine/releases?q=Fusion&expanded=true"
   ]
@@ -11007,7 +11057,7 @@
  },
  {
   "game": "Outer Wilds",
-  "version": "1.4.2",
+  "version": "1.4.3",
   "authors": [],
   "file": "outer_wilds.apworld",
   "source": "https://github.com/Ixrec/OuterWildsArchipelagoRandomizer",
@@ -11022,8 +11072,8 @@
    "pr_status": "Not PRing",
    "platform": "PC"
   },
-  "download": "https://github.com/IxrecsRandomizers/OuterWildsArchipelagoRandomizer/releases/download/v1.4.2/outer_wilds.apworld",
-  "release": "https://github.com/IxrecsRandomizers/OuterWildsArchipelagoRandomizer/releases/tag/v1.4.2",
+  "download": "https://github.com/IxrecsRandomizers/OuterWildsArchipelagoRandomizer/releases/download/v1.4.3/outer_wilds.apworld",
+  "release": "https://github.com/IxrecsRandomizers/OuterWildsArchipelagoRandomizer/releases/tag/v1.4.3",
   "links": [
    "https://github.com/Ixrec/OuterWildsArchipelagoRandomizer/releases/latest"
   ]
@@ -11633,7 +11683,7 @@
  },
  {
   "game": "Pizza Tower",
-  "version": "1.3.3",
+  "version": "4.0.0",
   "authors": [
    "Skizzers",
    "Mitchell",
@@ -11654,8 +11704,8 @@
    "stability": "Stable",
    "platform": "PC"
   },
-  "download": "https://github.com/unsafetyskizzers/Archipelago/releases/download/1.3.3/pizza_tower.apworld",
-  "release": "https://github.com/unsafetyskizzers/Archipelago/releases/tag/1.3.3",
+  "download": "https://github.com/unsafetyskizzers/Archipelago/releases/download/4.0.0/pizza_tower.apworld",
+  "release": "https://github.com/unsafetyskizzers/Archipelago/releases/tag/4.0.0",
   "links": [
    "https://github.com/unsafetyskizzers/Archipelago/releases/latest/"
   ]
@@ -11846,8 +11896,8 @@
    "platform": "Web",
    "list": "index"
   },
-  "download": "https://github.com/Hallstead/AP-Pokeclicker/releases/download/Apworld-v0.2.0/pokeclicker.apworld",
-  "release": "https://github.com/Hallstead/AP-Pokeclicker/releases/tag/Apworld-v0.2.0",
+  "download": "https://github.com/Hallstead/AP-Pokeclicker/releases/download/Apworld-v0.2.1/pokeclicker.apworld",
+  "release": "https://github.com/Hallstead/AP-Pokeclicker/releases/tag/Apworld-v0.2.1",
   "links": [
    "https://github.com/Hallstead/AP-Pokeclicker/releases"
   ]
@@ -11883,7 +11933,7 @@
  },
  {
   "game": "Pokemon Black and White",
-  "version": "0.4.6",
+  "version": "0.4.7",
   "authors": [
    "BlastSlimey"
   ],
@@ -11898,15 +11948,15 @@
    "stability": "Stable",
    "platform": "DS"
   },
-  "download": "https://github.com/BlastSlimey/PokemonBWAP/releases/download/0.4.6/pokemon_bw.apworld",
-  "release": "https://github.com/BlastSlimey/PokemonBWAP/releases/tag/0.4.6",
+  "download": "https://github.com/BlastSlimey/PokemonBWAP/releases/download/0.4.7/pokemon_bw.apworld",
+  "release": "https://github.com/BlastSlimey/PokemonBWAP/releases/tag/0.4.7",
   "links": [
    "https://github.com/BlastSlimey/PokemonBWAP/releases/latest"
   ]
  },
  {
   "game": "Pokemon Crystal",
-  "version": "6.0.6",
+  "version": "6.0.7",
   "authors": [
    "gerbiljames"
   ],
@@ -11925,8 +11975,8 @@
    "pr_status": "Not PRing",
    "platform": "GBC"
   },
-  "download": "https://github.com/gerbiljames/Archipelago-Crystal/releases/download/6.0.6/pokemon_crystal.apworld",
-  "release": "https://github.com/gerbiljames/Archipelago-Crystal/releases/tag/6.0.6",
+  "download": "https://github.com/gerbiljames/Archipelago-Crystal/releases/download/6.0.7/pokemon_crystal.apworld",
+  "release": "https://github.com/gerbiljames/Archipelago-Crystal/releases/tag/6.0.7",
   "links": [
    "https://github.com/gerbiljames/Archipelago/releases/latest"
   ]
@@ -14359,10 +14409,10 @@
   "copyright": [],
   "sheet": {
    "game": "Slay the Spire 2",
-   "stability": "Unstable"
+   "stability": "Stable"
   },
-  "download": "https://github.com/dlueben1/Slay-the-Spire-2-Archipelago/releases/download/2.2.5/spire2.apworld",
-  "release": "https://github.com/dlueben1/Slay-the-Spire-2-Archipelago/releases/tag/2.2.5",
+  "download": "https://github.com/dlueben1/Slay-the-Spire-2-Archipelago/releases/download/2.2.7/spire2.apworld",
+  "release": "https://github.com/dlueben1/Slay-the-Spire-2-Archipelago/releases/tag/2.2.7",
   "links": [
    "https://github.com/dlueben1/Slay-the-Spire-2-Archipelago/releases"
   ]
@@ -16561,7 +16611,7 @@
  },
  {
   "game": "The Legend of Zelda: Four Swords Adventures",
-  "version": "0.1.2",
+  "version": "0.1.3",
   "authors": [
    "Drogings"
   ],
@@ -16579,8 +16629,8 @@
    "game": "The Legend of Zelda: Four Swords Adventure",
    "stability": "Unstable"
   },
-  "download": "https://github.com/Drogebot/Archipelago-zfsa/releases/download/v0.1.2/ZeldaFSA.apworld",
-  "release": "https://github.com/Drogebot/Archipelago-zfsa/releases/tag/v0.1.2",
+  "download": "https://github.com/Drogebot/Archipelago-zfsa/releases/download/v0.1.3/ZeldaFSA.apworld",
+  "release": "https://github.com/Drogebot/Archipelago-zfsa/releases/tag/v0.1.3",
   "links": [
    "https://github.com/Drogebot/Archipelago-zfsa/releases/latest"
   ]
@@ -17118,7 +17168,7 @@
  },
  {
   "game": "Tony Hawk's Pro Skater 3",
-  "version": "1.0.7",
+  "version": "1.0.8",
   "authors": [
    "Rando"
   ],
@@ -17134,8 +17184,8 @@
    "platform": "PC",
    "list": "index"
   },
-  "download": "https://github.com/randomcodegen/partymod-thps3_ap/releases/download/1.0.7/thps3.apworld",
-  "release": "https://github.com/randomcodegen/partymod-thps3_ap/releases/tag/1.0.7",
+  "download": "https://github.com/randomcodegen/partymod-thps3_ap/releases/download/1.0.8/thps3.apworld",
+  "release": "https://github.com/randomcodegen/partymod-thps3_ap/releases/tag/1.0.8",
   "links": [
    "https://github.com/randomcodegen/partymod-thps3_ap/releases"
   ]
@@ -17295,7 +17345,7 @@
  },
  {
   "game": "Toy Story 2",
-  "version": "3.4.0",
+  "version": "3.4.1",
   "authors": [
    "imklubb"
   ],
@@ -17308,8 +17358,8 @@
    "game": "Toy Story 2 (PS1)",
    "stability": "Stable"
   },
-  "download": "https://github.com/imklubb/Archipelago-Toy-Story-2/releases/download/3.4.0/toystory2.apworld",
-  "release": "https://github.com/imklubb/Archipelago-Toy-Story-2/releases/tag/3.4.0",
+  "download": "https://github.com/woodys-workshop/Archipelago-Toy-Story-2/releases/download/3.4.1/toystory2.apworld",
+  "release": "https://github.com/woodys-workshop/Archipelago-Toy-Story-2/releases/tag/3.4.1",
   "links": [
    "https://github.com/imklubb/Archipelago-Toy-Story-2/releases/latest"
   ]
@@ -18278,7 +18328,7 @@
  },
  {
   "game": "Viva Pinata: Trouble in Paradise",
-  "version": "0.0.1",
+  "version": "0.0.2",
   "authors": [
    "Kirbyfanner"
   ],
@@ -18291,8 +18341,8 @@
    "game": "Viva Piñata: Trouble in Paradise",
    "stability": "Unstable"
   },
-  "download": "https://github.com/dlueben1/Viva-Pinata-TiP-Archipelago/releases/download/v0.0.1-alpha/vp_tip.apworld",
-  "release": "https://github.com/dlueben1/Viva-Pinata-TiP-Archipelago/releases/tag/v0.0.1-alpha",
+  "download": "https://github.com/dlueben1/Viva-Pinata-TiP-Archipelago/releases/download/v0.0.2-alpha/vp_tip.apworld",
+  "release": "https://github.com/dlueben1/Viva-Pinata-TiP-Archipelago/releases/tag/v0.0.2-alpha",
   "links": [
    "https://github.com/dlueben1/Viva-Pinata-TiP-Archipelago/releases/latest"
   ]
