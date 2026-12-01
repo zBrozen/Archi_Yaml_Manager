@@ -4380,6 +4380,13 @@
    "wikidata": "Q7547453",
    "checked": "2026-11-03"
   },
+  "Sonic 3 & Knuckles": {
+   "genres": [
+    "plateforme"
+   ],
+   "wikidata": "Q10373364",
+   "checked": "2026-12-01"
+  },
   "Sonic Advance 2": {
    "genres": [
     "plateforme"
@@ -5434,6 +5441,13 @@
    ],
    "wikidata": "Q122377340",
    "checked": "2026-11-03"
+  },
+  "Viva Pinata: Trouble in Paradise": {
+   "genres": [
+    "simulation"
+   ],
+   "wikidata": "Q1620251",
+   "checked": "2026-12-01"
   },
   "VIVIDLOPE": {
    "genres": [
