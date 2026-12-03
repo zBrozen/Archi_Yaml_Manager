@@ -1966,7 +1966,7 @@
  },
  {
   "game": "Bubble Bobble",
-  "version": "1.2.4",
+  "version": "1.2.6",
   "authors": [
    "Sensokaeru"
   ],
@@ -1980,8 +1980,8 @@
    "stability": "Unstable",
    "platform": "NES"
   },
-  "download": "https://github.com/sensokaeru/bubblebobbleAP/releases/download/v1.2.4/bubblebobble.apworld",
-  "release": "https://github.com/sensokaeru/bubblebobbleAP/releases/tag/v1.2.4",
+  "download": "https://github.com/sensokaeru/bubblebobbleAP/releases/download/v1.2.6/bubblebobble.apworld",
+  "release": "https://github.com/sensokaeru/bubblebobbleAP/releases/tag/v1.2.6",
   "links": [
    "https://github.com/sensokaeru/bubblebobbleAP/releases"
   ]
@@ -2749,8 +2749,8 @@
    "game": "Civilization IV",
    "stability": "Unstable"
   },
-  "download": "https://github.com/VincentBorchardt/Civ4-Archipelago-Mod/releases/download/Alpha_0_4_1/civ_4.apworld",
-  "release": "https://github.com/VincentBorchardt/Civ4-Archipelago-Mod/releases/tag/Alpha_0_4_1",
+  "download": "https://github.com/VincentBorchardt/Civ4-Archipelago-Mod/releases/download/Beta_0.5.0/civ_4.apworld",
+  "release": "https://github.com/VincentBorchardt/Civ4-Archipelago-Mod/releases/tag/Beta_0.5.0",
   "links": [
    "https://github.com/VincentBorchardt/Civ4-Archipelago-Mod/releases/latest"
   ]
@@ -3530,7 +3530,7 @@
  },
  {
   "game": "Cult of the Lamb",
-  "version": "0.9.7",
+  "version": "0.10.0",
   "authors": [
    "IanCichy"
   ],
@@ -3546,8 +3546,8 @@
    "stability": "Unstable",
    "platform": "PC"
   },
-  "download": "https://github.com/IanCichy/CultOfTheLamb_Archipelago/releases/download/v0.9.7/cult_of_the_lamb.apworld",
-  "release": "https://github.com/IanCichy/CultOfTheLamb_Archipelago/releases/tag/v0.9.7",
+  "download": "https://github.com/IanCichy/CultOfTheLamb_Archipelago/releases/download/v0.10.0/cult_of_the_lamb.apworld",
+  "release": "https://github.com/IanCichy/CultOfTheLamb_Archipelago/releases/tag/v0.10.0",
   "links": [
    "https://github.com/IanCichy/CultOfTheLamb_Archipelago/releases/latest"
   ]
@@ -4261,7 +4261,7 @@
  },
  {
   "game": "Donkey Kong 64",
-  "version": "2.0.10",
+  "version": "2.0.11",
   "authors": [
    "2dos",
    "AlmostSeagull",
@@ -4284,8 +4284,8 @@
    "stability": "Stable",
    "platform": "N64"
   },
-  "download": "https://github.com/2dos/DK64-Randomizer-Dev/releases/download/v2.0.10/dk64.apworld",
-  "release": "https://github.com/2dos/DK64-Randomizer-Dev/releases/tag/v2.0.10",
+  "download": "https://github.com/2dos/DK64-Randomizer-Dev/releases/download/v2.0.11/dk64.apworld",
+  "release": "https://github.com/2dos/DK64-Randomizer-Dev/releases/tag/v2.0.11",
   "links": [
    "https://github.com/2dos/DK64-Randomizer-Dev/releases/latest"
   ]
@@ -10490,7 +10490,7 @@
  },
  {
   "game": "Northgard",
-  "version": "2026.11.13",
+  "version": "2026.12.02",
   "authors": [
    "Chakraa"
   ],
@@ -10508,8 +10508,8 @@
    "platform": "PC",
    "list": "index"
   },
-  "download": "https://github.com/ChakraaThePanda/Archipelago-Northgard/releases/download/2026.11.13.2/northgard.apworld",
-  "release": "https://github.com/ChakraaThePanda/Archipelago-Northgard/releases/tag/2026.11.13.2",
+  "download": "https://github.com/ChakraaThePanda/Archipelago-Northgard/releases/download/2026.12.02/northgard.apworld",
+  "release": "https://github.com/ChakraaThePanda/Archipelago-Northgard/releases/tag/2026.12.02",
   "links": [
    "https://github.com/ChakraaThePanda/Archipelago-Northgard/releases"
   ]
@@ -10692,7 +10692,7 @@
  },
  {
   "game": "Okami HD",
-  "version": "0.5.5",
+  "version": "0.5.6",
   "authors": [
    "Axertin",
    "Ragmoa"
@@ -10712,8 +10712,8 @@
    "stability": "Unstable",
    "platform": "PC"
   },
-  "download": "https://github.com/Amapelago/world/releases/download/0.5.5/okamihd.apworld",
-  "release": "https://github.com/Amapelago/world/releases/tag/0.5.5",
+  "download": "https://github.com/Amapelago/world/releases/download/0.5.6/okamihd.apworld",
+  "release": "https://github.com/Amapelago/world/releases/tag/0.5.6",
   "links": [
    "https://github.com/Ragmoa/Archipelago/releases/latest"
   ]
@@ -11249,7 +11249,7 @@
  },
  {
   "game": "Paper Mario: The Thousand-Year Door",
-  "version": "0.14.1",
+  "version": "0.15.0",
   "authors": [
    "jamesbrq"
   ],
@@ -11266,8 +11266,8 @@
    "stability": "Stable",
    "platform": "GC"
   },
-  "download": "https://github.com/jamesbrq/ArchipelagoTTYD/releases/download/v0.14.1/ttyd.apworld",
-  "release": "https://github.com/jamesbrq/ArchipelagoTTYD/releases/tag/v0.14.1",
+  "download": "https://github.com/jamesbrq/ArchipelagoTTYD/releases/download/v0.15.0/ttyd.apworld",
+  "release": "https://github.com/jamesbrq/ArchipelagoTTYD/releases/tag/v0.15.0",
   "links": [
    "https://github.com/jamesbrq/ArchipelagoTTYD/releases/latest"
   ]
@@ -13997,7 +13997,7 @@
  },
  {
   "game": "shapez 2",
-  "version": "1.1.1",
+  "version": "1.1.2",
   "authors": [
    "BlastSlimey"
   ],
@@ -14013,8 +14013,8 @@
    "stability": "Unstable",
    "platform": "PC"
   },
-  "download": "https://github.com/BlastSlimey/2hapezipelago/releases/download/1.1.1/shapez_2.apworld",
-  "release": "https://github.com/BlastSlimey/2hapezipelago/releases/tag/1.1.1",
+  "download": "https://github.com/BlastSlimey/2hapezipelago/releases/download/1.1.2/shapez_2.apworld",
+  "release": "https://github.com/BlastSlimey/2hapezipelago/releases/tag/1.1.2",
   "links": [
    "https://github.com/BlastSlimey/2hapezipelago/releases"
   ]
@@ -18341,8 +18341,8 @@
    "game": "Viva Piñata: Trouble in Paradise",
    "stability": "Unstable"
   },
-  "download": "https://github.com/dlueben1/Viva-Pinata-TiP-Archipelago/releases/download/v0.0.2-alpha/vp_tip.apworld",
-  "release": "https://github.com/dlueben1/Viva-Pinata-TiP-Archipelago/releases/tag/v0.0.2-alpha",
+  "download": "https://github.com/dlueben1/Viva-Pinata-TiP-Archipelago/releases/download/v0.0.3-alpha/vp_tip.apworld",
+  "release": "https://github.com/dlueben1/Viva-Pinata-TiP-Archipelago/releases/tag/v0.0.3-alpha",
   "links": [
    "https://github.com/dlueben1/Viva-Pinata-TiP-Archipelago/releases/latest"
   ]

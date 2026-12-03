@@ -1,6 +1,6 @@
 {
  "ap_version": "0.6.8",
- "generated_at": "2026-12-01T23:36:36+00:00",
+ "generated_at": "2026-12-03T04:44:11+00:00",
  "games": [
   {
    "game": "'Weird Al' Yankovic Discography",
@@ -1150,7 +1150,7 @@
    "file": "games/bubble-bobble.json",
    "source": "custom",
    "apworld": "bubblebobble.apworld",
-   "world_version": "1.2.4",
+   "world_version": "1.2.6",
    "guides": "guides/bubble-bobble.json",
    "sheet": {
     "game": "Bubble Bobble",
@@ -2051,7 +2051,7 @@
    "file": "games/cult-of-the-lamb.json",
    "source": "custom",
    "apworld": "cult_of_the_lamb.apworld",
-   "world_version": "0.9.7",
+   "world_version": "0.10.0",
    "guides": "guides/cult-of-the-lamb.json",
    "sheet": {
     "game": "Cult of the Lamb",
@@ -2464,7 +2464,7 @@
    "file": "games/donkey-kong-64.json",
    "source": "custom",
    "apworld": "dk64.apworld",
-   "world_version": "2.0.10",
+   "world_version": "2.0.11",
    "guides": "guides/donkey-kong-64.json",
    "sheet": {
     "game": "Donkey Kong 64",
@@ -6012,7 +6012,7 @@
    "file": "games/northgard.json",
    "source": "custom",
    "apworld": "northgard.apworld",
-   "world_version": "2026.11.13",
+   "world_version": "2026.12.2",
    "guides": "guides/northgard.json",
    "sheet": {
     "game": "Northgard",
@@ -6125,7 +6125,7 @@
    "file": "games/okami-hd.json",
    "source": "custom",
    "apworld": "okamihd.apworld",
-   "world_version": "0.5.5",
+   "world_version": "0.5.6",
    "guides": "guides/okami-hd.json",
    "sheet": {
     "game": "Okami HD",
@@ -6420,7 +6420,7 @@
    "file": "games/paper-mario-the-thousand-year-door.json",
    "source": "custom",
    "apworld": "ttyd.apworld",
-   "world_version": "0.14.1",
+   "world_version": "0.15.0",
    "guides": "guides/paper-mario-the-thousand-year-door.json",
    "sheet": {
     "game": "Paper Mario: The Thousand Year Door",
@@ -7894,6 +7894,19 @@
    "apworld": null,
    "world_version": null,
    "guides": "guides/shapez.json"
+  },
+  {
+   "game": "shapez 2",
+   "file": "games/shapez-2.json",
+   "source": "custom",
+   "apworld": "shapez_2.apworld",
+   "world_version": "1.1.2",
+   "guides": "guides/shapez-2.json",
+   "sheet": {
+    "game": "shapez 2",
+    "stability": "Unstable",
+    "platform": "PC"
+   }
   },
   {
    "game": "Shellipelago",
@@ -11097,9 +11110,8 @@
   "pokemon_hgss": "worlds.Files.ImproperlyConfiguredAutoPatchError: Two auto patch containers are using the same file extension: <class 'worlds.pokemon_hgss.rom.PokemonHeartgoldPatch'>, <class 'output_patch.HeartGoldProcedurePatch'>",
   "pokemon_xy": "ModuleNotFoundError: No module named 'worlds.pokemon_xy'",
   "postal2": "AssertionError: Choice option 'random' cannot be manually assigned.",
-  "Salt and Sanctuary": "Did not load /tmp/tmpyekzz15o/tmpa7y8zbi3/custom_worlds/salt_and_sanctuary.apworld as its maximum core version Version(major=0, minor=6, build=6) is lower than current core version Version(major=0, minor=6, build=8).",
+  "Salt and Sanctuary": "Did not load /tmp/tmpyl973_gc/tmpesn0ao81/custom_worlds/salt_and_sanctuary.apworld as its maximum core version Version(major=0, minor=6, build=6) is lower than current core version Version(major=0, minor=6, build=8).",
   "scooby_doo_unmasked": "AssertionError: Choice option 'random' cannot be manually assigned.",
-  "shapez_2": "TypeError: unsupported operand type(s) for +: 'NoneType' and 'str'",
   "smash64": "AssertionError: Choice option 'random' cannot be manually assigned.",
   "spyro_seasonofice": "ModuleNotFoundError: No module named 'worlds.spyro_seasonofice'",
   "sshd": "AssertionError: Choice option 'random' cannot be manually assigned.",
