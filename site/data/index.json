@@ -1,6 +1,6 @@
 {
  "ap_version": "0.6.8",
- "generated_at": "2026-12-03T04:44:11+00:00",
+ "generated_at": "2026-12-04T05:55:27+00:00",
  "games": [
   {
    "game": "'Weird Al' Yankovic Discography",
@@ -3649,8 +3649,9 @@
    "guides": "guides/gravity-circuit-muratdev-s-implementation.json",
    "sheet": {
     "game": "Gravity Circuit (MuratDev's Implementation)",
-    "platform": "PC",
-    "list": "index"
+    "stability": "Unstable",
+    "pr_status": "Not PRing",
+    "platform": "PC"
    }
   },
   {
@@ -4338,7 +4339,7 @@
    "guides": "guides/jak-ii.json",
    "sheet": {
     "game": "Jak II",
-    "stability": "Unstable",
+    "stability": "Stable",
     "platform": "PS2"
    }
   },
@@ -4758,7 +4759,7 @@
    "file": "games/librarian-tidy-up-the-arcane-library.json",
    "source": "custom",
    "apworld": "librarian.apworld",
-   "world_version": "3.0.3",
+   "world_version": "3.0.4",
    "guides": "guides/librarian-tidy-up-the-arcane-library.json",
    "sheet": {
     "game": "Librarian: Tidy Up the Arcane Library",
@@ -5321,7 +5322,7 @@
    "file": "games/mega-man-zero-3.json",
    "source": "custom",
    "apworld": "mmzero3.apworld",
-   "world_version": "0.4.1",
+   "world_version": "0.5.0",
    "guides": "guides/mega-man-zero-3.json",
    "sheet": {
     "game": "Mega Man Zero 3",
@@ -6778,7 +6779,7 @@
    "file": "games/pokemon-black-and-white.json",
    "source": "custom",
    "apworld": "pokemon_bw.apworld",
-   "world_version": "0.4.7",
+   "world_version": "0.4.8",
    "guides": "guides/pokemon-black-and-white.json",
    "sheet": {
     "game": "Pokémon Black and White",
@@ -7900,7 +7901,7 @@
    "file": "games/shapez-2.json",
    "source": "custom",
    "apworld": "shapez_2.apworld",
-   "world_version": "1.1.2",
+   "world_version": "1.1.3",
    "guides": "guides/shapez-2.json",
    "sheet": {
     "game": "shapez 2",
@@ -8603,7 +8604,7 @@
    "file": "games/spyro-a-hero-s-tail.json",
    "source": "custom",
    "apworld": "spyro_aht.apworld",
-   "world_version": "2.2.0",
+   "world_version": "2.3.0",
    "guides": "guides/spyro-a-hero-s-tail.json",
    "sheet": {
     "game": "Spyro: A Hero's Tail",
@@ -9764,7 +9765,7 @@
    "file": "games/toy-story-2.json",
    "source": "custom",
    "apworld": "toystory2.apworld",
-   "world_version": "3.4.1",
+   "world_version": "4.0.0",
    "guides": "guides/toy-story-2.json",
    "sheet": {
     "game": "Toy Story 2 (PS1)",
@@ -11110,7 +11111,7 @@
   "pokemon_hgss": "worlds.Files.ImproperlyConfiguredAutoPatchError: Two auto patch containers are using the same file extension: <class 'worlds.pokemon_hgss.rom.PokemonHeartgoldPatch'>, <class 'output_patch.HeartGoldProcedurePatch'>",
   "pokemon_xy": "ModuleNotFoundError: No module named 'worlds.pokemon_xy'",
   "postal2": "AssertionError: Choice option 'random' cannot be manually assigned.",
-  "Salt and Sanctuary": "Did not load /tmp/tmpyl973_gc/tmpesn0ao81/custom_worlds/salt_and_sanctuary.apworld as its maximum core version Version(major=0, minor=6, build=6) is lower than current core version Version(major=0, minor=6, build=8).",
+  "Salt and Sanctuary": "Did not load /tmp/tmp5203weh4/tmptjwe8zq5/custom_worlds/salt_and_sanctuary.apworld as its maximum core version Version(major=0, minor=6, build=6) is lower than current core version Version(major=0, minor=6, build=8).",
   "scooby_doo_unmasked": "AssertionError: Choice option 'random' cannot be manually assigned.",
   "smash64": "AssertionError: Choice option 'random' cannot be manually assigned.",
   "spyro_seasonofice": "ModuleNotFoundError: No module named 'worlds.spyro_seasonofice'",

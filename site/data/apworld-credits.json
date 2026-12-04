@@ -6331,13 +6331,14 @@
   ],
   "sheet": {
    "game": "Gravity Circuit (MuratDev's Implementation)",
-   "platform": "PC",
-   "list": "index"
+   "stability": "Unstable",
+   "pr_status": "Not PRing",
+   "platform": "PC"
   },
   "download": "https://github.com/MuratDev41/gravity-circuit-ap/releases/download/v1.1.1/gravity_circuit.apworld",
   "release": "https://github.com/MuratDev41/gravity-circuit-ap/releases/tag/v1.1.1",
   "links": [
-   "https://github.com/MuratDev41/gravity-circuit-ap/releases"
+   "https://github.com/MuratDev41/gravity-circuit-ap/releases/latest"
   ]
  },
  {
@@ -7529,7 +7530,7 @@
   ],
   "sheet": {
    "game": "Jak II",
-   "stability": "Unstable",
+   "stability": "Stable",
    "platform": "PS2"
   },
   "download": "https://github.com/narramoment/Archipelago/releases/download/1.2.1/jakii.apworld",
@@ -8275,7 +8276,7 @@
  },
  {
   "game": "Librarian Tidy Up the Arcane Library",
-  "version": "3.0.3",
+  "version": "3.0.4",
   "authors": [
    "Str8UpWHITE64"
   ],
@@ -8291,8 +8292,8 @@
    "stability": "Unstable",
    "platform": "PC"
   },
-  "download": "https://github.com/Str8UpWHITE64/Librarian-AP/releases/download/3.0.3/librarian.apworld",
-  "release": "https://github.com/Str8UpWHITE64/Librarian-AP/releases/tag/3.0.3",
+  "download": "https://github.com/Str8UpWHITE64/Librarian-AP/releases/download/3.0.4/librarian.apworld",
+  "release": "https://github.com/Str8UpWHITE64/Librarian-AP/releases/tag/3.0.4",
   "links": [
    "https://github.com/Str8UpWHITE64/Librarian-AP/releases"
   ]
@@ -9214,7 +9215,7 @@
  },
  {
   "game": "Mega Man Zero 3",
-  "version": "0.4.1",
+  "version": "0.5.0",
   "authors": [
    "Stingrays110"
   ],
@@ -9228,8 +9229,8 @@
    "stability": "Stable",
    "platform": "GBA"
   },
-  "download": "https://github.com/brodieberger/MMZero3Archipelago/releases/download/v0.4.1/mmzero3.apworld",
-  "release": "https://github.com/brodieberger/MMZero3Archipelago/releases/tag/v0.4.1",
+  "download": "https://github.com/brodieberger/MMZero3Archipelago/releases/download/v0.5.0/mmzero3.apworld",
+  "release": "https://github.com/brodieberger/MMZero3Archipelago/releases/tag/v0.5.0",
   "links": [
    "https://github.com/brodieberger/MMZero3Archipelago/releases/"
   ]
@@ -11933,7 +11934,7 @@
  },
  {
   "game": "Pokemon Black and White",
-  "version": "0.4.7",
+  "version": "0.4.8",
   "authors": [
    "BlastSlimey"
   ],
@@ -11948,8 +11949,8 @@
    "stability": "Stable",
    "platform": "DS"
   },
-  "download": "https://github.com/BlastSlimey/PokemonBWAP/releases/download/0.4.7/pokemon_bw.apworld",
-  "release": "https://github.com/BlastSlimey/PokemonBWAP/releases/tag/0.4.7",
+  "download": "https://github.com/BlastSlimey/PokemonBWAP/releases/download/0.4.8/pokemon_bw.apworld",
+  "release": "https://github.com/BlastSlimey/PokemonBWAP/releases/tag/0.4.8",
   "links": [
    "https://github.com/BlastSlimey/PokemonBWAP/releases/latest"
   ]
@@ -12371,7 +12372,7 @@
  },
  {
   "game": "Postal 2",
-  "version": "1.1.0",
+  "version": "1.1.2",
   "authors": [
    "TheDogNerd"
   ],
@@ -12388,8 +12389,8 @@
    "pr_status": "Not PRing",
    "adult": true
   },
-  "download": "https://github.com/SmashUniverse64/postal2-archipelago/releases/download/1.1.1/postal2.apworld",
-  "release": "https://github.com/SmashUniverse64/postal2-archipelago/releases/tag/1.1.1",
+  "download": "https://github.com/SmashUniverse64/postal2-archipelago/releases/download/1.1.2/postal2.apworld",
+  "release": "https://github.com/SmashUniverse64/postal2-archipelago/releases/tag/1.1.2",
   "links": [
    "https://github.com/SmashUniverse64/postal2-archipelago/releases/latest"
   ]
@@ -13997,7 +13998,7 @@
  },
  {
   "game": "shapez 2",
-  "version": "1.1.2",
+  "version": "1.1.3",
   "authors": [
    "BlastSlimey"
   ],
@@ -14013,8 +14014,8 @@
    "stability": "Unstable",
    "platform": "PC"
   },
-  "download": "https://github.com/BlastSlimey/2hapezipelago/releases/download/1.1.2/shapez_2.apworld",
-  "release": "https://github.com/BlastSlimey/2hapezipelago/releases/tag/1.1.2",
+  "download": "https://github.com/BlastSlimey/2hapezipelago/releases/download/1.1.3/shapez_2.apworld",
+  "release": "https://github.com/BlastSlimey/2hapezipelago/releases/tag/1.1.3",
   "links": [
    "https://github.com/BlastSlimey/2hapezipelago/releases"
   ]
@@ -15358,11 +15359,11 @@
  },
  {
   "game": "Spyro: A Hero's Tail",
-  "version": "2.2.0",
+  "version": "2.3.0",
   "authors": [
+   "PhoenixAki",
    "mayaxtg",
-   "ebbeaht",
-   "PhoenixAki"
+   "ebbeaht"
   ],
   "file": "spyro_aht.apworld",
   "source": "https://github.com/PhoenixAki/PhoenixAP",
@@ -15378,8 +15379,8 @@
    "stability": "Stable",
    "platform": "GC"
   },
-  "download": "https://github.com/PhoenixAki/PhoenixAP/releases/download/AHT-v2.2.2/spyro_aht.apworld",
-  "release": "https://github.com/PhoenixAki/PhoenixAP/releases/tag/AHT-v2.2.2",
+  "download": "https://github.com/PhoenixAki/PhoenixAP/releases/download/AHT-v2.3.0/spyro_aht.apworld",
+  "release": "https://github.com/PhoenixAki/PhoenixAP/releases/tag/AHT-v2.3.0",
   "links": [
    "https://github.com/PhoenixAki/PhoenixAP/releases/latest"
   ]
@@ -17081,8 +17082,8 @@
    "stability": "Stable",
    "platform": "PC"
   },
-  "download": "https://github.com/bbernardoni/Archipelago.TOEM/releases/download/2.2.0/toem.apworld",
-  "release": "https://github.com/bbernardoni/Archipelago.TOEM/releases/tag/2.2.0",
+  "download": "https://github.com/bbernardoni/Archipelago.TOEM/releases/download/2.2.1/toem.apworld",
+  "release": "https://github.com/bbernardoni/Archipelago.TOEM/releases/tag/2.2.1",
   "links": [
    "https://github.com/bbernardoni/Archipelago.TOEM/releases/latest"
   ]
@@ -17345,7 +17346,7 @@
  },
  {
   "game": "Toy Story 2",
-  "version": "3.4.1",
+  "version": "4.0.0",
   "authors": [
    "imklubb"
   ],
@@ -17358,8 +17359,8 @@
    "game": "Toy Story 2 (PS1)",
    "stability": "Stable"
   },
-  "download": "https://github.com/woodys-workshop/Archipelago-Toy-Story-2/releases/download/3.4.1/toystory2.apworld",
-  "release": "https://github.com/woodys-workshop/Archipelago-Toy-Story-2/releases/tag/3.4.1",
+  "download": "https://github.com/woodys-workshop/Archipelago-Toy-Story-2/releases/download/4.0.0/toystory2.apworld",
+  "release": "https://github.com/woodys-workshop/Archipelago-Toy-Story-2/releases/tag/4.0.0",
   "links": [
    "https://github.com/imklubb/Archipelago-Toy-Story-2/releases/latest"
   ]
