@@ -1,6 +1,6 @@
 {
  "ap_version": "0.6.8",
- "generated_at": "2026-12-04T05:55:27+00:00",
+ "generated_at": "2026-12-05T14:08:34+00:00",
  "games": [
   {
    "game": "'Weird Al' Yankovic Discography",
@@ -48,7 +48,7 @@
    "file": "games/7-days-to-die.json",
    "source": "custom",
    "apworld": "7dtd_world.apworld",
-   "world_version": "1.2.1",
+   "world_version": "1.2.2",
    "guides": "guides/7-days-to-die.json",
    "sheet": {
     "game": "7 Days to Die",
@@ -995,7 +995,7 @@
    "file": "games/bloons-td6.json",
    "source": "custom",
    "apworld": "bloonstd6.apworld",
-   "world_version": "0.8.3",
+   "world_version": "0.8.4",
    "guides": "guides/bloons-td6.json",
    "sheet": {
     "game": "Bloons Tower Defense 6",
@@ -1973,7 +1973,7 @@
    "file": "games/crosscode.json",
    "source": "custom",
    "apworld": "crosscode.apworld",
-   "world_version": "0.10.2",
+   "world_version": "0.10.3",
    "guides": "guides/crosscode.json",
    "sheet": {
     "game": "CrossCode",
@@ -2337,7 +2337,7 @@
    "file": "games/deltarune.json",
    "source": "custom",
    "apworld": "deltarune.apworld",
-   "world_version": "2.3.1",
+   "world_version": "2.3.2",
    "guides": "guides/deltarune.json",
    "sheet": {
     "game": "DELTARUNE",
@@ -2513,7 +2513,7 @@
    "file": "games/doom-eternal.json",
    "source": "custom",
    "apworld": "doometernal.apworld",
-   "world_version": "0.7.3",
+   "world_version": "0.8.0",
    "guides": "guides/doom-eternal.json",
    "sheet": {
     "game": "DOOM Eternal",
@@ -3659,7 +3659,7 @@
    "file": "games/grim-dawn.json",
    "source": "custom",
    "apworld": "grim_dawn.apworld",
-   "world_version": "0.5.0",
+   "world_version": "0.5.1",
    "guides": "guides/grim-dawn.json",
    "sheet": {
     "game": "Grim Dawn",
@@ -4241,7 +4241,7 @@
    "file": "games/insaniquarium-deluxe.json",
    "source": "custom",
    "apworld": "insaniquarium.apworld",
-   "world_version": "0.3.0",
+   "world_version": "0.3.1",
    "guides": "guides/insaniquarium-deluxe.json",
    "sheet": {
     "game": "Insaniquarium Deluxe",
@@ -5262,6 +5262,19 @@
    }
   },
   {
+   "game": "Mega Man 11",
+   "file": "games/mega-man-11.json",
+   "source": "custom",
+   "apworld": "mm11.apworld",
+   "world_version": "0.1.0",
+   "guides": "guides/mega-man-11.json",
+   "sheet": {
+    "game": "Mega Man 1",
+    "stability": "Unstable",
+    "platform": "NES"
+   }
+  },
+  {
    "game": "Mega Man 2",
    "file": "games/mega-man-2.json",
    "source": "core",
@@ -5713,7 +5726,7 @@
    "file": "games/monomoon.json",
    "source": "custom",
    "apworld": "monomoon.apworld",
-   "world_version": "0.1.3",
+   "world_version": "0.1.4",
    "guides": "guides/monomoon.json",
    "sheet": {
     "game": "MONOMOON",
@@ -5941,7 +5954,7 @@
    "file": "games/nine-sols.json",
    "source": "custom",
    "apworld": "nine_sols.apworld",
-   "world_version": "0.7.2",
+   "world_version": "0.7.3",
    "guides": "guides/nine-sols.json",
    "sheet": {
     "game": "Nine Sols",
@@ -7447,7 +7460,7 @@
    "file": "games/rift-of-the-necrodancer.json",
    "source": "custom",
    "apworld": "rotn.apworld",
-   "world_version": "0.17.0",
+   "world_version": "1.1.0",
    "guides": "guides/rift-of-the-necrodancer.json",
    "sheet": {
     "game": "Rift of the Necrodancer",
@@ -7762,7 +7775,7 @@
    "file": "games/sekiro-shadows-die-twice.json",
    "source": "custom",
    "apworld": "sekiro.apworld",
-   "world_version": "1.0.1",
+   "world_version": "1.1.0",
    "guides": "guides/sekiro-shadows-die-twice.json",
    "sheet": {
     "game": "Sekiro: Shadows Die Twice",
@@ -8395,7 +8408,7 @@
    "guides": "guides/sonic-mania.json",
    "sheet": {
     "game": "Sonic Mania",
-    "stability": "Unstable",
+    "stability": "Stable",
     "pr_status": "Not PRing"
    }
   },
@@ -9877,7 +9890,7 @@
    "file": "games/twiddly-gems.json",
    "source": "custom",
    "apworld": "twiddlygems.apworld",
-   "world_version": "0.1.2",
+   "world_version": "0.1.4",
    "guides": "guides/twiddly-gems.json",
    "sheet": {
     "game": "Twiddly Gems",
@@ -10588,7 +10601,7 @@
    "file": "games/west-of-loathing.json",
    "source": "custom",
    "apworld": "westofloathing.apworld",
-   "world_version": "0.3.2",
+   "world_version": "1.0.0",
    "guides": "guides/west-of-loathing.json",
    "sheet": {
     "game": "West of Loathing",
@@ -10692,7 +10705,7 @@
    "file": "games/wynncraft.json",
    "source": "custom",
    "apworld": "wynncraft.apworld",
-   "world_version": "0.4.7",
+   "world_version": "0.5.0",
    "guides": "guides/wynncraft.json",
    "sheet": {
     "game": "Wynncraft (Minecraft Server)",
@@ -10929,6 +10942,19 @@
    }
   },
   {
+   "game": "Yo-kai Watch 2",
+   "file": "games/yo-kai-watch-2.json",
+   "source": "custom",
+   "apworld": "yokaiwatch2.apworld",
+   "world_version": "3.0.1",
+   "guides": "guides/yo-kai-watch-2.json",
+   "sheet": {
+    "game": "Yo-kai Watch 2",
+    "platform": "3DS",
+    "list": "index"
+   }
+  },
+  {
    "game": "YOHANE THE PARHELION -BLAZE in the DEEPBLUE-",
    "file": "games/yohane-the-parhelion-blaze-in-the-deepblue.json",
    "source": "custom",
@@ -11042,6 +11068,20 @@
    }
   },
   {
+   "game": "ZALiA",
+   "file": "games/zalia.json",
+   "source": "custom",
+   "apworld": "zalia.apworld",
+   "world_version": "1.2.0",
+   "guides": "guides/zalia.json",
+   "sheet": {
+    "game": "Zelda Again: Link is Adventuresome (Zelda II: Link's Adventure PC)",
+    "playable": "unofficial",
+    "platform": "PC",
+    "list": "index"
+   }
+  },
+  {
    "game": "Zelda's Adventure GDX",
    "file": "games/zelda-s-adventure-gdx.json",
    "source": "custom",
@@ -11111,7 +11151,7 @@
   "pokemon_hgss": "worlds.Files.ImproperlyConfiguredAutoPatchError: Two auto patch containers are using the same file extension: <class 'worlds.pokemon_hgss.rom.PokemonHeartgoldPatch'>, <class 'output_patch.HeartGoldProcedurePatch'>",
   "pokemon_xy": "ModuleNotFoundError: No module named 'worlds.pokemon_xy'",
   "postal2": "AssertionError: Choice option 'random' cannot be manually assigned.",
-  "Salt and Sanctuary": "Did not load /tmp/tmp5203weh4/tmptjwe8zq5/custom_worlds/salt_and_sanctuary.apworld as its maximum core version Version(major=0, minor=6, build=6) is lower than current core version Version(major=0, minor=6, build=8).",
+  "Salt and Sanctuary": "Did not load /tmp/tmp0si8n91y/tmpntxz6jkf/custom_worlds/salt_and_sanctuary.apworld as its maximum core version Version(major=0, minor=6, build=6) is lower than current core version Version(major=0, minor=6, build=8).",
   "scooby_doo_unmasked": "AssertionError: Choice option 'random' cannot be manually assigned.",
   "smash64": "AssertionError: Choice option 'random' cannot be manually assigned.",
   "spyro_seasonofice": "ModuleNotFoundError: No module named 'worlds.spyro_seasonofice'",

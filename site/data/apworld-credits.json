@@ -54,7 +54,7 @@
  },
  {
   "game": "7 Days To Die",
-  "version": "1.2.1",
+  "version": "1.2.2",
   "authors": [
    "Arcyne"
   ],
@@ -71,8 +71,8 @@
    "playable": "after_dark",
    "platform": "PC"
   },
-  "download": "https://github.com/OrcThrowman/7-Days-to-Die-AP/releases/download/1.2.1/7dtd_world.apworld",
-  "release": "https://github.com/OrcThrowman/7-Days-to-Die-AP/releases/tag/1.2.1",
+  "download": "https://github.com/OrcThrowman/7-Days-to-Die-AP/releases/download/1.2.2/7dtd_world.apworld",
+  "release": "https://github.com/OrcThrowman/7-Days-to-Die-AP/releases/tag/1.2.2",
   "links": [
    "https://github.com/OrcThrowman/7-Days-to-Die-AP/releases"
   ]
@@ -1684,7 +1684,7 @@
  },
  {
   "game": "Bloons TD6",
-  "version": "0.8.3",
+  "version": "0.8.4",
   "authors": [
    "Matt41321"
   ],
@@ -1704,8 +1704,8 @@
    "pr_status": "Not PRing",
    "platform": "PC"
   },
-  "download": "https://github.com/Matt41321/Archipelago/releases/download/v0.8.3/bloonstd6.apworld",
-  "release": "https://github.com/Matt41321/Archipelago/releases/tag/v0.8.3",
+  "download": "https://github.com/Matt41321/Archipelago/releases/download/v0.8.4/bloonstd6.apworld",
+  "release": "https://github.com/Matt41321/Archipelago/releases/tag/v0.8.4",
   "links": [
    "https://github.com/Matt41321/Archipelago/releases"
   ]
@@ -3378,7 +3378,7 @@
  },
  {
   "game": "CrossCode",
-  "version": "0.10.2",
+  "version": "0.10.3",
   "authors": [],
   "file": "crosscode.apworld",
   "source": "https://github.com/CodeTriangle/CCMultiworldRandomizer",
@@ -3392,8 +3392,8 @@
    "stability": "Stable",
    "platform": "PC"
   },
-  "download": "https://github.com/CodeTriangle/CCMultiworldRandomizer/releases/download/0.10.2/crosscode.apworld",
-  "release": "https://github.com/CodeTriangle/CCMultiworldRandomizer/releases/tag/0.10.2",
+  "download": "https://github.com/CodeTriangle/CCMultiworldRandomizer/releases/download/0.10.3/crosscode.apworld",
+  "release": "https://github.com/CodeTriangle/CCMultiworldRandomizer/releases/tag/0.10.3",
   "links": [
    "https://github.com/CodeTriangle/CCMultiworldRandomizer/releases/latest"
   ]
@@ -4017,7 +4017,7 @@
  },
  {
   "game": "DELTARUNE",
-  "version": "2.3.1",
+  "version": "2.3.2",
   "authors": [
    "Mewlif",
    "theemeraldsword85",
@@ -4044,8 +4044,8 @@
    "platform": "PC",
    "note": "Includes Chapters 1-5"
   },
-  "download": "https://github.com/theemeraldsword85/DELTARUNEAP/releases/download/v2.3.1%2Bhotfix1/deltarune.apworld",
-  "release": "https://github.com/theemeraldsword85/DELTARUNEAP/releases/tag/v2.3.1%2Bhotfix1",
+  "download": "https://github.com/theemeraldsword85/DELTARUNEAP/releases/download/v2.3.2/deltarune.apworld",
+  "release": "https://github.com/theemeraldsword85/DELTARUNEAP/releases/tag/v2.3.2",
   "links": [
    "https://github.com/theemeraldsword85/DELTARUNEAP/releases/latest"
   ]
@@ -4373,7 +4373,7 @@
  },
  {
   "game": "DOOM Eternal",
-  "version": "0.7.3",
+  "version": "0.8.0",
   "authors": [
    "snowzzrra"
   ],
@@ -4389,8 +4389,8 @@
    "playable": "after_dark",
    "platform": "PC"
   },
-  "download": "https://github.com/snowzzrra/DoomEternal-AP-Mod/releases/download/0.7.3/doometernal.apworld",
-  "release": "https://github.com/snowzzrra/DoomEternal-AP-Mod/releases/tag/0.7.3",
+  "download": "https://github.com/snowzzrra/DoomEternal-AP-Mod/releases/download/0.8.0/doometernal.apworld",
+  "release": "https://github.com/snowzzrra/DoomEternal-AP-Mod/releases/tag/0.8.0",
   "links": [
    "https://github.com/snowzzrra/DoomEternal-AP-Mod/releases/latest"
   ]
@@ -6343,7 +6343,7 @@
  },
  {
   "game": "Grim Dawn",
-  "version": "0.5.0",
+  "version": "0.5.1",
   "authors": [
    "DaKennyMan22"
   ],
@@ -6362,8 +6362,8 @@
    "stability": "Stable",
    "platform": "PC"
   },
-  "download": "https://github.com/routhken/Archipelago/releases/download/grim_dawn_v0.5.0/grim_dawn.apworld",
-  "release": "https://github.com/routhken/Archipelago/releases/tag/grim_dawn_v0.5.0",
+  "download": "https://github.com/routhken/Archipelago/releases/download/v0.5.1/grim_dawn.apworld",
+  "release": "https://github.com/routhken/Archipelago/releases/tag/v0.5.1",
   "links": [
    "https://github.com/routhken/Archipelago/releases"
   ]
@@ -7349,7 +7349,7 @@
  },
  {
   "game": "Insaniquarium Deluxe",
-  "version": "0.3.0",
+  "version": "0.3.1",
   "authors": [
    "benyoung32, dmwever"
   ],
@@ -7368,8 +7368,8 @@
    "stability": "Unstable",
    "pr_status": "Not PRing"
   },
-  "download": "https://github.com/benyoung32/Archipelago/releases/download/release-insaniquarium-v0.3.0/insaniquarium.apworld",
-  "release": "https://github.com/benyoung32/Archipelago/releases/tag/release-insaniquarium-v0.3.0",
+  "download": "https://github.com/benyoung32/Archipelago/releases/download/release-insaniquarium-v0.3.1/insaniquarium.apworld",
+  "release": "https://github.com/benyoung32/Archipelago/releases/tag/release-insaniquarium-v0.3.1",
   "links": [
    "https://github.com/benyoung32/Archipelago/releases/latest"
   ]
@@ -9113,6 +9113,33 @@
   ]
  },
  {
+  "game": "Mega Man 11",
+  "version": "0.1.0",
+  "authors": [
+   "Silvris"
+  ],
+  "file": "mm11.apworld",
+  "source": "https://github.com/Silvris/Archipelago",
+  "license": "MIT",
+  "license_url": "https://github.com/Silvris/Archipelago/blob/HEAD/LICENSE",
+  "copyright": [
+   "Copyright (c) 2017 LLCoolDave",
+   "Copyright (c) 2025 Berserker66",
+   "Copyright (c) 2022 CaitSith2",
+   "Copyright (c) 2021 LegendaryLinux"
+  ],
+  "sheet": {
+   "game": "Mega Man 1",
+   "stability": "Unstable",
+   "platform": "NES"
+  },
+  "download": "https://github.com/Silvris/Archipelago/releases/download/mm11_0.1.0/mm11.apworld",
+  "release": "https://github.com/Silvris/Archipelago/releases/tag/mm11_0.1.0",
+  "links": [
+   "https://github.com/Silvris/Archipelago/releases?q=Mega+Man+1&expanded=true"
+  ]
+ },
+ {
   "game": "MegaMan Battle Network 6",
   "version": null,
   "authors": [],
@@ -9923,7 +9950,7 @@
  },
  {
   "game": "MONOMOON",
-  "version": "0.1.3",
+  "version": "0.1.4",
   "authors": [
    "chickentuna"
   ],
@@ -9941,8 +9968,8 @@
    "game": "MONOMOON",
    "stability": "Unstable"
   },
-  "download": "https://github.com/chickentuna/MonomoonApworld/releases/download/v0.1.4/monomoon.apworld",
-  "release": "https://github.com/chickentuna/MonomoonApworld/releases/tag/v0.1.4",
+  "download": "https://github.com/chickentuna/MonomoonApworld/releases/download/v0.1.5/monomoon.apworld",
+  "release": "https://github.com/chickentuna/MonomoonApworld/releases/tag/v0.1.5",
   "links": [
    "https://github.com/chickentuna/MonomoonApworld/releases/latest"
   ]
@@ -10372,7 +10399,7 @@
  },
  {
   "game": "Nine Sols",
-  "version": "0.7.2",
+  "version": "0.7.3",
   "authors": [],
   "file": "nine_sols.apworld",
   "source": "https://github.com/Ixrec/NineSolsArchipelagoRandomizer",
@@ -10387,8 +10414,8 @@
    "pr_status": "Not PRing",
    "platform": "PC"
   },
-  "download": "https://github.com/IxrecsRandomizers/NineSolsArchipelagoRandomizer/releases/download/0.7.2/nine_sols.apworld",
-  "release": "https://github.com/IxrecsRandomizers/NineSolsArchipelagoRandomizer/releases/tag/0.7.2",
+  "download": "https://github.com/IxrecsRandomizers/NineSolsArchipelagoRandomizer/releases/download/0.7.3/nine_sols.apworld",
+  "release": "https://github.com/IxrecsRandomizers/NineSolsArchipelagoRandomizer/releases/tag/0.7.3",
   "links": [
    "https://github.com/Ixrec/NineSolsArchipelagoRandomizer/releases/latest"
   ]
@@ -13177,7 +13204,7 @@
  },
  {
   "game": "Rift of the Necrodancer",
-  "version": "0.17.0",
+  "version": "1.1.0",
   "authors": [
    "studkid"
   ],
@@ -13191,8 +13218,8 @@
    "stability": "Stable",
    "platform": "PC"
   },
-  "download": "https://github.com/studkid/RiftArchipelago/releases/download/v0.18.0/rotn.apworld",
-  "release": "https://github.com/studkid/RiftArchipelago/releases/tag/v0.18.0",
+  "download": "https://github.com/studkid/RiftArchipelago/releases/download/1.1.0/rotn.apworld",
+  "release": "https://github.com/studkid/RiftArchipelago/releases/tag/1.1.0",
   "links": [
    "https://github.com/studkid/RiftArchipelago/releases/latest"
   ]
@@ -13747,7 +13774,7 @@
  },
  {
   "game": "Sekiro: Shadows Die Twice",
-  "version": "1.0.1",
+  "version": "1.1.0",
   "authors": [
    "Yenix"
   ],
@@ -13768,8 +13795,8 @@
    "adult": true,
    "playable": "after_dark"
   },
-  "download": "https://github.com/yenix4/ArchipelagoSekiro/releases/download/v1.0.1/sekiro.apworld",
-  "release": "https://github.com/yenix4/ArchipelagoSekiro/releases/tag/v1.0.1",
+  "download": "https://github.com/yenix4/ArchipelagoSekiro/releases/download/v1.1.0/sekiro.apworld",
+  "release": "https://github.com/yenix4/ArchipelagoSekiro/releases/tag/v1.1.0",
   "links": [
    "https://github.com/yenix4/ArchipelagoSekiro/releases/latest"
   ]
@@ -14014,8 +14041,8 @@
    "stability": "Unstable",
    "platform": "PC"
   },
-  "download": "https://github.com/BlastSlimey/2hapezipelago/releases/download/1.1.3/shapez_2.apworld",
-  "release": "https://github.com/BlastSlimey/2hapezipelago/releases/tag/1.1.3",
+  "download": "https://github.com/BlastSlimey/2hapezipelago/releases/download/1.1.4/shapez_2.apworld",
+  "release": "https://github.com/BlastSlimey/2hapezipelago/releases/tag/1.1.4",
   "links": [
    "https://github.com/BlastSlimey/2hapezipelago/releases"
   ]
@@ -14952,7 +14979,7 @@
   "copyright": [],
   "sheet": {
    "game": "Sonic Mania",
-   "stability": "Unstable",
+   "stability": "Stable",
    "pr_status": "Not PRing"
   },
   "download": "https://github.com/GraymonDgt/SonicManiaAP/releases/download/0.4.1/sonicmania.apworld",
@@ -17517,7 +17544,7 @@
  },
  {
   "game": "Twiddly Gems",
-  "version": "0.1.2",
+  "version": "0.1.4",
   "authors": [
    "MooingLemur"
   ],
@@ -17534,8 +17561,8 @@
    "stability": "Unstable",
    "platform": "Web"
   },
-  "download": "https://github.com/mooinglemur/twiddlygems/releases/download/v0.1.2/twiddlygems.apworld",
-  "release": "https://github.com/mooinglemur/twiddlygems/releases/tag/v0.1.2",
+  "download": "https://github.com/mooinglemur/twiddlygems/releases/download/v0.1.4/twiddlygems.apworld",
+  "release": "https://github.com/mooinglemur/twiddlygems/releases/tag/v0.1.4",
   "links": [
    "https://github.com/mooinglemur/twiddlygems/releases/latest"
   ]
@@ -18857,7 +18884,7 @@
  },
  {
   "game": "West of Loathing",
-  "version": "0.3.2",
+  "version": "1.0.0",
   "authors": [
    "Xylen",
    "TylerJG92"
@@ -18876,8 +18903,8 @@
    "pr_status": "Not PRing",
    "platform": "PC"
   },
-  "download": "https://github.com/TylerJG92/WOLAP/releases/download/v0.3.6-alpha/westofloathing.apworld",
-  "release": "https://github.com/TylerJG92/WOLAP/releases/tag/v0.3.6-alpha",
+  "download": "https://github.com/TylerJG92/WOLAP/releases/download/v1.0.0/westofloathing.apworld",
+  "release": "https://github.com/TylerJG92/WOLAP/releases/tag/v1.0.0",
   "links": [
    "https://github.com/TylerJG92/WOLAP/releases/latest"
   ]
@@ -19076,7 +19103,7 @@
  },
  {
   "game": "Wynncraft",
-  "version": "0.4.7",
+  "version": "0.5.0",
   "authors": [
    "EpicPuppy613"
   ],
@@ -19090,8 +19117,8 @@
    "stability": "Stable",
    "platform": "PC"
   },
-  "download": "https://github.com/EpicPuppy613/Wynncraft-APWorld/releases/download/v0.4.7/wynncraft.apworld",
-  "release": "https://github.com/EpicPuppy613/Wynncraft-APWorld/releases/tag/v0.4.7",
+  "download": "https://github.com/EpicPuppy613/Wynncraft-APWorld/releases/download/v0.5.0/wynncraft.apworld",
+  "release": "https://github.com/EpicPuppy613/Wynncraft-APWorld/releases/tag/v0.5.0",
   "links": [
    "https://github.com/EpicPuppy613/Wynncraft-APWorld/releases"
   ]
@@ -19559,6 +19586,30 @@
   ]
  },
  {
+  "game": "Yo-kai Watch 2",
+  "version": "3.0.1",
+  "authors": [
+   "Doteos"
+  ],
+  "file": "yokaiwatch2.apworld",
+  "source": "https://github.com/doryan-meunier/Yo-kai-Watch-2-Archipelago",
+  "license": "MIT",
+  "license_url": "https://github.com/doryan-meunier/Yo-kai-Watch-2-Archipelago/blob/HEAD/LICENSE",
+  "copyright": [
+   "Copyright (c) 2026 doryan-meunier"
+  ],
+  "sheet": {
+   "game": "Yo-kai Watch 2",
+   "platform": "3DS",
+   "list": "index"
+  },
+  "download": "https://github.com/doryan-meunier/Yo-kai-Watch-2-Archipelago/releases/download/v3.0.1/yokaiwatch2.apworld",
+  "release": "https://github.com/doryan-meunier/Yo-kai-Watch-2-Archipelago/releases/tag/v3.0.1",
+  "links": [
+   "https://github.com/doryan-meunier/Yo-kai-Watch-2-Archipelago"
+  ]
+ },
+ {
   "game": "Yooka-Replaylee",
   "version": "0.0.3",
   "authors": [
@@ -19708,6 +19759,29 @@
   "release": "https://github.com/eatntcg/Archipelago/releases/tag/0.1.1",
   "links": [
    "https://github.com/eatntcg/Archipelago/releases?q=WC2008&expanded=true"
+  ]
+ },
+ {
+  "game": "zalia",
+  "version": null,
+  "authors": [],
+  "file": "zalia.apworld",
+  "source": "https://github.com/randomcodegen/ZALiA_ap",
+  "license": "BSD",
+  "license_url": "https://github.com/randomcodegen/ZALiA_ap/blob/HEAD/LICENSE",
+  "copyright": [
+   "Copyright (c) 2024, ZALiA"
+  ],
+  "sheet": {
+   "game": "Zelda Again: Link is Adventuresome (Zelda II: Link's Adventure PC)",
+   "playable": "unofficial",
+   "platform": "PC",
+   "list": "index"
+  },
+  "download": "https://github.com/randomcodegen/ZALiA_ap/releases/download/1.2.0/zalia.apworld",
+  "release": "https://github.com/randomcodegen/ZALiA_ap/releases/tag/1.2.0",
+  "links": [
+   "https://github.com/randomcodegen/ZALiA_ap/releases"
   ]
  },
  {
