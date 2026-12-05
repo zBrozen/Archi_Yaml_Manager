@@ -735,7 +735,7 @@
     {"game": "Sonic Frontiers", "stability": "Unstable", "platform": "PC"},
     {"game": "Sonic Generations", "stability": "Unstable"},
     {"game": "Sonic Heroes", "stability": "Stable", "platform": "PC"},
-    {"game": "Sonic Mania", "stability": "Unstable", "pr_status": "Not PRing"},
+    {"game": "Sonic Mania", "stability": "Stable", "pr_status": "Not PRing"},
     {"game": "Sonic Riders", "stability": "Stable", "pr_status": "Not PRing", "platform": "GC"},
     {"game": "Sonic Robo Blast 2", "list": "index", "repo": "GraymonDgt/SRB2Archipelago", "links": ["https://github.com/GraymonDgt/SRB2Archipelago"], "stability": "Stable", "playable": "unofficial", "platform": "PC"},
     {"game": "Sonic Rush", "stability": "Stable", "platform": "DS"},
