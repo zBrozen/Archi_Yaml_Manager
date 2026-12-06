@@ -2786,6 +2786,13 @@
    "wikidata": "Q944463",
    "checked": "2026-11-03"
   },
+  "Mega Man 11": {
+   "genres": [
+    "action"
+   ],
+   "wikidata": "Q44636586",
+   "checked": "2026-12-06"
+  },
   "Mega Man 2": {
    "genres": [
     "action"
@@ -5790,6 +5797,11 @@
    "wikidata": null,
    "checked": "2026-12-04"
   },
+  "Yo-kai Watch 2": {
+   "genres": [],
+   "wikidata": "Q21129987",
+   "checked": "2026-12-06"
+  },
   "Yooka-Replaylee": {
    "genres": [
     "plateforme"
@@ -5840,6 +5852,11 @@
    ],
    "wikidata": "Q3573070",
    "checked": "2026-11-03"
+  },
+  "ZALiA": {
+   "genres": [],
+   "wikidata": null,
+   "checked": "2026-12-06"
   },
   "Zelda's Adventure GDX": {
    "genres": [],
