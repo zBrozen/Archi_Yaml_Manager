@@ -1,6 +1,6 @@
 {
  "ap_version": "0.6.8",
- "generated_at": "2026-12-05T14:08:34+00:00",
+ "generated_at": "2026-12-06T14:19:18+00:00",
  "games": [
   {
    "game": "'Weird Al' Yankovic Discography",
@@ -342,7 +342,7 @@
    "file": "games/anno-1800.json",
    "source": "custom",
    "apworld": "a1800.apworld",
-   "world_version": "1.5.1",
+   "world_version": "1.6.0",
    "guides": "guides/anno-1800.json",
    "sheet": {
     "game": "Anno 1800",
@@ -2703,6 +2703,18 @@
    }
   },
   {
+   "game": "Dressmaker",
+   "file": "games/dressmaker.json",
+   "source": "custom",
+   "apworld": "dressmaker.apworld",
+   "world_version": "1.1.0",
+   "guides": "guides/dressmaker.json",
+   "sheet": {
+    "game": "Dressmaker",
+    "stability": "Unstable"
+   }
+  },
+  {
    "game": "Duck Life 4",
    "file": "games/duck-life-4.json",
    "source": "custom",
@@ -2969,6 +2981,19 @@
    "guides": "guides/factorio-platformer.json",
    "sheet": {
     "game": "Factorio Platformer",
+    "stability": "Unstable",
+    "platform": "PC"
+   }
+  },
+  {
+   "game": "Factorio: Space Age",
+   "file": "games/factorio-space-age.json",
+   "source": "custom",
+   "apworld": "factorio_space_age.apworld",
+   "world_version": "5.0.0",
+   "guides": "guides/factorio-space-age.json",
+   "sheet": {
+    "game": "Factorio: Space Age",
     "stability": "Unstable",
     "platform": "PC"
    }
@@ -3839,7 +3864,7 @@
    "file": "games/here-comes-niko.json",
    "source": "custom",
    "apworld": "hcniko.apworld",
-   "world_version": "0.8.7",
+   "world_version": "0.8.8",
    "guides": "guides/here-comes-niko.json",
    "sheet": {
     "game": "Here Comes Niko!",
@@ -3945,7 +3970,7 @@
    "file": "games/hollow-knight-silksong.json",
    "source": "custom",
    "apworld": "silksong.apworld",
-   "world_version": "0.5.5",
+   "world_version": "0.6.0",
    "guides": "guides/hollow-knight-silksong.json",
    "sheet": {
     "game": "Hollow Knight: Silksong (Batsong)",
@@ -3996,7 +4021,7 @@
    "file": "games/homura-hime.json",
    "source": "custom",
    "apworld": "homura_hime.apworld",
-   "world_version": "0.4.5",
+   "world_version": "0.4.6",
    "guides": "guides/homura-hime.json",
    "sheet": {
     "game": "Homura-Hime",
@@ -4139,7 +4164,7 @@
    "file": "games/hyrule-warriors-age-of-calamity.json",
    "source": "custom",
    "apworld": "hyrule_warriors_aoc.apworld",
-   "world_version": "0.9.94",
+   "world_version": "0.9.96",
    "guides": "guides/hyrule-warriors-age-of-calamity.json",
    "sheet": {
     "game": "Hyrule Warriors: Age of Calamity",
@@ -4511,6 +4536,20 @@
    "sheet": {
     "game": "Kingdom Hearts Dream Drop Distance",
     "stability": "Unstable"
+   }
+  },
+  {
+   "game": "Kingdom Hearts III",
+   "file": "games/kingdom-hearts-iii.json",
+   "source": "custom",
+   "apworld": "kh3.apworld",
+   "world_version": "2.0.2",
+   "guides": "guides/kingdom-hearts-iii.json",
+   "sheet": {
+    "game": "Kingdom Hearts III",
+    "stability": "Unstable",
+    "pr_status": "Not PRing",
+    "platform": "PC"
    }
   },
   {
@@ -5095,6 +5134,20 @@
    }
   },
   {
+   "game": "Mario Golf: Toadstool Tour",
+   "file": "games/mario-golf-toadstool-tour.json",
+   "source": "custom",
+   "apworld": "mgtt.apworld",
+   "world_version": "1.1.1",
+   "guides": "guides/mario-golf-toadstool-tour.json",
+   "sheet": {
+    "game": "Mario Golf: Toadstool Tour",
+    "stability": "Unstable",
+    "pr_status": "Not PRing",
+    "platform": "GC"
+   }
+  },
+  {
    "game": "Mario is Missing",
    "file": "games/mario-is-missing.json",
    "source": "custom",
@@ -5354,6 +5407,18 @@
     "game": "Mega Man ZX",
     "stability": "Unstable",
     "platform": "DS"
+   }
+  },
+  {
+   "game": "Megabonk",
+   "file": "games/megabonk.json",
+   "source": "custom",
+   "apworld": "megabonk.apworld",
+   "world_version": "1.0.0",
+   "guides": "guides/megabonk.json",
+   "sheet": {
+    "game": "Megabonk",
+    "stability": "Unstable"
    }
   },
   {
@@ -7090,6 +7155,18 @@
     "stability": "Stable",
     "pr_status": "In Review",
     "platform": "PC"
+   }
+  },
+  {
+   "game": "Puyo Puyo Tetris",
+   "file": "games/puyo-puyo-tetris.json",
+   "source": "custom",
+   "apworld": "puyo_puyo_tetris.apworld",
+   "world_version": "0.0.1",
+   "guides": "guides/puyo-puyo-tetris.json",
+   "sheet": {
+    "game": "Puyo Puyo Tetris",
+    "stability": "Unstable"
    }
   },
   {
@@ -9778,7 +9855,7 @@
    "file": "games/toy-story-2.json",
    "source": "custom",
    "apworld": "toystory2.apworld",
-   "world_version": "4.0.0",
+   "world_version": "4.0.2",
    "guides": "guides/toy-story-2.json",
    "sheet": {
     "game": "Toy Story 2 (PS1)",
@@ -10031,7 +10108,7 @@
    "file": "games/umamusume-pretty-derby.json",
    "source": "custom",
    "apworld": "umamusume.apworld",
-   "world_version": "0.17.0",
+   "world_version": "0.18.1",
    "guides": "guides/umamusume-pretty-derby.json",
    "sheet": {
     "game": "Umamusume: Pretty Derby",
@@ -10705,7 +10782,7 @@
    "file": "games/wynncraft.json",
    "source": "custom",
    "apworld": "wynncraft.apworld",
-   "world_version": "0.5.0",
+   "world_version": "0.5.1",
    "guides": "guides/wynncraft.json",
    "sheet": {
     "game": "Wynncraft (Minecraft Server)",
@@ -10777,7 +10854,7 @@
    "file": "games/yarg.json",
    "source": "custom",
    "apworld": "yarg.apworld",
-   "world_version": "1.3.0",
+   "world_version": "1.4.0",
    "guides": "guides/yarg.json",
    "sheet": {
     "game": "Yet Another Rhythm Game (YARG)",
@@ -11151,7 +11228,7 @@
   "pokemon_hgss": "worlds.Files.ImproperlyConfiguredAutoPatchError: Two auto patch containers are using the same file extension: <class 'worlds.pokemon_hgss.rom.PokemonHeartgoldPatch'>, <class 'output_patch.HeartGoldProcedurePatch'>",
   "pokemon_xy": "ModuleNotFoundError: No module named 'worlds.pokemon_xy'",
   "postal2": "AssertionError: Choice option 'random' cannot be manually assigned.",
-  "Salt and Sanctuary": "Did not load /tmp/tmp0si8n91y/tmpntxz6jkf/custom_worlds/salt_and_sanctuary.apworld as its maximum core version Version(major=0, minor=6, build=6) is lower than current core version Version(major=0, minor=6, build=8).",
+  "Salt and Sanctuary": "Did not load /tmp/tmpgbfi07sq/tmp1m_bukjg/custom_worlds/salt_and_sanctuary.apworld as its maximum core version Version(major=0, minor=6, build=6) is lower than current core version Version(major=0, minor=6, build=8).",
   "scooby_doo_unmasked": "AssertionError: Choice option 'random' cannot be manually assigned.",
   "smash64": "AssertionError: Choice option 'random' cannot be manually assigned.",
   "spyro_seasonofice": "ModuleNotFoundError: No module named 'worlds.spyro_seasonofice'",
