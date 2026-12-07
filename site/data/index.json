@@ -1,6 +1,6 @@
 {
  "ap_version": "0.6.8",
- "generated_at": "2026-12-06T14:19:18+00:00",
+ "generated_at": "2026-12-07T16:48:20+00:00",
  "games": [
   {
    "game": "'Weird Al' Yankovic Discography",
@@ -4164,7 +4164,7 @@
    "file": "games/hyrule-warriors-age-of-calamity.json",
    "source": "custom",
    "apworld": "hyrule_warriors_aoc.apworld",
-   "world_version": "0.9.96",
+   "world_version": "0.9.97",
    "guides": "guides/hyrule-warriors-age-of-calamity.json",
    "sheet": {
     "game": "Hyrule Warriors: Age of Calamity",
@@ -5651,7 +5651,7 @@
    "file": "games/mina-the-hollower.json",
    "source": "custom",
    "apworld": "mina_the_hollower.apworld",
-   "world_version": "1.1.1",
+   "world_version": "1.1.3",
    "guides": "guides/mina-the-hollower.json",
    "sheet": {
     "game": "Mina the Hollower",
@@ -6857,7 +6857,7 @@
    "file": "games/pokemon-black-and-white.json",
    "source": "custom",
    "apworld": "pokemon_bw.apworld",
-   "world_version": "0.4.8",
+   "world_version": "0.4.9",
    "guides": "guides/pokemon-black-and-white.json",
    "sheet": {
     "game": "Pokémon Black and White",
@@ -8356,7 +8356,7 @@
    "file": "games/sonic-3-knuckles.json",
    "source": "custom",
    "apworld": "s3k.apworld",
-   "world_version": "0.1.0",
+   "world_version": "0.2.0",
    "guides": "guides/sonic-3-knuckles.json",
    "sheet": {
     "game": "Sonic 3 & Knuckles",
@@ -8568,6 +8568,19 @@
     "game": "SoulBlazer",
     "stability": "Stable",
     "platform": "SNES"
+   }
+  },
+  {
+   "game": "Space Warlord Baby Trading Simulator",
+   "file": "games/space-warlord-baby-trading-simulator.json",
+   "source": "custom",
+   "apworld": "sw_baby_trading_sim.apworld",
+   "world_version": "0.0.1",
+   "guides": "guides/space-warlord-baby-trading-simulator.json",
+   "sheet": {
+    "game": "Space Warlord Baby Trading Simulator",
+    "stability": "Unstable",
+    "pr_status": "Not PRing"
    }
   },
   {
@@ -11228,7 +11241,7 @@
   "pokemon_hgss": "worlds.Files.ImproperlyConfiguredAutoPatchError: Two auto patch containers are using the same file extension: <class 'worlds.pokemon_hgss.rom.PokemonHeartgoldPatch'>, <class 'output_patch.HeartGoldProcedurePatch'>",
   "pokemon_xy": "ModuleNotFoundError: No module named 'worlds.pokemon_xy'",
   "postal2": "AssertionError: Choice option 'random' cannot be manually assigned.",
-  "Salt and Sanctuary": "Did not load /tmp/tmpgbfi07sq/tmp1m_bukjg/custom_worlds/salt_and_sanctuary.apworld as its maximum core version Version(major=0, minor=6, build=6) is lower than current core version Version(major=0, minor=6, build=8).",
+  "Salt and Sanctuary": "Did not load /tmp/tmpy_16d3vq/tmpohgno_yk/custom_worlds/salt_and_sanctuary.apworld as its maximum core version Version(major=0, minor=6, build=6) is lower than current core version Version(major=0, minor=6, build=8).",
   "scooby_doo_unmasked": "AssertionError: Choice option 'random' cannot be manually assigned.",
   "smash64": "AssertionError: Choice option 'random' cannot be manually assigned.",
   "spyro_seasonofice": "ModuleNotFoundError: No module named 'worlds.spyro_seasonofice'",

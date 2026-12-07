@@ -7227,7 +7227,7 @@
  },
  {
   "game": "Hyrule Warriors Age of Calamity",
-  "version": "0.9.96",
+  "version": "0.9.97",
   "authors": [],
   "file": "hyrule_warriors_aoc.apworld",
   "source": "https://github.com/DrPuffball/aoc-archipelago",
@@ -7242,8 +7242,8 @@
    "platform": "Switch",
    "list": "index"
   },
-  "download": "https://github.com/DrPuffball/aoc-archipelago/releases/download/v0.9.96/hyrule_warriors_aoc.apworld",
-  "release": "https://github.com/DrPuffball/aoc-archipelago/releases/tag/v0.9.96",
+  "download": "https://github.com/DrPuffball/aoc-archipelago/releases/download/v0.9.97/hyrule_warriors_aoc.apworld",
+  "release": "https://github.com/DrPuffball/aoc-archipelago/releases/tag/v0.9.97",
   "links": [
    "https://github.com/DrPuffball/aoc-archipelago/releases"
   ]
@@ -7580,8 +7580,8 @@
    "stability": "Stable",
    "platform": "PS2"
   },
-  "download": "https://github.com/narramoment/Archipelago/releases/download/1.2.1/jakii.apworld",
-  "release": "https://github.com/narramoment/Archipelago/releases/tag/1.2.1",
+  "download": "https://github.com/narramoment/Archipelago/releases/download/1.3.0/jakii.apworld",
+  "release": "https://github.com/narramoment/Archipelago/releases/tag/1.3.0",
   "links": [
    "https://github.com/narramoment/Archipelago/releases/latest"
   ]
@@ -9762,7 +9762,7 @@
  },
  {
   "game": "Mina The Hollower",
-  "version": "1.1.1",
+  "version": "1.1.3",
   "authors": [
    "FyreDay, Axertin, ZXavier"
   ],
@@ -9781,8 +9781,8 @@
    "stability": "Stable",
    "platform": "PC"
   },
-  "download": "https://github.com/Minapelago/world/releases/download/v1.1.2/mina_the_hollower.apworld",
-  "release": "https://github.com/Minapelago/world/releases/tag/v1.1.2",
+  "download": "https://github.com/Minapelago/world/releases/download/v1.1.3/mina_the_hollower.apworld",
+  "release": "https://github.com/Minapelago/world/releases/tag/v1.1.3",
   "links": [
    "https://github.com/FyreDay/Archipelago-MinaTheHollower/releases"
   ]
@@ -12081,7 +12081,7 @@
  },
  {
   "game": "Pokemon Black and White",
-  "version": "0.4.8",
+  "version": "0.4.9",
   "authors": [
    "BlastSlimey"
   ],
@@ -12096,8 +12096,8 @@
    "stability": "Stable",
    "platform": "DS"
   },
-  "download": "https://github.com/BlastSlimey/PokemonBWAP/releases/download/0.4.8/pokemon_bw.apworld",
-  "release": "https://github.com/BlastSlimey/PokemonBWAP/releases/tag/0.4.8",
+  "download": "https://github.com/BlastSlimey/PokemonBWAP/releases/download/0.4.9/pokemon_bw.apworld",
+  "release": "https://github.com/BlastSlimey/PokemonBWAP/releases/tag/0.4.9",
   "links": [
    "https://github.com/BlastSlimey/PokemonBWAP/releases/latest"
   ]
@@ -12698,8 +12698,8 @@
    "game": "Puyo Puyo Tetris",
    "stability": "Unstable"
   },
-  "download": "https://github.com/dragonchem/Puyo-Puyo-Tetris-Archipelago/releases/download/v0.1.0/puyo_puyo_tetris.apworld",
-  "release": "https://github.com/dragonchem/Puyo-Puyo-Tetris-Archipelago/releases/tag/v0.1.0",
+  "download": "https://github.com/dragonchem/Puyo-Puyo-Tetris-Archipelago/releases/download/v0.1.1/puyo_puyo_tetris.apworld",
+  "release": "https://github.com/dragonchem/Puyo-Puyo-Tetris-Archipelago/releases/tag/v0.1.1",
   "links": [
    "https://github.com/dragonchem/Puyo-Puyo-Tetris-Archipelago/releases/latest"
   ]
@@ -14899,7 +14899,7 @@
  },
  {
   "game": "Sonic 3 & Knuckles",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "authors": [
    "murshies"
   ],
@@ -14912,8 +14912,8 @@
    "game": "Sonic 3 & Knuckles",
    "stability": "Unstable"
   },
-  "download": "https://github.com/murshies/S3K_Archipelago/releases/download/v0.1.0/s3k.apworld",
-  "release": "https://github.com/murshies/S3K_Archipelago/releases/tag/v0.1.0",
+  "download": "https://github.com/murshies/S3K_Archipelago/releases/download/v0.2.0/s3k.apworld",
+  "release": "https://github.com/murshies/S3K_Archipelago/releases/tag/v0.2.0",
   "links": [
    "https://github.com/murshies/S3K_Archipelago/releases/latest"
   ]
@@ -15272,6 +15272,28 @@
   ]
  },
  {
+  "game": "Space Warlord Baby Trading Simulator",
+  "version": "0.0.1",
+  "authors": [
+   "ColgateSupreme"
+  ],
+  "file": "sw_baby_trading_sim.apworld",
+  "source": "https://github.com/ColgateSupreme/SWBTS-Archipelago-Randomizer",
+  "license": null,
+  "license_url": null,
+  "copyright": [],
+  "sheet": {
+   "game": "Space Warlord Baby Trading Simulator",
+   "stability": "Unstable",
+   "pr_status": "Not PRing"
+  },
+  "download": "https://github.com/ColgateSupreme/SWBTS-Archipelago-Randomizer/releases/download/0.1.0/sw_baby_trading_sim.apworld",
+  "release": "https://github.com/ColgateSupreme/SWBTS-Archipelago-Randomizer/releases/tag/0.1.0",
+  "links": [
+   "https://github.com/ColgateSupreme/SWBTS-Archipelago-Randomizer/releases/latest"
+  ]
+ },
+ {
   "game": "Spark the Electric Jester 3",
   "version": null,
   "authors": [],
@@ -15549,8 +15571,8 @@
    "stability": "Stable",
    "platform": "GC"
   },
-  "download": "https://github.com/PhoenixAki/PhoenixAP/releases/download/AHT-v2.3.0/spyro_aht.apworld",
-  "release": "https://github.com/PhoenixAki/PhoenixAP/releases/tag/AHT-v2.3.0",
+  "download": "https://github.com/PhoenixAki/PhoenixAP/releases/download/AHT-v2.3.1/spyro_aht.apworld",
+  "release": "https://github.com/PhoenixAki/PhoenixAP/releases/tag/AHT-v2.3.1",
   "links": [
    "https://github.com/PhoenixAki/PhoenixAP/releases/latest"
   ]
@@ -19046,8 +19068,8 @@
    "pr_status": "Not PRing",
    "platform": "PC"
   },
-  "download": "https://github.com/TylerJG92/WOLAP/releases/download/v1.0.0/westofloathing.apworld",
-  "release": "https://github.com/TylerJG92/WOLAP/releases/tag/v1.0.0",
+  "download": "https://github.com/TylerJG92/WOLAP/releases/download/v1.0.1/westofloathing.apworld",
+  "release": "https://github.com/TylerJG92/WOLAP/releases/tag/v1.0.1",
   "links": [
    "https://github.com/TylerJG92/WOLAP/releases/latest"
   ]
