@@ -744,6 +744,7 @@
     {"game": "Sonic the Hedgehog", "stability": "Stable", "platform": "GEN"},
     {"game": "Sonic Unleashed", "stability": "Unstable", "pr_status": "Not PRing"},
     {"game": "SoulBlazer", "stability": "Stable", "platform": "SNES"},
+    {"game": "Space Warlord Baby Trading Simulator", "stability": "Unstable", "pr_status": "Not PRing"},
     {"game": "Spark the Electric Jester 3", "stability": "Unstable", "platform": "PC"},
     {"game": "Spelunker", "stability": "Stable", "platform": "NES"},
     {"game": "Spelunky 2", "stability": "Stable", "platform": "PC"},

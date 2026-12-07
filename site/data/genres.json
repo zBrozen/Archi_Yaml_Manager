@@ -1440,6 +1440,13 @@
    "wikidata": null,
    "checked": "2026-12-04"
   },
+  "Dressmaker": {
+   "genres": [
+    "simulation"
+   ],
+   "wikidata": "Q141532147",
+   "checked": "2026-12-07"
+  },
   "Dr. Mario": {
    "genres": [
     "puzzle"
@@ -1593,6 +1600,11 @@
    "genres": [],
    "wikidata": null,
    "checked": "2026-12-04"
+  },
+  "Factorio: Space Age": {
+   "genres": [],
+   "wikidata": "Q140462911",
+   "checked": "2026-12-07"
   },
   "Factorio - Space Age Without Space": {
    "genres": [],
@@ -2395,6 +2407,14 @@
    "wikidata": "Q2301369",
    "checked": "2026-11-03"
   },
+  "Kingdom Hearts III": {
+   "genres": [
+    "action",
+    "rpg"
+   ],
+   "wikidata": "Q3265748",
+   "checked": "2026-12-07"
+  },
   "Kingdom Hearts RE Chain of Memories": {
    "genres": [],
    "wikidata": null,
@@ -2703,6 +2723,13 @@
    "wikidata": "Q1758447",
    "checked": "2026-11-16"
   },
+  "Mario Golf: Toadstool Tour": {
+   "genres": [
+    "sport"
+   ],
+   "wikidata": "Q2746192",
+   "checked": "2026-12-07"
+  },
   "Mario is Missing": {
    "genres": [],
    "wikidata": "Q2517563",
@@ -2785,6 +2812,15 @@
    ],
    "wikidata": "Q944463",
    "checked": "2026-11-03"
+  },
+  "Megabonk": {
+   "genres": [
+    "action",
+    "roguelike",
+    "survie"
+   ],
+   "wikidata": "Q135072248",
+   "checked": "2026-12-07"
   },
   "Mega Man 11": {
    "genres": [
@@ -3782,6 +3818,13 @@
    ],
    "wikidata": "Q1277009",
    "checked": "2026-11-03"
+  },
+  "Puyo Puyo Tetris": {
+   "genres": [
+    "puzzle"
+   ],
+   "wikidata": "Q16501135",
+   "checked": "2026-12-07"
   },
   "Puzzle Bobble 4": {
    "genres": [
