@@ -337,7 +337,7 @@
  },
  {
   "game": "Alundra",
-  "version": "0.2.8",
+  "version": "0.3.0",
   "authors": [
    "Lunesar"
   ],
@@ -354,8 +354,8 @@
    "stability": "Unstable",
    "platform": "PSX"
   },
-  "download": "https://github.com/Lunesar/alundra-apworld/releases/download/v0.2.8/alundra.apworld",
-  "release": "https://github.com/Lunesar/alundra-apworld/releases/tag/v0.2.8",
+  "download": "https://github.com/Lunesar/alundra-apworld/releases/download/v0.3.0/alundra.apworld",
+  "release": "https://github.com/Lunesar/alundra-apworld/releases/tag/v0.3.0",
   "links": [
    "https://github.com/Lunesar/alundra-apworld/releases/latest"
   ]
@@ -1178,7 +1178,7 @@
  },
  {
   "game": "Banjo-Tooie",
-  "version": "4.13.1",
+  "version": "4.13.2",
   "authors": [
    "jjjj12212",
    "g0goTBC",
@@ -1189,7 +1189,7 @@
   "license": "MIT",
   "license_url": "https://github.com/jjjj12212/Archipelago-BanjoTooie/blob/HEAD/LICENSE",
   "copyright": [
-   "Copyright (c) 2025 g0goTBC, Austin, and jjjj12212"
+   "Copyright (c) 2026 g0goTBC, Austin, and jjjj12212"
   ],
   "sheet": {
    "game": "Banjo-Tooie",
@@ -1197,8 +1197,8 @@
    "pr_status": "In Review",
    "platform": "N64"
   },
-  "download": "https://github.com/jjjj12212/Archipelago-BanjoTooie/releases/download/V4.13.1/banjo_tooie.apworld",
-  "release": "https://github.com/jjjj12212/Archipelago-BanjoTooie/releases/tag/V4.13.1",
+  "download": "https://github.com/jjjj12212/Archipelago-BanjoTooie/releases/download/V4.13.2/banjo_tooie.apworld",
+  "release": "https://github.com/jjjj12212/Archipelago-BanjoTooie/releases/tag/V4.13.2",
   "links": [
    "https://github.com/jjjj12212/Archipelago-BanjoTooie/releases/"
   ]
@@ -2120,7 +2120,7 @@
  },
  {
   "game": "Build a Jetpack",
-  "version": "0.3.1",
+  "version": "0.4.0",
   "authors": [
    "ChromaNyan"
   ],
@@ -2138,8 +2138,8 @@
    "pr_status": "Not PRing",
    "platform": "PICO-8"
   },
-  "download": "https://github.com/NyanMC/build-a-jetpack/releases/download/0.3.1/build_a_jetpack.apworld",
-  "release": "https://github.com/NyanMC/build-a-jetpack/releases/tag/0.3.1",
+  "download": "https://github.com/NyanMC/build-a-jetpack/releases/download/0.4.0/build_a_jetpack.apworld",
+  "release": "https://github.com/NyanMC/build-a-jetpack/releases/tag/0.4.0",
   "links": [
    "https://github.com/NyanMC/build-a-jetpack/releases/latest"
   ]
@@ -4397,7 +4397,7 @@
  },
  {
   "game": "Door to Door Door Salesman",
-  "version": "0.0.2",
+  "version": "0.0.4",
   "authors": [
    "InterestedSC2"
   ],
@@ -4411,8 +4411,8 @@
    "stability": "Stable",
    "platform": "PC"
   },
-  "download": "https://github.com/TheOmnipresence/DoorSalesman/releases/download/0.0.3/dtdds.apworld",
-  "release": "https://github.com/TheOmnipresence/DoorSalesman/releases/tag/0.0.3",
+  "download": "https://github.com/TheOmnipresence/DoorSalesman/releases/download/0.0.4/dtdds.apworld",
+  "release": "https://github.com/TheOmnipresence/DoorSalesman/releases/tag/0.0.4",
   "links": [
    "https://github.com/TheOmnipresence/DoorSalesman/releases/latest"
   ]
@@ -4540,7 +4540,7 @@
  },
  {
   "game": "Dragon Quest Monsters 2",
-  "version": "0.2.2",
+  "version": "0.2.3",
   "authors": [
    "Whizzlefern"
   ],
@@ -4559,8 +4559,8 @@
    "platform": "GBC",
    "list": "index"
   },
-  "download": "https://github.com/Whizzlefern/Archipelago/releases/download/dqm2-v0.2.2/dqm2.apworld",
-  "release": "https://github.com/Whizzlefern/Archipelago/releases/tag/dqm2-v0.2.2",
+  "download": "https://github.com/Whizzlefern/Archipelago/releases/download/dqm2-v0.2.3/dqm2.apworld",
+  "release": "https://github.com/Whizzlefern/Archipelago/releases/tag/dqm2-v0.2.3",
   "links": [
    "https://github.com/Whizzlefern/Archipelago/releases?q=DQM2&expanded=true"
   ]
@@ -4763,16 +4763,18 @@
   "authors": [],
   "file": "dungeon_defenders.apworld",
   "source": "https://github.com/Haywire32/DD1-AP",
-  "license": null,
-  "license_url": null,
-  "copyright": [],
+  "license": "Licence spécifique",
+  "license_url": "https://github.com/Haywire32/DD1-AP/blob/HEAD/LICENSE",
+  "copyright": [
+   "Copyright (c) 2026 Haywire32. All rights reserved."
+  ],
   "sheet": {
    "game": "Dungeon Defenders",
    "stability": "Unstable",
    "platform": "PC"
   },
-  "download": "https://github.com/Haywire32/DD1-AP/releases/download/v0.8.3.1/dungeon_defenders.apworld",
-  "release": "https://github.com/Haywire32/DD1-AP/releases/tag/v0.8.3.1",
+  "download": "https://github.com/Haywire32/DD1-AP/releases/download/v0.8.4/dungeon_defenders.apworld",
+  "release": "https://github.com/Haywire32/DD1-AP/releases/tag/v0.8.4",
   "links": [
    "https://github.com/Haywire32/DD1-AP/releases"
   ]
@@ -5093,7 +5095,7 @@
  },
  {
   "game": "Factorio Modpacks",
-  "version": "2.3.1",
+  "version": "2.4.0",
   "authors": [],
   "file": "factorio_modpacks.apworld",
   "source": "https://github.com/Osiris32-and-a-half/BobFactorioAP",
@@ -5109,8 +5111,8 @@
    "game": "Factorio w/ Bob's Mods",
    "stability": "Unstable"
   },
-  "download": "https://github.com/Osiris32-and-a-half/BobFactorioAP/releases/download/V2.3.1/factorio_modpacks.apworld",
-  "release": "https://github.com/Osiris32-and-a-half/BobFactorioAP/releases/tag/V2.3.1",
+  "download": "https://github.com/Osiris32-and-a-half/BobFactorioAP/releases/download/V2.4.0/factorio_modpacks.apworld",
+  "release": "https://github.com/Osiris32-and-a-half/BobFactorioAP/releases/tag/V2.4.0",
   "links": [
    "https://github.com/Osiris32-and-a-half/BobFactorioAP/releases/"
   ]
@@ -5670,6 +5672,29 @@
   "release": "https://github.com/Witchybun/FlipwitchAPClient/releases/tag/1.1.8",
   "links": [
    "https://github.com/Witchybun/FlipwitchAPClient/releases/latest"
+  ]
+ },
+ {
+  "game": "FNaF Security Breach",
+  "version": "0.6.6",
+  "authors": [
+   "Coulu"
+  ],
+  "file": "fnaf_sb.apworld",
+  "source": "https://github.com/couluso/FNAF_SB_Archipelago",
+  "license": "MIT",
+  "license_url": "https://github.com/couluso/FNAF_SB_Archipelago/blob/HEAD/LICENSE",
+  "copyright": [
+   "Copyright (c) 2026 Coulu"
+  ],
+  "sheet": {
+   "game": "Five Nights at Freddy’s: Security Breach",
+   "stability": "Unstable"
+  },
+  "download": "https://github.com/couluso/FNAF_SB_Archipelago/releases/download/v0.3.1/fnaf_sb.apworld",
+  "release": "https://github.com/couluso/FNAF_SB_Archipelago/releases/tag/v0.3.1",
+  "links": [
+   "https://github.com/couluso/FNAF_SB_Archipelago/releases"
   ]
  },
  {
@@ -6954,9 +6979,8 @@
   "license_url": "https://github.com/PippleCultist/HoloCureArchipelagoMod/blob/HEAD/LICENSE",
   "copyright": [],
   "sheet": {
-   "game": "HoloCure",
-   "platform": "PC",
-   "list": "index"
+   "game": "HoloCure - Save the Fans!",
+   "stability": "Unstable"
   },
   "download": "https://github.com/PippleCultist/HoloCureArchipelagoMod/releases/download/v0.2.5/holocure.apworld",
   "release": "https://github.com/PippleCultist/HoloCureArchipelagoMod/releases/tag/v0.2.5",
@@ -7227,7 +7251,7 @@
  },
  {
   "game": "Hyrule Warriors Age of Calamity",
-  "version": "0.9.97",
+  "version": "0.9.98",
   "authors": [],
   "file": "hyrule_warriors_aoc.apworld",
   "source": "https://github.com/DrPuffball/aoc-archipelago",
@@ -7242,8 +7266,8 @@
    "platform": "Switch",
    "list": "index"
   },
-  "download": "https://github.com/DrPuffball/aoc-archipelago/releases/download/v0.9.97/hyrule_warriors_aoc.apworld",
-  "release": "https://github.com/DrPuffball/aoc-archipelago/releases/tag/v0.9.97",
+  "download": "https://github.com/DrPuffball/aoc-archipelago/releases/download/v0.9.98/hyrule_warriors_aoc.apworld",
+  "release": "https://github.com/DrPuffball/aoc-archipelago/releases/tag/v0.9.98",
   "links": [
    "https://github.com/DrPuffball/aoc-archipelago/releases"
   ]
@@ -7915,7 +7939,7 @@
  },
  {
   "game": "Kingdom Hearts III",
-  "version": "2.0.2",
+  "version": "2.0.3",
   "authors": [
    "Codex",
    "Aesais"
@@ -7932,8 +7956,8 @@
    "pr_status": "Not PRing",
    "platform": "PC"
   },
-  "download": "https://github.com/ashandarei/KH3APWorld/releases/download/2.0.2/kh3.apworld",
-  "release": "https://github.com/ashandarei/KH3APWorld/releases/tag/2.0.2",
+  "download": "https://github.com/ashandarei/KH3APWorld/releases/download/2.0.3/kh3.apworld",
+  "release": "https://github.com/ashandarei/KH3APWorld/releases/tag/2.0.3",
   "links": [
    "https://github.com/ashandarei/KH3APWorld/releases"
   ]
@@ -9234,7 +9258,7 @@
  },
  {
   "game": "Mega Man 11",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "authors": [
    "Silvris"
   ],
@@ -9253,8 +9277,8 @@
    "stability": "Unstable",
    "platform": "NES"
   },
-  "download": "https://github.com/Silvris/Archipelago/releases/download/mm11_0.1.0/mm11.apworld",
-  "release": "https://github.com/Silvris/Archipelago/releases/tag/mm11_0.1.0",
+  "download": "https://github.com/Silvris/Archipelago/releases/download/mm11_0.2.0/mm11.apworld",
+  "release": "https://github.com/Silvris/Archipelago/releases/tag/mm11_0.2.0",
   "links": [
    "https://github.com/Silvris/Archipelago/releases?q=Mega+Man+1&expanded=true"
   ]
@@ -9934,7 +9958,7 @@
  },
  {
   "game": "Minit",
-  "version": "0.7.0",
+  "version": "0.8.0",
   "authors": [],
   "file": "minit.apworld",
   "source": "https://github.com/qwint/APMinit",
@@ -9948,8 +9972,8 @@
    "stability": "Stable",
    "platform": "PC"
   },
-  "download": "https://github.com/qwint/APMinit/releases/download/v0.7.0/minit.apworld",
-  "release": "https://github.com/qwint/APMinit/releases/tag/v0.7.0",
+  "download": "https://github.com/qwint/APMinit/releases/download/v0.8.0/minit.apworld",
+  "release": "https://github.com/qwint/APMinit/releases/tag/v0.8.0",
   "links": [
    "https://github.com/qwint/APMinit/releases/latest"
   ]
@@ -12081,7 +12105,7 @@
  },
  {
   "game": "Pokemon Black and White",
-  "version": "0.4.9",
+  "version": "0.4.10",
   "authors": [
    "BlastSlimey"
   ],
@@ -12096,8 +12120,8 @@
    "stability": "Stable",
    "platform": "DS"
   },
-  "download": "https://github.com/BlastSlimey/PokemonBWAP/releases/download/0.4.9/pokemon_bw.apworld",
-  "release": "https://github.com/BlastSlimey/PokemonBWAP/releases/tag/0.4.9",
+  "download": "https://github.com/BlastSlimey/PokemonBWAP/releases/download/0.4.10/pokemon_bw.apworld",
+  "release": "https://github.com/BlastSlimey/PokemonBWAP/releases/tag/0.4.10",
   "links": [
    "https://github.com/BlastSlimey/PokemonBWAP/releases/latest"
   ]
@@ -12316,7 +12340,7 @@
  },
  {
   "game": "Pokemon Snap",
-  "version": "0.10.0",
+  "version": "0.11.0",
   "authors": [
    "ArsonAssassin",
    "SomeJakeGuy",
@@ -12337,8 +12361,8 @@
    "stability": "Unstable",
    "platform": "N64"
   },
-  "download": "https://github.com/nielrenned/PokemonSnap_Archipelago/releases/download/v0.10.0/pokemon_snap.apworld",
-  "release": "https://github.com/nielrenned/PokemonSnap_Archipelago/releases/tag/v0.10.0",
+  "download": "https://github.com/nielrenned/PokemonSnap_Archipelago/releases/download/v0.11.0/pokemon_snap.apworld",
+  "release": "https://github.com/nielrenned/PokemonSnap_Archipelago/releases/tag/v0.11.0",
   "links": [
    "https://github.com/nielrenned/PokemonSnap_Archipelago/releases/latest"
   ]
@@ -12729,9 +12753,12 @@
   ]
  },
  {
-  "game": "pvz2gardendless",
-  "version": null,
-  "authors": [],
+  "game": "PvZ2 Gardendless",
+  "version": "0.5.1",
+  "authors": [
+   "kurt-cole",
+   "barretg"
+  ],
   "file": "pvz2gardendless.apworld",
   "source": "https://github.com/kurt-cole/pvz2ge-ap",
   "license": "Licence spécifique",
@@ -12745,8 +12772,8 @@
    "platform": "PC",
    "list": "index"
   },
-  "download": "https://github.com/kurt-cole/pvz2ge-ap/releases/download/v0.5/pvz2gardendless.apworld",
-  "release": "https://github.com/kurt-cole/pvz2ge-ap/releases/tag/v0.5",
+  "download": "https://github.com/kurt-cole/pvz2ge-ap/releases/download/v0.5.1/pvz2gardendless.apworld",
+  "release": "https://github.com/kurt-cole/pvz2ge-ap/releases/tag/v0.5.1",
   "links": [
    "https://github.com/kurt-cole/pvz2ge-ap/releases"
   ]
@@ -12940,8 +12967,8 @@
    "stability": "Stable",
    "platform": "PS2"
   },
-  "download": "https://github.com/Taoshix/Archipelago-RaC3/releases/download/v0.7.5/rac3.apworld",
-  "release": "https://github.com/Taoshix/Archipelago-RaC3/releases/tag/v0.7.5",
+  "download": "https://github.com/Taoshix/Archipelago-RaC3/releases/download/v0.8.0/rac3.apworld",
+  "release": "https://github.com/Taoshix/Archipelago-RaC3/releases/tag/v0.8.0",
   "links": [
    "https://github.com/Taoshix/Archipelago-RaC3/releases/latest"
   ]
@@ -17990,7 +18017,7 @@
  },
  {
   "game": "ULTRAKILL",
-  "version": "3.5.6",
+  "version": "3.5.7",
   "authors": [
    "TRPG"
   ],
@@ -18007,8 +18034,8 @@
    "pr_status": "Not PRing",
    "platform": "PC"
   },
-  "download": "https://github.com/TRPG0/ArchipelagoULTRAKILL/releases/download/3.5.6/ultrakill.apworld",
-  "release": "https://github.com/TRPG0/ArchipelagoULTRAKILL/releases/tag/3.5.6",
+  "download": "https://github.com/TRPG0/ArchipelagoULTRAKILL/releases/download/3.5.7/ultrakill.apworld",
+  "release": "https://github.com/TRPG0/ArchipelagoULTRAKILL/releases/tag/3.5.7",
   "links": [
    "https://github.com/TRPG0/ArchipelagoULTRAKILL/releases/latest"
   ]

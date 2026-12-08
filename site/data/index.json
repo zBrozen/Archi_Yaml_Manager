@@ -1,6 +1,6 @@
 {
  "ap_version": "0.6.8",
- "generated_at": "2026-12-07T16:48:20+00:00",
+ "generated_at": "2026-12-08T16:22:42+00:00",
  "games": [
   {
    "game": "'Weird Al' Yankovic Discography",
@@ -260,7 +260,7 @@
    "file": "games/alundra.json",
    "source": "custom",
    "apworld": "alundra.apworld",
-   "world_version": "0.2.8",
+   "world_version": "0.3.0",
    "guides": "guides/alundra.json",
    "sheet": {
     "game": "Alundra",
@@ -732,7 +732,7 @@
    "file": "games/banjo-tooie.json",
    "source": "custom",
    "apworld": "banjo_tooie.apworld",
-   "world_version": "4.13.1",
+   "world_version": "4.13.2",
    "guides": "guides/banjo-tooie.json",
    "sheet": {
     "game": "Banjo-Tooie",
@@ -1215,7 +1215,7 @@
    "file": "games/build-a-jetpack.json",
    "source": "custom",
    "apworld": "build_a_jetpack.apworld",
-   "world_version": "0.3.1",
+   "world_version": "0.4.0",
    "guides": "guides/build-a-jetpack.json",
    "sheet": {
     "game": "Build a Jetpack",
@@ -2536,7 +2536,7 @@
    "file": "games/door-to-door-door-salesman.json",
    "source": "custom",
    "apworld": "dtdds.apworld",
-   "world_version": "0.0.2",
+   "world_version": "0.0.4",
    "guides": "guides/door-to-door-door-salesman.json",
    "sheet": {
     "game": "Door to Door Door Salesman",
@@ -2656,7 +2656,7 @@
    "file": "games/dragon-quest-monsters-2.json",
    "source": "custom",
    "apworld": "dqm2.apworld",
-   "world_version": "0.2.2",
+   "world_version": "0.2.3",
    "guides": "guides/dragon-quest-monsters-2.json",
    "sheet": {
     "game": "Dragon Warrior Monsters 2",
@@ -2756,7 +2756,7 @@
    "file": "games/dungeon-defenders.json",
    "source": "custom",
    "apworld": "dungeon_defenders.apworld",
-   "world_version": "0.8.3",
+   "world_version": "0.8.4",
    "guides": "guides/dungeon-defenders.json",
    "sheet": {
     "game": "Dungeon Defenders",
@@ -2965,7 +2965,7 @@
    "file": "games/factorio-modpacks.json",
    "source": "custom",
    "apworld": "factorio_modpacks.apworld",
-   "world_version": "2.3.1",
+   "world_version": "2.4.0",
    "guides": "guides/factorio-modpacks.json",
    "sheet": {
     "game": "Factorio w/ Bob's Mods",
@@ -3278,6 +3278,18 @@
     "stability": "Stable",
     "pr_status": "Not PRing",
     "adult": true
+   }
+  },
+  {
+   "game": "FNaF Security Breach",
+   "file": "games/fnaf-security-breach.json",
+   "source": "custom",
+   "apworld": "fnaf_sb.apworld",
+   "world_version": "0.6.6",
+   "guides": "guides/fnaf-security-breach.json",
+   "sheet": {
+    "game": "Five Nights at Freddy’s: Security Breach",
+    "stability": "Unstable"
    }
   },
   {
@@ -3998,9 +4010,8 @@
    "world_version": "0.2.5",
    "guides": "guides/holocure.json",
    "sheet": {
-    "game": "HoloCure",
-    "platform": "PC",
-    "list": "index"
+    "game": "HoloCure - Save the Fans!",
+    "stability": "Unstable"
    }
   },
   {
@@ -4164,7 +4175,7 @@
    "file": "games/hyrule-warriors-age-of-calamity.json",
    "source": "custom",
    "apworld": "hyrule_warriors_aoc.apworld",
-   "world_version": "0.9.97",
+   "world_version": "0.9.98",
    "guides": "guides/hyrule-warriors-age-of-calamity.json",
    "sheet": {
     "game": "Hyrule Warriors: Age of Calamity",
@@ -4543,7 +4554,7 @@
    "file": "games/kingdom-hearts-iii.json",
    "source": "custom",
    "apworld": "kh3.apworld",
-   "world_version": "2.0.2",
+   "world_version": "2.0.3",
    "guides": "guides/kingdom-hearts-iii.json",
    "sheet": {
     "game": "Kingdom Hearts III",
@@ -5319,7 +5330,7 @@
    "file": "games/mega-man-11.json",
    "source": "custom",
    "apworld": "mm11.apworld",
-   "world_version": "0.1.0",
+   "world_version": "0.2.0",
    "guides": "guides/mega-man-11.json",
    "sheet": {
     "game": "Mega Man 1",
@@ -5741,7 +5752,7 @@
    "file": "games/minit.json",
    "source": "custom",
    "apworld": "minit.apworld",
-   "world_version": "0.7.0",
+   "world_version": "0.8.0",
    "guides": "guides/minit.json",
    "sheet": {
     "game": "Minit",
@@ -6857,7 +6868,7 @@
    "file": "games/pokemon-black-and-white.json",
    "source": "custom",
    "apworld": "pokemon_bw.apworld",
-   "world_version": "0.4.9",
+   "world_version": "0.4.10",
    "guides": "guides/pokemon-black-and-white.json",
    "sheet": {
     "game": "Pokémon Black and White",
@@ -6978,7 +6989,7 @@
    "file": "games/pokemon-snap.json",
    "source": "custom",
    "apworld": "pokemon_snap.apworld",
-   "world_version": "0.10.0",
+   "world_version": "0.11.0",
    "guides": "guides/pokemon-snap.json",
    "sheet": {
     "game": "Pokémon Snap",
@@ -7187,7 +7198,7 @@
    "file": "games/pvz2-gardendless.json",
    "source": "custom",
    "apworld": "pvz2gardendless.apworld",
-   "world_version": null,
+   "world_version": "0.5.1",
    "guides": "guides/pvz2-gardendless.json",
    "sheet": {
     "game": "Plants vs. Zombies 2 Gardenless",
@@ -7356,7 +7367,7 @@
    "file": "games/ratchet-and-clank-3.json",
    "source": "custom",
    "apworld": "rac3.apworld",
-   "world_version": "0.7.5",
+   "world_version": "0.8.0",
    "guides": "guides/ratchet-and-clank-3.json",
    "sheet": {
     "game": "Ratchet & Clank 3: Up Your Arsenal",
@@ -10107,7 +10118,7 @@
    "file": "games/ultrakill.json",
    "source": "custom",
    "apworld": "ultrakill.apworld",
-   "world_version": "3.5.6",
+   "world_version": "3.5.7",
    "guides": "guides/ultrakill.json",
    "sheet": {
     "game": "ULTRAKILL",
@@ -11241,7 +11252,7 @@
   "pokemon_hgss": "worlds.Files.ImproperlyConfiguredAutoPatchError: Two auto patch containers are using the same file extension: <class 'worlds.pokemon_hgss.rom.PokemonHeartgoldPatch'>, <class 'output_patch.HeartGoldProcedurePatch'>",
   "pokemon_xy": "ModuleNotFoundError: No module named 'worlds.pokemon_xy'",
   "postal2": "AssertionError: Choice option 'random' cannot be manually assigned.",
-  "Salt and Sanctuary": "Did not load /tmp/tmpy_16d3vq/tmpohgno_yk/custom_worlds/salt_and_sanctuary.apworld as its maximum core version Version(major=0, minor=6, build=6) is lower than current core version Version(major=0, minor=6, build=8).",
+  "Salt and Sanctuary": "Did not load /tmp/tmptbunir4c/tmptm40rz0s/custom_worlds/salt_and_sanctuary.apworld as its maximum core version Version(major=0, minor=6, build=6) is lower than current core version Version(major=0, minor=6, build=8).",
   "scooby_doo_unmasked": "AssertionError: Choice option 'random' cannot be manually assigned.",
   "smash64": "AssertionError: Choice option 'random' cannot be manually assigned.",
   "spyro_seasonofice": "ModuleNotFoundError: No module named 'worlds.spyro_seasonofice'",
