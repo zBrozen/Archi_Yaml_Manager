@@ -2521,7 +2521,7 @@
  },
  {
   "game": "C&C Reloaded",
-  "version": "2.6.0",
+  "version": "2.7.0",
   "authors": [
    "C&C Reloaded Randomizer contributors"
   ],
@@ -2537,8 +2537,8 @@
    "stability": "Unstable",
    "pr_status": "Not PRing"
   },
-  "download": "https://github.com/Heinki/Reloaded-Randomizer/releases/download/V2.6/cnc_reloaded.apworld",
-  "release": "https://github.com/Heinki/Reloaded-Randomizer/releases/tag/V2.6",
+  "download": "https://github.com/Heinki/Reloaded-Randomizer/releases/download/V2.7/cnc_reloaded.apworld",
+  "release": "https://github.com/Heinki/Reloaded-Randomizer/releases/tag/V2.7",
   "links": [
    "https://github.com/Heinki/Reloaded-Randomizer/releases"
   ]
@@ -3104,8 +3104,8 @@
    "platform": "PC",
    "list": "index"
   },
-  "download": "https://github.com/CodeTriangle/ArCowPelago/releases/download/0.2.0/cow.apworld",
-  "release": "https://github.com/CodeTriangle/ArCowPelago/releases/tag/0.2.0",
+  "download": "https://github.com/CodeTriangle/ArCowPelago/releases/download/0.2.1/cow.apworld",
+  "release": "https://github.com/CodeTriangle/ArCowPelago/releases/tag/0.2.1",
   "links": [
    "https://github.com/CodeTriangle/ArCowPelago/releases"
   ]
@@ -3641,7 +3641,7 @@
  },
  {
   "game": "Cyberpunk 2077",
-  "version": "0.7.6",
+  "version": "0.7.7",
   "authors": [
    "247Tossing"
   ],
@@ -3659,8 +3659,8 @@
    "platform": "PC",
    "note": "Unstable Release"
   },
-  "download": "https://github.com/247Tossing/cyberpunk_archipelago/releases/download/v0.7.6/cyberpunk2077.apworld",
-  "release": "https://github.com/247Tossing/cyberpunk_archipelago/releases/tag/v0.7.6",
+  "download": "https://github.com/247Tossing/cyberpunk_archipelago/releases/download/v0.7.7/cyberpunk2077.apworld",
+  "release": "https://github.com/247Tossing/cyberpunk_archipelago/releases/tag/v0.7.7",
   "links": [
    "https://github.com/247Tossing/cyberpunk_archipelago/releases/latest"
   ]
@@ -4373,7 +4373,7 @@
  },
  {
   "game": "DOOM Eternal",
-  "version": "0.8.0",
+  "version": "0.8.1",
   "authors": [
    "snowzzrra"
   ],
@@ -4389,8 +4389,8 @@
    "playable": "after_dark",
    "platform": "PC"
   },
-  "download": "https://github.com/snowzzrra/DoomEternal-AP-Mod/releases/download/0.8.0/doometernal.apworld",
-  "release": "https://github.com/snowzzrra/DoomEternal-AP-Mod/releases/tag/0.8.0",
+  "download": "https://github.com/snowzzrra/DoomEternal-AP-Mod/releases/download/0.8.1/doometernal.apworld",
+  "release": "https://github.com/snowzzrra/DoomEternal-AP-Mod/releases/tag/0.8.1",
   "links": [
    "https://github.com/snowzzrra/DoomEternal-AP-Mod/releases/latest"
   ]
@@ -5469,7 +5469,7 @@
  },
  {
   "game": "Final Fantasy VIII",
-  "version": "0.10.0",
+  "version": "0.11.0",
   "authors": [
    "ff8_arch"
   ],
@@ -5485,8 +5485,8 @@
    "platform": "PC",
    "list": "index"
   },
-  "download": "https://github.com/wilsonao/ff8_arch/releases/download/v0.10.0/ff8.apworld",
-  "release": "https://github.com/wilsonao/ff8_arch/releases/tag/v0.10.0",
+  "download": "https://github.com/wilsonao/ff8_arch/releases/download/v0.11.0/ff8.apworld",
+  "release": "https://github.com/wilsonao/ff8_arch/releases/tag/v0.11.0",
   "links": [
    "https://github.com/wilsonao/ff8_arch/releases"
   ]
@@ -5672,29 +5672,6 @@
   "release": "https://github.com/Witchybun/FlipwitchAPClient/releases/tag/1.1.8",
   "links": [
    "https://github.com/Witchybun/FlipwitchAPClient/releases/latest"
-  ]
- },
- {
-  "game": "FNaF Security Breach",
-  "version": "0.6.6",
-  "authors": [
-   "Coulu"
-  ],
-  "file": "fnaf_sb.apworld",
-  "source": "https://github.com/couluso/FNAF_SB_Archipelago",
-  "license": "MIT",
-  "license_url": "https://github.com/couluso/FNAF_SB_Archipelago/blob/HEAD/LICENSE",
-  "copyright": [
-   "Copyright (c) 2026 Coulu"
-  ],
-  "sheet": {
-   "game": "Five Nights at Freddy’s: Security Breach",
-   "stability": "Unstable"
-  },
-  "download": "https://github.com/couluso/FNAF_SB_Archipelago/releases/download/v0.3.1/fnaf_sb.apworld",
-  "release": "https://github.com/couluso/FNAF_SB_Archipelago/releases/tag/v0.3.1",
-  "links": [
-   "https://github.com/couluso/FNAF_SB_Archipelago/releases"
   ]
  },
  {
@@ -6009,8 +5986,8 @@
    "stability": "Unstable",
    "pr_status": "Not PRing"
   },
-  "download": "https://github.com/remigranotier/geoguessr-archipelago/releases/download/v0.2.4/geoguessr.apworld",
-  "release": "https://github.com/remigranotier/geoguessr-archipelago/releases/tag/v0.2.4",
+  "download": "https://github.com/remigranotier/geoguessr-archipelago/releases/download/v0.2.5/geoguessr.apworld",
+  "release": "https://github.com/remigranotier/geoguessr-archipelago/releases/tag/v0.2.5",
   "links": [
    "https://github.com/remigranotier/geoguessr-archipelago/releases/latest"
   ]
@@ -7156,7 +7133,7 @@
  },
  {
   "game": "Hunie Pop",
-  "version": "3.0.2",
+  "version": "3.0.3",
   "authors": [
    "Dotsofdarkness"
   ],
@@ -7175,8 +7152,8 @@
    "playable": "after_dark",
    "platform": "PC"
   },
-  "download": "https://github.com/DotsofdarknessArchipelago/HuniePopArchipelago/releases/download/V3.0.2/huniepop.apworld",
-  "release": "https://github.com/DotsofdarknessArchipelago/HuniePopArchipelago/releases/tag/V3.0.2",
+  "download": "https://github.com/DotsofdarknessArchipelago/HuniePopArchipelago/releases/download/V3.0.3/huniepop.apworld",
+  "release": "https://github.com/DotsofdarknessArchipelago/HuniePopArchipelago/releases/tag/V3.0.3",
   "links": [
    "https://github.com/DotsofdarknessArchipelago/HuniePopArchipelago/releases/latest"
   ]
@@ -8005,8 +7982,8 @@
    "platform": "GBA",
    "list": "index"
   },
-  "download": "https://github.com/VizCount467/Kirby-NIDL-AP/releases/download/v0.0.2/kirbynidl.apworld",
-  "release": "https://github.com/VizCount467/Kirby-NIDL-AP/releases/tag/v0.0.2",
+  "download": "https://github.com/VizCount467/Kirby-NIDL-AP/releases/download/v0.1.0/kirbynidl.apworld",
+  "release": "https://github.com/VizCount467/Kirby-NIDL-AP/releases/tag/v0.1.0",
   "links": [
    "https://github.com/VizCount467/Kirby-NIDL-AP/releases"
   ]
@@ -9482,7 +9459,7 @@
  },
  {
   "game": "Mental Omega",
-  "version": "1.53.0",
+  "version": "1.54.0",
   "authors": [
    "Mental Omega Randomizer contributors"
   ],
@@ -9498,8 +9475,8 @@
    "stability": "Unstable",
    "pr_status": "Not PRing"
   },
-  "download": "https://github.com/Heinki/Mental-Omega-Randomizer/releases/download/V1.53/mental_omega.apworld",
-  "release": "https://github.com/Heinki/Mental-Omega-Randomizer/releases/tag/V1.53",
+  "download": "https://github.com/Heinki/Mental-Omega-Randomizer/releases/download/V1.54/mental_omega.apworld",
+  "release": "https://github.com/Heinki/Mental-Omega-Randomizer/releases/tag/V1.54",
   "links": [
    "https://github.com/Heinki/Mental-Omega-Randomizer/releases/latest"
   ]
@@ -12466,7 +12443,7 @@
  },
  {
   "game": "PokePark",
-  "version": "1.2.9",
+  "version": "1.2.10",
   "authors": [
    "Joe Mama (Mekurushi)"
   ],
@@ -12485,8 +12462,8 @@
    "stability": "Stable",
    "platform": "Wii"
   },
-  "download": "https://github.com/Mekurushi/Archipelago_Pokepark/releases/download/1.2.9/pokepark.apworld",
-  "release": "https://github.com/Mekurushi/Archipelago_Pokepark/releases/tag/1.2.9",
+  "download": "https://github.com/Mekurushi/Archipelago_Pokepark/releases/download/1.2.10/pokepark.apworld",
+  "release": "https://github.com/Mekurushi/Archipelago_Pokepark/releases/tag/1.2.10",
   "links": [
    "https://github.com/Mekurushi/Archipelago_Pokepark/releases/latest"
   ]
@@ -12967,8 +12944,8 @@
    "stability": "Stable",
    "platform": "PS2"
   },
-  "download": "https://github.com/Taoshix/Archipelago-RaC3/releases/download/v0.8.0/rac3.apworld",
-  "release": "https://github.com/Taoshix/Archipelago-RaC3/releases/tag/v0.8.0",
+  "download": "https://github.com/Taoshix/Archipelago-RaC3/releases/download/v0.8.1/rac3.apworld",
+  "release": "https://github.com/Taoshix/Archipelago-RaC3/releases/tag/v0.8.1",
   "links": [
    "https://github.com/Taoshix/Archipelago-RaC3/releases/latest"
   ]

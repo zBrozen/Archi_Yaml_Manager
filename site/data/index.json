@@ -1,6 +1,6 @@
 {
  "ap_version": "0.6.8",
- "generated_at": "2026-12-08T16:22:42+00:00",
+ "generated_at": "2026-12-09T18:50:05+00:00",
  "games": [
   {
    "game": "'Weird Al' Yankovic Discography",
@@ -1275,7 +1275,7 @@
    "file": "games/c-c-reloaded.json",
    "source": "custom",
    "apworld": "cnc_reloaded.apworld",
-   "world_version": "2.6.0",
+   "world_version": "2.7.0",
    "guides": "guides/c-c-reloaded.json",
    "sheet": {
     "game": "C&C Reloaded",
@@ -2115,7 +2115,7 @@
    "file": "games/cyberpunk-2077.json",
    "source": "custom",
    "apworld": "cyberpunk2077.apworld",
-   "world_version": "0.7.6",
+   "world_version": "0.7.7",
    "guides": "guides/cyberpunk-2077.json",
    "sheet": {
     "game": "Cyberpunk 2077",
@@ -2513,7 +2513,7 @@
    "file": "games/doom-eternal.json",
    "source": "custom",
    "apworld": "doometernal.apworld",
-   "world_version": "0.8.0",
+   "world_version": "0.8.1",
    "guides": "guides/doom-eternal.json",
    "sheet": {
     "game": "DOOM Eternal",
@@ -3156,7 +3156,7 @@
    "file": "games/final-fantasy-viii.json",
    "source": "custom",
    "apworld": "ff8.apworld",
-   "world_version": "0.10.0",
+   "world_version": "0.11.0",
    "guides": "guides/final-fantasy-viii.json",
    "sheet": {
     "game": "Final Fantasy VIII",
@@ -3278,18 +3278,6 @@
     "stability": "Stable",
     "pr_status": "Not PRing",
     "adult": true
-   }
-  },
-  {
-   "game": "FNaF Security Breach",
-   "file": "games/fnaf-security-breach.json",
-   "source": "custom",
-   "apworld": "fnaf_sb.apworld",
-   "world_version": "0.6.6",
-   "guides": "guides/fnaf-security-breach.json",
-   "sheet": {
-    "game": "Five Nights at Freddy’s: Security Breach",
-    "stability": "Unstable"
    }
   },
   {
@@ -4111,7 +4099,7 @@
    "file": "games/hunie-pop.json",
    "source": "custom",
    "apworld": "huniepop.apworld",
-   "world_version": "3.0.2",
+   "world_version": "3.0.3",
    "guides": "guides/hunie-pop.json",
    "sheet": {
     "game": "Huniepop",
@@ -5490,7 +5478,7 @@
    "file": "games/mental-omega.json",
    "source": "custom",
    "apworld": "mental_omega.apworld",
-   "world_version": "1.53.0",
+   "world_version": "1.54.0",
    "guides": "guides/mental-omega.json",
    "sheet": {
     "game": "Command & Conquer: Mental Omega",
@@ -7041,7 +7029,7 @@
    "file": "games/pokepark.json",
    "source": "custom",
    "apworld": "pokepark.apworld",
-   "world_version": "1.2.9",
+   "world_version": "1.2.10",
    "guides": "guides/pokepark.json",
    "sheet": {
     "game": "PokéPark Wii: Pikachu's Adventure",
@@ -7367,7 +7355,7 @@
    "file": "games/ratchet-and-clank-3.json",
    "source": "custom",
    "apworld": "rac3.apworld",
-   "world_version": "0.8.0",
+   "world_version": "0.8.1",
    "guides": "guides/ratchet-and-clank-3.json",
    "sheet": {
     "game": "Ratchet & Clank 3: Up Your Arsenal",
@@ -11252,7 +11240,7 @@
   "pokemon_hgss": "worlds.Files.ImproperlyConfiguredAutoPatchError: Two auto patch containers are using the same file extension: <class 'worlds.pokemon_hgss.rom.PokemonHeartgoldPatch'>, <class 'output_patch.HeartGoldProcedurePatch'>",
   "pokemon_xy": "ModuleNotFoundError: No module named 'worlds.pokemon_xy'",
   "postal2": "AssertionError: Choice option 'random' cannot be manually assigned.",
-  "Salt and Sanctuary": "Did not load /tmp/tmptbunir4c/tmptm40rz0s/custom_worlds/salt_and_sanctuary.apworld as its maximum core version Version(major=0, minor=6, build=6) is lower than current core version Version(major=0, minor=6, build=8).",
+  "Salt and Sanctuary": "Did not load /tmp/tmpi5hb9igm/tmph4c7l6gd/custom_worlds/salt_and_sanctuary.apworld as its maximum core version Version(major=0, minor=6, build=6) is lower than current core version Version(major=0, minor=6, build=8).",
   "scooby_doo_unmasked": "AssertionError: Choice option 'random' cannot be manually assigned.",
   "smash64": "AssertionError: Choice option 'random' cannot be manually assigned.",
   "spyro_seasonofice": "ModuleNotFoundError: No module named 'worlds.spyro_seasonofice'",
