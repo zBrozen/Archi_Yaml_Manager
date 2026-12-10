@@ -1,6 +1,6 @@
 {
  "ap_version": "0.6.8",
- "generated_at": "2026-12-09T18:50:05+00:00",
+ "generated_at": "2026-12-10T20:43:55+00:00",
  "games": [
   {
    "game": "'Weird Al' Yankovic Discography",
@@ -208,7 +208,7 @@
    "file": "games/age-of-empires-ii-definitive-edition.json",
    "source": "custom",
    "apworld": "age2de.apworld",
-   "world_version": "0.0.1",
+   "world_version": "0.3.0",
    "guides": "guides/age-of-empires-ii-definitive-edition.json",
    "sheet": {
     "game": "Age of Empires II: Definitive Edition",
@@ -420,7 +420,7 @@
    "file": "games/ap-bo.json",
    "source": "custom",
    "apworld": "apbo.apworld",
-   "world_version": "0.2.0",
+   "world_version": "0.3.0",
    "guides": "guides/ap-bo.json",
    "sheet": {
     "game": "AP_Bo",
@@ -1599,7 +1599,7 @@
    "file": "games/civilization-iv.json",
    "source": "custom",
    "apworld": "civ_4.apworld",
-   "world_version": "0.0.1",
+   "world_version": "0.5.1",
    "guides": "guides/civilization-iv.json",
    "sheet": {
     "game": "Civilization IV",
@@ -2073,18 +2073,6 @@
    }
   },
   {
-   "game": "Cursed Mario 64",
-   "file": "games/cursed-mario-64.json",
-   "source": "custom",
-   "apworld": "Cursed_Mario_64.apworld",
-   "world_version": null,
-   "guides": "guides/cursed-mario-64.json",
-   "sheet": {
-    "game": "Cursed Mario 64",
-    "stability": "Unstable"
-   }
-  },
-  {
    "game": "Custom Robo",
    "file": "games/custom-robo.json",
    "source": "custom",
@@ -2464,7 +2452,7 @@
    "file": "games/donkey-kong-64.json",
    "source": "custom",
    "apworld": "dk64.apworld",
-   "world_version": "2.0.11",
+   "world_version": "2.0.12",
    "guides": "guides/donkey-kong-64.json",
    "sheet": {
     "game": "Donkey Kong 64",
@@ -2908,7 +2896,7 @@
    "file": "games/etrian-odyssey.json",
    "source": "custom",
    "apworld": "etrian_odyssey.apworld",
-   "world_version": "0.4.1",
+   "world_version": "0.5.0",
    "guides": "guides/etrian-odyssey.json",
    "sheet": {
     "game": "Etrian Odyssey (DS)",
@@ -3219,6 +3207,18 @@
     "game": "Fire Emblem: The Sacred Stones",
     "stability": "Stable",
     "platform": "GBA"
+   }
+  },
+  {
+   "game": "Five Nights at Freddy's Pentalogy",
+   "file": "games/five-nights-at-freddy-s-pentalogy.json",
+   "source": "custom",
+   "apworld": "fnafp.apworld",
+   "world_version": "0.1.2",
+   "guides": "guides/five-nights-at-freddy-s-pentalogy.json",
+   "sheet": {
+    "game": "Five Nights at Freddy's Pentalogy",
+    "stability": "Unstable"
    }
   },
   {
@@ -4542,7 +4542,7 @@
    "file": "games/kingdom-hearts-iii.json",
    "source": "custom",
    "apworld": "kh3.apworld",
-   "world_version": "2.0.3",
+   "world_version": "2.0.4",
    "guides": "guides/kingdom-hearts-iii.json",
    "sheet": {
     "game": "Kingdom Hearts III",
@@ -4599,9 +4599,9 @@
    "world_version": null,
    "guides": "guides/kirby-nightmare-in-dream-land.json",
    "sheet": {
-    "game": "Kirby Nightmare in Dream Land",
-    "platform": "GBA",
-    "list": "index"
+    "game": "Kirby: Nightmare in Dream Land",
+    "stability": "Unstable",
+    "platform": "GBA"
    }
   },
   {
@@ -6519,18 +6519,6 @@
    }
   },
   {
-   "game": "Parkitect",
-   "file": "games/parkitect.json",
-   "source": "custom",
-   "apworld": "parkitect.apworld",
-   "world_version": "1.7.0",
-   "guides": "guides/parkitect.json",
-   "sheet": {
-    "game": "Parkitect",
-    "stability": "Stable"
-   }
-  },
-  {
    "game": "Path of Exile",
    "file": "games/path-of-exile.json",
    "source": "custom",
@@ -6842,7 +6830,7 @@
    "file": "games/pokeclicker.json",
    "source": "custom",
    "apworld": "pokeclicker.apworld",
-   "world_version": "2.0.0",
+   "world_version": "0.2.3",
    "guides": "guides/pokeclicker.json",
    "sheet": {
     "game": "Pokéclicker",
@@ -9270,7 +9258,7 @@
    "file": "games/team-fortress-2-mann-vs-machine.json",
    "source": "custom",
    "apworld": "tf2_mvm.apworld",
-   "world_version": "1.18.11",
+   "world_version": "1.18.12",
    "guides": "guides/team-fortress-2-mann-vs-machine.json",
    "sheet": {
     "game": "Team Fortress 2 (Mann vs Machine)",
@@ -9578,6 +9566,19 @@
    "sheet": {
     "game": "The Murder of Sonic the Hedgehog",
     "stability": "Stable"
+   }
+  },
+  {
+   "game": "The Planet Crafter",
+   "file": "games/the-planet-crafter.json",
+   "source": "custom",
+   "apworld": "the_planet_crafter.apworld",
+   "world_version": null,
+   "guides": "guides/the-planet-crafter.json",
+   "sheet": {
+    "game": "The Planet Crafter",
+    "stability": "Unstable",
+    "note": "Only a proof of concept."
    }
   },
   {
@@ -11237,10 +11238,12 @@
   "kao2UPDATE": "ModuleNotFoundError: No module named 'worlds.kao2UPDATE'",
   "lil_gator_game": "ImportError: cannot import name 'RuleWorldMixin' from 'rule_builder' (/home/runner/work/_temp/Archipelago/rule_builder/__init__.py)",
   "LostButFound": "ModuleNotFoundError: No module named 'worlds.LostButFound'",
+  "parkitect": "ModuleNotFoundError: No module named 'worlds.parkitect.data.scenarios'",
+  "pokemon_b2w2": "AssertionError: Duplicate options in option group Character and intro customisation",
   "pokemon_hgss": "worlds.Files.ImproperlyConfiguredAutoPatchError: Two auto patch containers are using the same file extension: <class 'worlds.pokemon_hgss.rom.PokemonHeartgoldPatch'>, <class 'output_patch.HeartGoldProcedurePatch'>",
   "pokemon_xy": "ModuleNotFoundError: No module named 'worlds.pokemon_xy'",
   "postal2": "AssertionError: Choice option 'random' cannot be manually assigned.",
-  "Salt and Sanctuary": "Did not load /tmp/tmpi5hb9igm/tmph4c7l6gd/custom_worlds/salt_and_sanctuary.apworld as its maximum core version Version(major=0, minor=6, build=6) is lower than current core version Version(major=0, minor=6, build=8).",
+  "Salt and Sanctuary": "Did not load /tmp/tmp0362e9jg/tmpajtu687i/custom_worlds/salt_and_sanctuary.apworld as its maximum core version Version(major=0, minor=6, build=6) is lower than current core version Version(major=0, minor=6, build=8).",
   "scooby_doo_unmasked": "AssertionError: Choice option 'random' cannot be manually assigned.",
   "smash64": "AssertionError: Choice option 'random' cannot be manually assigned.",
   "spyro_seasonofice": "ModuleNotFoundError: No module named 'worlds.spyro_seasonofice'",

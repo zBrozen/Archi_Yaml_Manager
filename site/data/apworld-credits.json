@@ -177,7 +177,7 @@
  },
  {
   "game": "Age Of Empires II: Definitive Edition",
-  "version": "0.0.1",
+  "version": "0.3.0",
   "authors": [
    "dmwever"
   ],
@@ -193,8 +193,8 @@
    "stability": "Stable",
    "platform": "PC"
   },
-  "download": "https://github.com/dmwever/Ageipelago/releases/download/v0.2.3/age2de.apworld",
-  "release": "https://github.com/dmwever/Ageipelago/releases/tag/v0.2.3",
+  "download": "https://github.com/dmwever/Ageipelago/releases/download/v0.3.0/age2de.apworld",
+  "release": "https://github.com/dmwever/Ageipelago/releases/tag/v0.3.0",
   "links": [
    "https://github.com/dmwever/Ageipelago/releases"
   ]
@@ -615,7 +615,7 @@
  },
  {
   "game": "AP_Bo",
-  "version": "0.2.0",
+  "version": "0.3.0",
   "authors": [
    "lighting8282"
   ],
@@ -629,8 +629,8 @@
    "platform": "Web",
    "list": "index"
   },
-  "download": "https://github.com/lighting8282/AP-Bo/releases/download/v0.2.0/apbo.apworld",
-  "release": "https://github.com/lighting8282/AP-Bo/releases/tag/v0.2.0",
+  "download": "https://github.com/lighting8282/AP-Bo/releases/download/v0.3.0/apbo.apworld",
+  "release": "https://github.com/lighting8282/AP-Bo/releases/tag/v0.3.0",
   "links": [
    "https://github.com/lighting8282/AP-Bo/releases"
   ]
@@ -2736,7 +2736,7 @@
  },
  {
   "game": "Civilization IV",
-  "version": "0.0.1",
+  "version": "0.5.1",
   "authors": [
    "VincentSIFTD"
   ],
@@ -2749,8 +2749,8 @@
    "game": "Civilization IV",
    "stability": "Unstable"
   },
-  "download": "https://github.com/VincentBorchardt/Civ4-Archipelago-Mod/releases/download/Beta_0.5.0/civ_4.apworld",
-  "release": "https://github.com/VincentBorchardt/Civ4-Archipelago-Mod/releases/tag/Beta_0.5.0",
+  "download": "https://github.com/VincentBorchardt/Civ4-Archipelago-Mod/releases/download/Beta_0.5.1/civ_4.apworld",
+  "release": "https://github.com/VincentBorchardt/Civ4-Archipelago-Mod/releases/tag/Beta_0.5.1",
   "links": [
    "https://github.com/VincentBorchardt/Civ4-Archipelago-Mod/releases/latest"
   ]
@@ -3574,25 +3574,6 @@
   ]
  },
  {
-  "game": "Cursed_Mario_64",
-  "version": null,
-  "authors": [],
-  "file": "Cursed_Mario_64.apworld",
-  "source": "https://github.com/IncidiousJacob/Cursed-Mario-64",
-  "license": null,
-  "license_url": null,
-  "copyright": [],
-  "sheet": {
-   "game": "Cursed Mario 64",
-   "stability": "Unstable"
-  },
-  "download": "https://github.com/IncidiousJacob/Cursed-Mario-64/releases/download/Climbsanity/Cursed_Mario_64.apworld",
-  "release": "https://github.com/IncidiousJacob/Cursed-Mario-64/releases/tag/Climbsanity",
-  "links": [
-   "https://github.com/IncidiousJacob/Cursed-Mario-64/releases/latest"
-  ]
- },
- {
   "game": "Custom Robo",
   "version": "1.0.0",
   "authors": "Metaruler",
@@ -4261,7 +4242,7 @@
  },
  {
   "game": "Donkey Kong 64",
-  "version": "2.0.11",
+  "version": "2.0.12",
   "authors": [
    "2dos",
    "AlmostSeagull",
@@ -4284,8 +4265,8 @@
    "stability": "Stable",
    "platform": "N64"
   },
-  "download": "https://github.com/2dos/DK64-Randomizer-Dev/releases/download/v2.0.11/dk64.apworld",
-  "release": "https://github.com/2dos/DK64-Randomizer-Dev/releases/tag/v2.0.11",
+  "download": "https://github.com/2dos/DK64-Randomizer-Dev/releases/download/v2.0.12/dk64.apworld",
+  "release": "https://github.com/2dos/DK64-Randomizer-Dev/releases/tag/v2.0.12",
   "links": [
    "https://github.com/2dos/DK64-Randomizer-Dev/releases/latest"
   ]
@@ -5028,7 +5009,7 @@
  },
  {
   "game": "Etrian Odyssey",
-  "version": "0.4.1",
+  "version": "0.5.0",
   "authors": [
    "TheMasterZelda"
   ],
@@ -5041,8 +5022,8 @@
    "game": "Etrian Odyssey (DS)",
    "stability": "Unstable"
   },
-  "download": "https://github.com/TheMasterZelda/Etrian_Odyssey_1_Archipelago/releases/download/v0.4.1/etrian_odyssey.apworld",
-  "release": "https://github.com/TheMasterZelda/Etrian_Odyssey_1_Archipelago/releases/tag/v0.4.1",
+  "download": "https://github.com/TheMasterZelda/Etrian_Odyssey_1_Archipelago/releases/download/v0.5.0/etrian_odyssey.apworld",
+  "release": "https://github.com/TheMasterZelda/Etrian_Odyssey_1_Archipelago/releases/tag/v0.5.0",
   "links": [
    "https://github.com/TheMasterZelda/Etrian_Odyssey_1_Archipelago/releases"
   ]
@@ -5569,6 +5550,35 @@
   "release": "https://github.com/silasary/APxiv/releases/tag/0.32.0",
   "links": [
    "https://github.com/silasary/APxiv/releases"
+  ]
+ },
+ {
+  "game": "Five Nights at Freddy's Pentalogy",
+  "version": "0.1.2",
+  "authors": [
+   "Fewffwa",
+   "Evi.Virus",
+   "Empressmango",
+   "Richiepok"
+  ],
+  "file": "fnafp.apworld",
+  "source": "https://github.com/EmpressMango/Archipelago-FNaFP",
+  "license": "MIT",
+  "license_url": "https://github.com/EmpressMango/Archipelago-FNaFP/blob/HEAD/LICENSE",
+  "copyright": [
+   "Copyright (c) 2017 LLCoolDave",
+   "Copyright (c) 2025 Berserker66",
+   "Copyright (c) 2022 CaitSith2",
+   "Copyright (c) 2021 LegendaryLinux"
+  ],
+  "sheet": {
+   "game": "Five Nights at Freddy's Pentalogy",
+   "stability": "Unstable"
+  },
+  "download": "https://github.com/EmpressMango/Archipelago-FNaFP/releases/download/V0.1.2/fnafp.apworld",
+  "release": "https://github.com/EmpressMango/Archipelago-FNaFP/releases/tag/V0.1.2",
+  "links": [
+   "https://github.com/EmpressMango/Archipelago-FNaFP/releases/latest"
   ]
  },
  {
@@ -7916,7 +7926,7 @@
  },
  {
   "game": "Kingdom Hearts III",
-  "version": "2.0.3",
+  "version": "2.0.4",
   "authors": [
    "Codex",
    "Aesais"
@@ -7933,8 +7943,8 @@
    "pr_status": "Not PRing",
    "platform": "PC"
   },
-  "download": "https://github.com/ashandarei/KH3APWorld/releases/download/2.0.3/kh3.apworld",
-  "release": "https://github.com/ashandarei/KH3APWorld/releases/tag/2.0.3",
+  "download": "https://github.com/ashandarei/KH3APWorld/releases/download/2.0.4/kh3.apworld",
+  "release": "https://github.com/ashandarei/KH3APWorld/releases/tag/2.0.4",
   "links": [
    "https://github.com/ashandarei/KH3APWorld/releases"
   ]
@@ -7978,9 +7988,9 @@
   "license_url": null,
   "copyright": [],
   "sheet": {
-   "game": "Kirby Nightmare in Dream Land",
-   "platform": "GBA",
-   "list": "index"
+   "game": "Kirby: Nightmare in Dream Land",
+   "stability": "Unstable",
+   "platform": "GBA"
   },
   "download": "https://github.com/VizCount467/Kirby-NIDL-AP/releases/download/v0.1.0/kirbynidl.apworld",
   "release": "https://github.com/VizCount467/Kirby-NIDL-AP/releases/tag/v0.1.0",
@@ -11466,8 +11476,8 @@
    "game": "Parkitect",
    "stability": "Stable"
   },
-  "download": "https://github.com/CrusherRL/AP_Parkitect_World/releases/download/1.7.0/parkitect.apworld",
-  "release": "https://github.com/CrusherRL/AP_Parkitect_World/releases/tag/1.7.0",
+  "download": "https://github.com/CrusherRL/AP_Parkitect_World/releases/download/1.7.1/parkitect.apworld",
+  "release": "https://github.com/CrusherRL/AP_Parkitect_World/releases/tag/1.7.1",
   "links": [
    "https://github.com/CrusherRL/AP_Parkitect_World/releases/latest"
   ]
@@ -12030,7 +12040,7 @@
  },
  {
   "game": "Pokeclicker",
-  "version": "2.0.0",
+  "version": "0.2.3",
   "authors": [
    "Hallstead"
   ],
@@ -12045,8 +12055,8 @@
    "platform": "Web",
    "list": "index"
   },
-  "download": "https://github.com/Hallstead/AP-Pokeclicker/releases/download/Apworld-v0.2.1/pokeclicker.apworld",
-  "release": "https://github.com/Hallstead/AP-Pokeclicker/releases/tag/Apworld-v0.2.1",
+  "download": "https://github.com/Hallstead/AP-Pokeclicker/releases/download/Apworld-v0.2.2/pokeclicker.apworld",
+  "release": "https://github.com/Hallstead/AP-Pokeclicker/releases/tag/Apworld-v0.2.2",
   "links": [
    "https://github.com/Hallstead/AP-Pokeclicker/releases"
   ]
@@ -12078,6 +12088,30 @@
   "release": "https://github.com/Axcel-Snowpix/PokemonRevoAP/releases/tag/v0.2.0",
   "links": [
    "https://github.com/Axcel-Snowpix/PokemonRevoAP/releases/latest"
+  ]
+ },
+ {
+  "game": "Pokemon Black 2 and White 2",
+  "version": "0.1.7",
+  "authors": [
+   "Voltar1a"
+  ],
+  "file": "pokemon_b2w2.apworld",
+  "source": "https://github.com/Voltar1a/B2W2-Archipelago",
+  "license": "MIT",
+  "license_url": null,
+  "copyright": [
+   "Copyright (c) 2026 Voltaria"
+  ],
+  "license_file": "pokemon_b2w2/LICENSE",
+  "sheet": {
+   "game": "Pokemon Black 2 and White 2",
+   "stability": "Unstable"
+  },
+  "download": "https://github.com/Voltar1a/B2W2-Archipelago/releases/download/v0.1.7/pokemon_b2w2.apworld",
+  "release": "https://github.com/Voltar1a/B2W2-Archipelago/releases/tag/v0.1.7",
+  "links": [
+   "https://github.com/Voltar1a/B2W2-Archipelago/releases"
   ]
  },
  {
@@ -16440,7 +16474,7 @@
  },
  {
   "game": "Team Fortress 2 Mann vs Machine",
-  "version": "1.18.11",
+  "version": "1.18.12",
   "authors": [
    "mathis"
   ],
@@ -16456,8 +16490,8 @@
    "stability": "Unstable",
    "platform": "PC"
   },
-  "download": "https://github.com/m-this/tf2-archipelago/releases/download/v1.18.11/tf2_mvm.apworld",
-  "release": "https://github.com/m-this/tf2-archipelago/releases/tag/v1.18.11",
+  "download": "https://github.com/m-this/tf2-archipelago/releases/download/v1.18.12/tf2_mvm.apworld",
+  "release": "https://github.com/m-this/tf2-archipelago/releases/tag/v1.18.12",
   "links": [
    "https://github.com/m-this/tf2-archipelago/releases/latest"
   ]
@@ -16551,8 +16585,8 @@
    "game": "Tetris Effect",
    "list": "index"
   },
-  "download": "https://github.com/ZatchyBeeps/Archipelago-TEC/releases/download/V0.2.1/tetriseffect.apworld",
-  "release": "https://github.com/ZatchyBeeps/Archipelago-TEC/releases/tag/V0.2.1",
+  "download": "https://github.com/ZatchyBeeps/Archipelago-TEC/releases/download/V0.2.2/tetriseffect.apworld",
+  "release": "https://github.com/ZatchyBeeps/Archipelago-TEC/releases/tag/V0.2.2",
   "links": [
    "https://github.com/ZatchyBeeps/Archipelago-TEC/releases"
   ]
@@ -16991,6 +17025,31 @@
   "release": "https://github.com/TwinklePillar/MurderOfSonicAP/releases/tag/v0.4.0-beta",
   "links": [
    "https://github.com/TwinklePillar/MurderOfSonicAP/releases/latest"
+  ]
+ },
+ {
+  "game": "the_planet_crafter",
+  "version": null,
+  "authors": [],
+  "file": "the_planet_crafter.apworld",
+  "source": "https://github.com/Hawkrex/Archipelago-ThePlanetCrafter",
+  "license": "MIT",
+  "license_url": "https://github.com/Hawkrex/Archipelago-ThePlanetCrafter/blob/HEAD/LICENSE",
+  "copyright": [
+   "Copyright (c) 2017 LLCoolDave",
+   "Copyright (c) 2025 Berserker66",
+   "Copyright (c) 2022 CaitSith2",
+   "Copyright (c) 2021 LegendaryLinux"
+  ],
+  "sheet": {
+   "game": "The Planet Crafter",
+   "stability": "Unstable",
+   "note": "Only a proof of concept."
+  },
+  "download": "https://github.com/Hawkrex/Archipelago-ThePlanetCrafter/releases/download/v0.0.2-poc/the_planet_crafter.apworld",
+  "release": "https://github.com/Hawkrex/Archipelago-ThePlanetCrafter/releases/tag/v0.0.2-poc",
+  "links": [
+   "https://github.com/Hawkrex/Archipelago-ThePlanetCrafter/releases"
   ]
  },
  {
