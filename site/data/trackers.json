@@ -637,6 +637,15 @@
     "url": "https://github.com/lighting8282/KAR-Poptracker/releases/download/v0.5.4/KAR-Poptracker-v0.5.4.zip"
    }
   ],
+  "Kirby: Nightmare in Dream Land": [
+   {
+    "page": "https://github.com/blakelmenakle/KNiDL-Poptracker/releases",
+    "repo": "blakelmenakle/KNiDL-Poptracker",
+    "tag": "v0.1.0",
+    "asset": "KNIDL-Poptracker-v-0.1.0.zip",
+    "url": "https://github.com/blakelmenakle/KNiDL-Poptracker/releases/download/v0.1.0/KNIDL-Poptracker-v-0.1.0.zip"
+   }
+  ],
   "Kirby's Dream Land 3": [
    {
     "page": "https://github.com/The-ROT8/Kirby_Dream_Land_3_AP_Poptracker/releases/latest",
@@ -923,6 +932,12 @@
     "tag": "plok_tracker_v0.1.0",
     "asset": "Plok_Tracker.zip",
     "url": "https://github.com/Happyhappyism/Plok_Tracker/releases/download/plok_tracker_v0.1.0/Plok_Tracker.zip"
+   }
+  ],
+  "Pokemon Black 2 and White 2": [
+   {
+    "page": "https://github.com/palex00/bw2-ap-tracker/releases",
+    "repo": "palex00/bw2-ap-tracker"
    }
   ],
   "Pokémon Black and White": [
