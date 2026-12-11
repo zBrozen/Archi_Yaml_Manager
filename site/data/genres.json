@@ -1106,11 +1106,6 @@
    "wikidata": "Q18149495",
    "checked": "2026-11-03"
   },
-  "Cursed Mario 64": {
-   "genres": [],
-   "wikidata": null,
-   "checked": "2026-12-04"
-  },
   "Custom Robo": {
    "genres": [
     "action",
@@ -1726,6 +1721,11 @@
    "genres": [],
    "wikidata": null,
    "checked": "2026-12-04"
+  },
+  "Five Nights at Freddy's Pentalogy": {
+   "genres": [],
+   "wikidata": null,
+   "checked": "2026-12-11"
   },
   "Five Nights at Frickbear's 3": {
    "genres": [],
@@ -3494,13 +3494,6 @@
    "wikidata": "Q121141865",
    "checked": "2026-11-03"
   },
-  "Parkitect": {
-   "genres": [
-    "simulation"
-   ],
-   "wikidata": "Q21850283",
-   "checked": "2026-11-03"
-  },
   "Path of Exile": {
    "genres": [
     "action",
@@ -5111,6 +5104,13 @@
    ],
    "wikidata": "Q117353776",
    "checked": "2026-11-03"
+  },
+  "The Planet Crafter": {
+   "genres": [
+    "aventure"
+   ],
+   "wikidata": "Q111371070",
+   "checked": "2026-12-11"
   },
   "The Sims 4": {
    "genres": [
