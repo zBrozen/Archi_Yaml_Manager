@@ -1,6 +1,6 @@
 {
  "ap_version": "0.6.8",
- "generated_at": "2026-12-11T21:51:29+00:00",
+ "generated_at": "2026-12-12T20:32:51+00:00",
  "games": [
   {
    "game": "'Weird Al' Yankovic Discography",
@@ -247,7 +247,7 @@
    "file": "games/alabaster-dawn.json",
    "source": "custom",
    "apworld": "alabaster_dawn.apworld",
-   "world_version": "0.3.0",
+   "world_version": "0.3.1",
    "guides": "guides/alabaster-dawn.json",
    "sheet": {
     "game": "Alabaster Dawn",
@@ -1611,7 +1611,7 @@
    "file": "games/civilization-v.json",
    "source": "custom",
    "apworld": "civv.apworld",
-   "world_version": "0.10.10",
+   "world_version": "0.10.11",
    "guides": "guides/civilization-v.json",
    "sheet": {
     "game": "Civilization V",
@@ -4435,7 +4435,7 @@
    "file": "games/k-on-after-school-live.json",
    "source": "custom",
    "apworld": "kon.apworld",
-   "world_version": "1.1.5",
+   "world_version": "1.1.6",
    "guides": "guides/k-on-after-school-live.json",
    "sheet": {
     "game": "K-On! After School Live!!",
@@ -4810,7 +4810,7 @@
    "file": "games/librarian-tidy-up-the-arcane-library.json",
    "source": "custom",
    "apworld": "librarian.apworld",
-   "world_version": "3.0.4",
+   "world_version": "3.0.5",
    "guides": "guides/librarian-tidy-up-the-arcane-library.json",
    "sheet": {
     "game": "Librarian: Tidy Up the Arcane Library",
@@ -6608,7 +6608,7 @@
    "file": "games/perfect-dark.json",
    "source": "custom",
    "apworld": "perfect_dark.apworld",
-   "world_version": "0.7.0",
+   "world_version": "0.8.0",
    "guides": "guides/perfect-dark.json",
    "sheet": {
     "game": "Perfect Dark",
@@ -6636,7 +6636,7 @@
    "file": "games/persona-5-royal-luigiarc.json",
    "source": "custom",
    "apworld": "p5r-luigiarc.apworld",
-   "world_version": "0.3.0",
+   "world_version": "0.3.5",
    "guides": "guides/persona-5-royal-luigiarc.json",
    "sheet": {
     "game": "Persona 5 Royal (luigiarc)",
@@ -7439,7 +7439,7 @@
    "file": "games/refunct.json",
    "source": "custom",
    "apworld": "refunct.apworld",
-   "world_version": "1.8.0",
+   "world_version": "2.0.0",
    "guides": "guides/refunct.json",
    "sheet": {
     "game": "Refunct",
@@ -8268,6 +8268,9 @@
    "source": "custom",
    "apworld": "sm64hacks.apworld",
    "world_version": "1.1.15",
+   "rom": {
+    "section": "sm64hacks_options"
+   },
    "guides": "guides/sm64-romhack.json",
    "sheet": {
     "game": "Super Mario 64 Romhacks",
@@ -8952,7 +8955,7 @@
    "file": "games/super-hexagon.json",
    "source": "custom",
    "apworld": "super_hexagon.apworld",
-   "world_version": "1.1.1",
+   "world_version": "1.1.2",
    "guides": "guides/super-hexagon.json",
    "sheet": {
     "game": "Super Hexagon",
@@ -11253,7 +11256,7 @@
   "pokemon_hgss": "worlds.Files.ImproperlyConfiguredAutoPatchError: Two auto patch containers are using the same file extension: <class 'worlds.pokemon_hgss.rom.PokemonHeartgoldPatch'>, <class 'output_patch.HeartGoldProcedurePatch'>",
   "pokemon_xy": "ModuleNotFoundError: No module named 'worlds.pokemon_xy'",
   "postal2": "AssertionError: Choice option 'random' cannot be manually assigned.",
-  "Salt and Sanctuary": "Did not load /tmp/tmpp2dj2b4o/tmptioua_p_/custom_worlds/salt_and_sanctuary.apworld as its maximum core version Version(major=0, minor=6, build=6) is lower than current core version Version(major=0, minor=6, build=8).",
+  "Salt and Sanctuary": "Did not load /tmp/tmpiob3d_dn/tmp1r4jtm7a/custom_worlds/salt_and_sanctuary.apworld as its maximum core version Version(major=0, minor=6, build=6) is lower than current core version Version(major=0, minor=6, build=8).",
   "scooby_doo_unmasked": "AssertionError: Choice option 'random' cannot be manually assigned.",
   "smash64": "AssertionError: Choice option 'random' cannot be manually assigned.",
   "spyro_seasonofice": "ModuleNotFoundError: No module named 'worlds.spyro_seasonofice'",

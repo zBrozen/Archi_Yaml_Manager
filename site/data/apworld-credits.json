@@ -215,8 +215,8 @@
    "stability": "Stable",
    "platform": "PC"
   },
-  "download": "https://github.com/1-800-thewolf/AoM-Archipelago/releases/download/v1.3.7/aom.apworld",
-  "release": "https://github.com/1-800-thewolf/AoM-Archipelago/releases/tag/v1.3.7",
+  "download": "https://github.com/1-800-thewolf/AoM-Archipelago/releases/download/v1.4.0/aom.apworld",
+  "release": "https://github.com/1-800-thewolf/AoM-Archipelago/releases/tag/v1.4.0",
   "links": [
    "https://github.com/1-800-thewolf/AoM-Archipelago/releases/latest"
   ]
@@ -264,7 +264,7 @@
  },
  {
   "game": "Alabaster Dawn",
-  "version": "0.3.0",
+  "version": "0.3.1",
   "authors": [
    "Satisha"
   ],
@@ -280,8 +280,8 @@
    "stability": "Stable",
    "platform": "PC"
   },
-  "download": "https://github.com/Satisha10/AlabasterDawnAPClient/releases/download/v0.3.0/alabaster_dawn.apworld",
-  "release": "https://github.com/Satisha10/AlabasterDawnAPClient/releases/tag/v0.3.0",
+  "download": "https://github.com/Satisha10/AlabasterDawnAPClient/releases/download/v0.3.1/alabaster_dawn.apworld",
+  "release": "https://github.com/Satisha10/AlabasterDawnAPClient/releases/tag/v0.3.1",
   "links": [
    "https://github.com/Satisha10/AlabasterDawnAPClient/releases/latest"
   ]
@@ -2757,7 +2757,7 @@
  },
  {
   "game": "Civilization V",
-  "version": "0.10.10",
+  "version": "0.10.11",
   "authors": [
    "1313e"
   ],
@@ -2770,8 +2770,8 @@
    "game": "Civilization V",
    "stability": "Stable"
   },
-  "download": "https://github.com/1313e/Civ-V-AP-World/releases/download/v0.10.10/civv.apworld",
-  "release": "https://github.com/1313e/Civ-V-AP-World/releases/tag/v0.10.10",
+  "download": "https://github.com/1313e/Civ-V-AP-World/releases/download/v0.10.11/civv.apworld",
+  "release": "https://github.com/1313e/Civ-V-AP-World/releases/tag/v0.10.11",
   "links": [
    "https://github.com/1313e/Civ-V-AP-World/releases/latest"
   ]
@@ -4391,8 +4391,8 @@
    "playable": "after_dark",
    "platform": "PC"
   },
-  "download": "https://github.com/snowzzrra/DoomEternal-AP-Mod/releases/download/0.8.1/doometernal.apworld",
-  "release": "https://github.com/snowzzrra/DoomEternal-AP-Mod/releases/tag/0.8.1",
+  "download": "https://github.com/snowzzrra/DoomEternal-AP-Mod/releases/download/0.8.2/doometernal.apworld",
+  "release": "https://github.com/snowzzrra/DoomEternal-AP-Mod/releases/tag/0.8.2",
   "links": [
    "https://github.com/snowzzrra/DoomEternal-AP-Mod/releases/latest"
   ]
@@ -8120,7 +8120,7 @@
  },
  {
   "game": "K-On! After School Live!!",
-  "version": "1.1.5",
+  "version": "1.1.6",
   "authors": [],
   "file": "kon.apworld",
   "source": "https://github.com/dannybonz/k-on_archipelago",
@@ -8132,8 +8132,8 @@
    "stability": "Stable",
    "platform": "PSP"
   },
-  "download": "https://github.com/dannybonz/k-on_archipelago/releases/download/v1.1.5/kon.apworld",
-  "release": "https://github.com/dannybonz/k-on_archipelago/releases/tag/v1.1.5",
+  "download": "https://github.com/dannybonz/k-on_archipelago/releases/download/v1.1.6/kon.apworld",
+  "release": "https://github.com/dannybonz/k-on_archipelago/releases/tag/v1.1.6",
   "links": [
    "https://github.com/dannybonz/k-on_archipelago/releases/latest"
   ]
@@ -8253,8 +8253,8 @@
    "stability": "Unstable",
    "platform": "PC"
   },
-  "download": "https://github.com/ZAPaDASH04/LEGO-Batman-APworld/releases/download/v1.0.2/lego_batman_1.apworld",
-  "release": "https://github.com/ZAPaDASH04/LEGO-Batman-APworld/releases/tag/v1.0.2",
+  "download": "https://github.com/ZAPaDASH04/LEGO-Batman-APworld/releases/download/v1.0.3/lego_batman_1.apworld",
+  "release": "https://github.com/ZAPaDASH04/LEGO-Batman-APworld/releases/tag/v1.0.3",
   "links": [
    "https://github.com/ZAPaDASH04/LEGO-Batman-APworld/releases/latest"
   ]
@@ -8380,7 +8380,7 @@
  },
  {
   "game": "Librarian Tidy Up the Arcane Library",
-  "version": "3.0.4",
+  "version": "3.0.5",
   "authors": [
    "Str8UpWHITE64"
   ],
@@ -8396,8 +8396,8 @@
    "stability": "Unstable",
    "platform": "PC"
   },
-  "download": "https://github.com/Str8UpWHITE64/Librarian-AP/releases/download/3.0.4/librarian.apworld",
-  "release": "https://github.com/Str8UpWHITE64/Librarian-AP/releases/tag/3.0.4",
+  "download": "https://github.com/Str8UpWHITE64/Librarian-AP/releases/download/3.0.5/librarian.apworld",
+  "release": "https://github.com/Str8UpWHITE64/Librarian-AP/releases/tag/3.0.5",
   "links": [
    "https://github.com/Str8UpWHITE64/Librarian-AP/releases"
   ]
@@ -11638,7 +11638,7 @@
  },
  {
   "game": "Perfect Dark",
-  "version": "0.7.0",
+  "version": "0.8.0",
   "authors": [
    "ajeloom"
   ],
@@ -11659,15 +11659,15 @@
    "playable": "after_dark",
    "platform": "N64"
   },
-  "download": "https://github.com/ajeloom/Perfect-Dark-PC-AP/releases/download/pd-v0.7.0/perfect_dark.apworld",
-  "release": "https://github.com/ajeloom/Perfect-Dark-PC-AP/releases/tag/pd-v0.7.0",
+  "download": "https://github.com/ajeloom/Perfect-Dark-PC-AP/releases/download/pd-v0.8.0/perfect_dark.apworld",
+  "release": "https://github.com/ajeloom/Perfect-Dark-PC-AP/releases/tag/pd-v0.8.0",
   "links": [
    "https://github.com/ajeloom/Perfect-Dark-PC-AP/releases/latest"
   ]
  },
  {
   "game": "Persona 5 Royal (luigiarc)",
-  "version": "0.3.0",
+  "version": "0.3.5",
   "authors": [
    "luigiarc"
   ],
@@ -11686,8 +11686,8 @@
    "stability": "Unstable",
    "pr_status": "Not PRing"
   },
-  "download": "https://github.com/LuigiARC/Archipelago-P5R/releases/download/V0.3.0/p5r-luigiarc.apworld",
-  "release": "https://github.com/LuigiARC/Archipelago-P5R/releases/tag/V0.3.0",
+  "download": "https://github.com/LuigiARC/Archipelago-P5R/releases/download/V0.3.5/p5r-luigiarc.apworld",
+  "release": "https://github.com/LuigiARC/Archipelago-P5R/releases/tag/V0.3.5",
   "links": [
    "https://github.com/LuigiARC/Archipelago-P5R/releases/latest"
   ]
@@ -12575,7 +12575,7 @@
  },
  {
   "game": "Postal 2",
-  "version": "1.1.2",
+  "version": "1.1.3",
   "authors": [
    "TheDogNerd"
   ],
@@ -12592,8 +12592,8 @@
    "pr_status": "Not PRing",
    "adult": true
   },
-  "download": "https://github.com/SmashUniverse64/postal2-archipelago/releases/download/1.1.2/postal2.apworld",
-  "release": "https://github.com/SmashUniverse64/postal2-archipelago/releases/tag/1.1.2",
+  "download": "https://github.com/SmashUniverse64/postal2-archipelago/releases/download/1.1.3/postal2.apworld",
+  "release": "https://github.com/SmashUniverse64/postal2-archipelago/releases/tag/1.1.3",
   "links": [
    "https://github.com/SmashUniverse64/postal2-archipelago/releases/latest"
   ]
@@ -13192,7 +13192,7 @@
  },
  {
   "game": "Refunct",
-  "version": "1.8.0",
+  "version": "2.0.0",
   "authors": [
    "Spineraks"
   ],
@@ -13208,8 +13208,8 @@
    "stability": "Stable",
    "platform": "PC"
   },
-  "download": "https://github.com/spinerak/refunct-tas-archipelago/releases/download/v1.8.0f/refunct.apworld",
-  "release": "https://github.com/spinerak/refunct-tas-archipelago/releases/tag/v1.8.0f",
+  "download": "https://github.com/spinerak/refunct-tas-archipelago/releases/download/v2.0.0/refunct.apworld",
+  "release": "https://github.com/spinerak/refunct-tas-archipelago/releases/tag/v2.0.0",
   "links": [
    "https://github.com/spinerak/refunct-tas-archipelago/releases"
   ]
@@ -14243,8 +14243,8 @@
    "stability": "Unstable",
    "platform": "PC"
   },
-  "download": "https://github.com/BlastSlimey/2hapezipelago/releases/download/1.1.4/shapez_2.apworld",
-  "release": "https://github.com/BlastSlimey/2hapezipelago/releases/tag/1.1.4",
+  "download": "https://github.com/BlastSlimey/2hapezipelago/releases/download/1.1.5/shapez_2.apworld",
+  "release": "https://github.com/BlastSlimey/2hapezipelago/releases/tag/1.1.5",
   "links": [
    "https://github.com/BlastSlimey/2hapezipelago/releases"
   ]
@@ -15990,7 +15990,7 @@
  },
  {
   "game": "Super Hexagon",
-  "version": "1.1.1",
+  "version": "1.1.2",
   "authors": [
    "Jeffdev"
   ],
@@ -16010,8 +16010,8 @@
    "pr_status": "Not PRing",
    "platform": "PC"
   },
-  "download": "https://github.com/Jeffdev-Archipelago-Implementations/Archipelago-Hexagon/releases/download/1.1.1/super_hexagon.apworld",
-  "release": "https://github.com/Jeffdev-Archipelago-Implementations/Archipelago-Hexagon/releases/tag/1.1.1",
+  "download": "https://github.com/Jeffdev-Archipelago-Implementations/Archipelago-Hexagon/releases/download/1.1.2/super_hexagon.apworld",
+  "release": "https://github.com/Jeffdev-Archipelago-Implementations/Archipelago-Hexagon/releases/tag/1.1.2",
   "links": [
    "https://github.com/Jeffdev-Archipelago-Implementations/Archipelago-Hexagon/releases/"
   ]
