@@ -614,9 +614,9 @@
    {
     "page": "https://github.com/z3xox/kh3-archipelago-poptracker/releases/latest",
     "repo": "z3xox/kh3-archipelago-poptracker",
-    "tag": "v1.1.0-beta.2",
-    "asset": "kh3-archipelago-poptracker-v1.1.0-beta.2.zip",
-    "url": "https://github.com/z3xox/kh3-archipelago-poptracker/releases/download/v1.1.0-beta.2/kh3-archipelago-poptracker-v1.1.0-beta.2.zip"
+    "tag": "v1.1.0",
+    "asset": "kh3-archipelago-poptracker-v1.1.0.zip",
+    "url": "https://github.com/z3xox/kh3-archipelago-poptracker/releases/download/v1.1.0/kh3-archipelago-poptracker-v1.1.0.zip"
    }
   ],
   "Kirby 64 - The Crystal Shards": [
@@ -701,9 +701,9 @@
    {
     "page": "https://github.com/culk/lost-kingdoms-2-poptracker-pack/releases",
     "repo": "culk/lost-kingdoms-2-poptracker-pack",
-    "tag": "v1.3.3",
+    "tag": "v1.3.4",
     "asset": "lost_kingdoms_2_ap_tracker.zip",
-    "url": "https://github.com/culk/lost-kingdoms-2-poptracker-pack/releases/download/v1.3.3/lost_kingdoms_2_ap_tracker.zip"
+    "url": "https://github.com/culk/lost-kingdoms-2-poptracker-pack/releases/download/v1.3.4/lost_kingdoms_2_ap_tracker.zip"
    }
   ],
   "Luigi's Mansion": [
@@ -1132,9 +1132,9 @@
    {
     "page": "https://github.com/snileaf/Satisfactory-poptracker/releases/latest",
     "repo": "snileaf/Satisfactory-poptracker",
-    "tag": "v0.1.5-b1",
-    "asset": "Satisfactory-PopTracker.v0.1.5.Beta.1.zip",
-    "url": "https://github.com/snileaf/Satisfactory-poptracker/releases/download/v0.1.5-b1/Satisfactory-PopTracker.v0.1.5.Beta.1.zip"
+    "tag": "v0.1.5-b2",
+    "asset": "Satisfactory-PopTracker.v0.1.5.Beta.2.zip",
+    "url": "https://github.com/snileaf/Satisfactory-poptracker/releases/download/v0.1.5-b2/Satisfactory-PopTracker.v0.1.5.Beta.2.zip"
    }
   ],
   "Schedule I": [
