@@ -441,7 +441,7 @@
  },
  {
   "game": "ANIMAL WELL",
-  "version": "0.5.5",
+  "version": "0.5.6",
   "authors": [],
   "file": "animal_well.apworld",
   "source": "https://github.com/ScipioWright/Archipelago-SW",
@@ -459,8 +459,8 @@
    "pr_status": "Not PRing",
    "platform": "PC"
   },
-  "download": "https://github.com/ScipioWright/Archipelago-SW/releases/download/0.5.5/animal_well.apworld",
-  "release": "https://github.com/ScipioWright/Archipelago-SW/releases/tag/0.5.5",
+  "download": "https://github.com/ScipioWright/Archipelago-SW/releases/download/v0.5.6/animal_well.apworld",
+  "release": "https://github.com/ScipioWright/Archipelago-SW/releases/tag/v0.5.6",
   "links": [
    "https://github.com/ScipioWright/Archipelago-SW/releases/latest"
   ]
@@ -1628,8 +1628,8 @@
    "stability": "Unstable",
    "platform": "PC"
   },
-  "download": "https://github.com/GBFound/BlenderArchipelago/releases/download/v1.0.3/blender.apworld",
-  "release": "https://github.com/GBFound/BlenderArchipelago/releases/tag/v1.0.3",
+  "download": "https://github.com/GBFound/BlenderArchipelago/releases/download/v1.0.4/blender.apworld",
+  "release": "https://github.com/GBFound/BlenderArchipelago/releases/tag/v1.0.4",
   "links": [
    "https://github.com/GBFound/BlenderArchipelago/releases/latest"
   ]
@@ -2736,7 +2736,7 @@
  },
  {
   "game": "Civilization IV",
-  "version": "0.5.1",
+  "version": "0.5.2",
   "authors": [
    "VincentSIFTD"
   ],
@@ -2749,8 +2749,8 @@
    "game": "Civilization IV",
    "stability": "Unstable"
   },
-  "download": "https://github.com/VincentBorchardt/Civ4-Archipelago-Mod/releases/download/0.5.1-Beta/civ_4.apworld",
-  "release": "https://github.com/VincentBorchardt/Civ4-Archipelago-Mod/releases/tag/0.5.1-Beta",
+  "download": "https://github.com/VincentBorchardt/Civ4-Archipelago-Mod/releases/download/0.5.2-Beta/civ_4.apworld",
+  "release": "https://github.com/VincentBorchardt/Civ4-Archipelago-Mod/releases/tag/0.5.2-Beta",
   "links": [
    "https://github.com/VincentBorchardt/Civ4-Archipelago-Mod/releases/latest"
   ]
@@ -4520,7 +4520,7 @@
  },
  {
   "game": "Dragon Quest III HD-2D Remake",
-  "version": "0.6.0",
+  "version": "0.7.0",
   "authors": [
    "ZigzagAwaka"
   ],
@@ -4534,8 +4534,8 @@
    "stability": "Stable",
    "platform": "PC"
   },
-  "download": "https://github.com/ZigzagAwaka/DQ3AP/releases/download/v0.6.0/dq3.apworld",
-  "release": "https://github.com/ZigzagAwaka/DQ3AP/releases/tag/v0.6.0",
+  "download": "https://github.com/ZigzagAwaka/DQ3AP/releases/download/v0.7.0/dq3.apworld",
+  "release": "https://github.com/ZigzagAwaka/DQ3AP/releases/tag/v0.7.0",
   "links": [
    "https://github.com/ZigzagAwaka/DQ3AP/releases/latest"
   ]
@@ -7948,7 +7948,7 @@
  },
  {
   "game": "Kingdom Hearts III",
-  "version": "2.0.6",
+  "version": "2.1.0",
   "authors": [
    "Aesais"
   ],
@@ -7964,8 +7964,8 @@
    "pr_status": "Not PRing",
    "platform": "PC"
   },
-  "download": "https://github.com/ashandarei/KH3APWorld/releases/download/2.0.6/kh3.apworld",
-  "release": "https://github.com/ashandarei/KH3APWorld/releases/tag/2.0.6",
+  "download": "https://github.com/ashandarei/KH3APWorld/releases/download/2.1.0/kh3.apworld",
+  "release": "https://github.com/ashandarei/KH3APWorld/releases/tag/2.1.0",
   "links": [
    "https://github.com/ashandarei/KH3APWorld/releases"
   ]
@@ -9692,7 +9692,7 @@
  },
  {
   "game": "Metroid: Samus Returns",
-  "version": "0.4.0",
+  "version": "0.5.0",
   "authors": [
    "lil David"
   ],
@@ -9706,8 +9706,8 @@
    "stability": "Unstable",
    "platform": "3DS"
   },
-  "download": "https://github.com/lilDavid/AP-SamusReturns/releases/download/0.4.0/msr.apworld",
-  "release": "https://github.com/lilDavid/AP-SamusReturns/releases/tag/0.4.0",
+  "download": "https://github.com/lilDavid/AP-SamusReturns/releases/download/0.5.0/msr.apworld",
+  "release": "https://github.com/lilDavid/AP-SamusReturns/releases/tag/0.5.0",
   "links": [
    "https://github.com/lilDavid/AP-SamusReturns/releases/latest"
   ]
@@ -10182,7 +10182,7 @@
  },
  {
   "game": "Monster Hunter Rise",
-  "version": "0.5.5",
+  "version": "0.5.6",
   "authors": [
    "SolomonW",
    "LittleLudroth"
@@ -10200,8 +10200,8 @@
    "stability": "Stable",
    "note": "Previous Repo: https://github.com/HillbillyDroid/MHRise-APWorld/releases"
   },
-  "download": "https://github.com/LittleLudroth/MHRise-APWorld/releases/download/v0.5.5/mhrise.apworld",
-  "release": "https://github.com/LittleLudroth/MHRise-APWorld/releases/tag/v0.5.5",
+  "download": "https://github.com/LittleLudroth/MHRise-APWorld/releases/download/v0.5.6/mhrise.apworld",
+  "release": "https://github.com/LittleLudroth/MHRise-APWorld/releases/tag/v0.5.6",
   "links": [
    "https://github.com/LittleLudroth/MHRise-APWorld/releases/latest"
   ]
@@ -11638,7 +11638,7 @@
  },
  {
   "game": "Perfect Dark",
-  "version": "0.8.0",
+  "version": "0.8.1",
   "authors": [
    "ajeloom"
   ],
@@ -11659,8 +11659,8 @@
    "playable": "after_dark",
    "platform": "N64"
   },
-  "download": "https://github.com/ajeloom/Perfect-Dark-PC-AP/releases/download/pd-v0.8.0/perfect_dark.apworld",
-  "release": "https://github.com/ajeloom/Perfect-Dark-PC-AP/releases/tag/pd-v0.8.0",
+  "download": "https://github.com/ajeloom/Perfect-Dark-PC-AP/releases/download/pd-v0.8.1/perfect_dark.apworld",
+  "release": "https://github.com/ajeloom/Perfect-Dark-PC-AP/releases/tag/pd-v0.8.1",
   "links": [
    "https://github.com/ajeloom/Perfect-Dark-PC-AP/releases/latest"
   ]
@@ -18816,7 +18816,7 @@
  },
  {
   "game": "Wargroove 2",
-  "version": "1.1.14",
+  "version": "1.1.15",
   "authors": [
    "Fly Hyping",
    "Magnemania",
@@ -18839,8 +18839,8 @@
    "pr_status": "In Review",
    "platform": "PC"
   },
-  "download": "https://github.com/FlySniper/Archipelago/releases/download/wargroove2-1.1.14/wargroove2.apworld",
-  "release": "https://github.com/FlySniper/Archipelago/releases/tag/wargroove2-1.1.14",
+  "download": "https://github.com/FlySniper/Archipelago/releases/download/wargroove2-1.1.15/wargroove2.apworld",
+  "release": "https://github.com/FlySniper/Archipelago/releases/tag/wargroove2-1.1.15",
   "links": [
    "https://github.com/FlySniper/Archipelago/releases"
   ]

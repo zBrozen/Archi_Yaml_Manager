@@ -1,6 +1,6 @@
 {
  "ap_version": "0.6.8",
- "generated_at": "2026-12-12T20:32:51+00:00",
+ "generated_at": "2026-12-13T19:52:56+00:00",
  "games": [
   {
    "game": "'Weird Al' Yankovic Discography",
@@ -328,7 +328,7 @@
    "file": "games/animal-well.json",
    "source": "custom",
    "apworld": "animal_well.apworld",
-   "world_version": "0.5.5",
+   "world_version": "0.5.6",
    "guides": "guides/animal-well.json",
    "sheet": {
     "game": "ANIMAL WELL",
@@ -1599,7 +1599,7 @@
    "file": "games/civilization-iv.json",
    "source": "custom",
    "apworld": "civ_4.apworld",
-   "world_version": "0.5.1",
+   "world_version": "0.5.2",
    "guides": "guides/civilization-iv.json",
    "sheet": {
     "game": "Civilization IV",
@@ -2643,7 +2643,7 @@
    "file": "games/dragon-quest-iii-hd-2d-remake.json",
    "source": "custom",
    "apworld": "dq3.apworld",
-   "world_version": "0.6.0",
+   "world_version": "0.7.0",
    "guides": "guides/dragon-quest-iii-hd-2d-remake.json",
    "sheet": {
     "game": "Dragon Quest III HD-2D Remake",
@@ -4555,7 +4555,7 @@
    "file": "games/kingdom-hearts-iii.json",
    "source": "custom",
    "apworld": "kh3.apworld",
-   "world_version": "2.0.6",
+   "world_version": "2.1.0",
    "guides": "guides/kingdom-hearts-iii.json",
    "sheet": {
     "game": "Kingdom Hearts III",
@@ -5610,7 +5610,7 @@
    "file": "games/metroid-samus-returns.json",
    "source": "custom",
    "apworld": "msr.apworld",
-   "world_version": "0.4.0",
+   "world_version": "0.5.0",
    "guides": "guides/metroid-samus-returns.json",
    "sheet": {
     "game": "Metroid: Samus Returns",
@@ -5841,7 +5841,7 @@
    "file": "games/monster-hunter-rise.json",
    "source": "custom",
    "apworld": "mhrise.apworld",
-   "world_version": "0.5.5",
+   "world_version": "0.5.6",
    "guides": "guides/monster-hunter-rise.json",
    "sheet": {
     "game": "Monster Hunter Rise",
@@ -6608,7 +6608,7 @@
    "file": "games/perfect-dark.json",
    "source": "custom",
    "apworld": "perfect_dark.apworld",
-   "world_version": "0.8.0",
+   "world_version": "0.8.1",
    "guides": "guides/perfect-dark.json",
    "sheet": {
     "game": "Perfect Dark",
@@ -10539,7 +10539,7 @@
    "file": "games/wargroove-2.json",
    "source": "custom",
    "apworld": "wargroove2.apworld",
-   "world_version": "1.1.14",
+   "world_version": "1.1.15",
    "guides": "guides/wargroove-2.json",
    "sheet": {
     "game": "Wargroove 2",
@@ -11256,7 +11256,7 @@
   "pokemon_hgss": "worlds.Files.ImproperlyConfiguredAutoPatchError: Two auto patch containers are using the same file extension: <class 'worlds.pokemon_hgss.rom.PokemonHeartgoldPatch'>, <class 'output_patch.HeartGoldProcedurePatch'>",
   "pokemon_xy": "ModuleNotFoundError: No module named 'worlds.pokemon_xy'",
   "postal2": "AssertionError: Choice option 'random' cannot be manually assigned.",
-  "Salt and Sanctuary": "Did not load /tmp/tmpiob3d_dn/tmp1r4jtm7a/custom_worlds/salt_and_sanctuary.apworld as its maximum core version Version(major=0, minor=6, build=6) is lower than current core version Version(major=0, minor=6, build=8).",
+  "Salt and Sanctuary": "Did not load /tmp/tmp5sa2ho82/tmpoelur2v1/custom_worlds/salt_and_sanctuary.apworld as its maximum core version Version(major=0, minor=6, build=6) is lower than current core version Version(major=0, minor=6, build=8).",
   "scooby_doo_unmasked": "AssertionError: Choice option 'random' cannot be manually assigned.",
   "smash64": "AssertionError: Choice option 'random' cannot be manually assigned.",
   "spyro_seasonofice": "ModuleNotFoundError: No module named 'worlds.spyro_seasonofice'",
