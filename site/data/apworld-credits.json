@@ -215,8 +215,8 @@
    "stability": "Stable",
    "platform": "PC"
   },
-  "download": "https://github.com/1-800-thewolf/AoM-Archipelago/releases/download/v1.4.0/aom.apworld",
-  "release": "https://github.com/1-800-thewolf/AoM-Archipelago/releases/tag/v1.4.0",
+  "download": "https://github.com/1-800-thewolf/AoM-Archipelago/releases/download/v1.4.1/aom.apworld",
+  "release": "https://github.com/1-800-thewolf/AoM-Archipelago/releases/tag/v1.4.1",
   "links": [
    "https://github.com/1-800-thewolf/AoM-Archipelago/releases/latest"
   ]
@@ -1738,7 +1738,7 @@
  },
  {
   "game": "Blue Prince",
-  "version": "0.1.4",
+  "version": "0.2.0",
   "authors": [
    "deefdragon",
    "BatmenzDW"
@@ -1758,8 +1758,8 @@
    "stability": "Unstable",
    "platform": "PC"
   },
-  "download": "https://github.com/BatmenzDW/Archipelago/releases/download/v0.1.4/blueprince.apworld",
-  "release": "https://github.com/BatmenzDW/Archipelago/releases/tag/v0.1.4",
+  "download": "https://github.com/BatmenzDW/Archipelago/releases/download/v0.2.0/blueprince.apworld",
+  "release": "https://github.com/BatmenzDW/Archipelago/releases/tag/v0.2.0",
   "links": [
    "https://github.com/BatmenzDW/Archipelago/releases"
   ]
@@ -1966,7 +1966,7 @@
  },
  {
   "game": "Bubble Bobble",
-  "version": "1.2.6",
+  "version": "1.2.7",
   "authors": [
    "Sensokaeru"
   ],
@@ -1980,8 +1980,8 @@
    "stability": "Unstable",
    "platform": "NES"
   },
-  "download": "https://github.com/sensokaeru/bubblebobbleAP/releases/download/v1.2.6/bubblebobble.apworld",
-  "release": "https://github.com/sensokaeru/bubblebobbleAP/releases/tag/v1.2.6",
+  "download": "https://github.com/sensokaeru/bubblebobbleAP/releases/download/v1.2.7/bubblebobble.apworld",
+  "release": "https://github.com/sensokaeru/bubblebobbleAP/releases/tag/v1.2.7",
   "links": [
    "https://github.com/sensokaeru/bubblebobbleAP/releases"
   ]
@@ -6139,8 +6139,8 @@
    "game": "GLYPHS",
    "stability": "Stable"
   },
-  "download": "https://github.com/BuffYoda21/ap-glyphs/releases/download/v1.3.1/glyphs.apworld",
-  "release": "https://github.com/BuffYoda21/ap-glyphs/releases/tag/v1.3.1",
+  "download": "https://github.com/BuffYoda21/ap-glyphs/releases/download/v2.0.0/glyphs.apworld",
+  "release": "https://github.com/BuffYoda21/ap-glyphs/releases/tag/v2.0.0",
   "links": [
    "https://github.com/BuffYoda21/ap-glyphs/releases/latest"
   ]
@@ -7260,7 +7260,7 @@
  },
  {
   "game": "Hyrule Warriors Age of Calamity",
-  "version": "0.9.98",
+  "version": "0.9.99",
   "authors": [],
   "file": "hyrule_warriors_aoc.apworld",
   "source": "https://github.com/DrPuffball/aoc-archipelago",
@@ -7275,8 +7275,8 @@
    "platform": "Switch",
    "list": "index"
   },
-  "download": "https://github.com/DrPuffball/aoc-archipelago/releases/download/v0.9.98/hyrule_warriors_aoc.apworld",
-  "release": "https://github.com/DrPuffball/aoc-archipelago/releases/tag/v0.9.98",
+  "download": "https://github.com/DrPuffball/aoc-archipelago/releases/download/v0.9.99/hyrule_warriors_aoc.apworld",
+  "release": "https://github.com/DrPuffball/aoc-archipelago/releases/tag/v0.9.99",
   "links": [
    "https://github.com/DrPuffball/aoc-archipelago/releases"
   ]
@@ -7948,7 +7948,7 @@
  },
  {
   "game": "Kingdom Hearts III",
-  "version": "2.1.0",
+  "version": "2.1.1",
   "authors": [
    "Aesais"
   ],
@@ -7964,8 +7964,8 @@
    "pr_status": "Not PRing",
    "platform": "PC"
   },
-  "download": "https://github.com/ashandarei/KH3APWorld/releases/download/2.1.0/kh3.apworld",
-  "release": "https://github.com/ashandarei/KH3APWorld/releases/tag/2.1.0",
+  "download": "https://github.com/ashandarei/KH3APWorld/releases/download/2.1.1/kh3.apworld",
+  "release": "https://github.com/ashandarei/KH3APWorld/releases/tag/2.1.1",
   "links": [
    "https://github.com/ashandarei/KH3APWorld/releases"
   ]
@@ -10551,7 +10551,7 @@
  },
  {
   "game": "Nine Sols",
-  "version": "0.7.3",
+  "version": "0.7.4",
   "authors": [],
   "file": "nine_sols.apworld",
   "source": "https://github.com/Ixrec/NineSolsArchipelagoRandomizer",
@@ -10566,8 +10566,8 @@
    "pr_status": "Not PRing",
    "platform": "PC"
   },
-  "download": "https://github.com/IxrecsRandomizers/NineSolsArchipelagoRandomizer/releases/download/0.7.3/nine_sols.apworld",
-  "release": "https://github.com/IxrecsRandomizers/NineSolsArchipelagoRandomizer/releases/tag/0.7.3",
+  "download": "https://github.com/IxrecsRandomizers/NineSolsArchipelagoRandomizer/releases/download/0.7.4/nine_sols.apworld",
+  "release": "https://github.com/IxrecsRandomizers/NineSolsArchipelagoRandomizer/releases/tag/0.7.4",
   "links": [
    "https://github.com/Ixrec/NineSolsArchipelagoRandomizer/releases/latest"
   ]
@@ -10970,7 +10970,7 @@
  },
  {
   "game": "One Piece Unlimited Cruise 1",
-  "version": "1.1.3",
+  "version": "1.1.4",
   "authors": [
    "CaptPurpleHeart"
   ],
@@ -10985,8 +10985,8 @@
    "game": "ONE PIECE: Unlimited Cruise 1: The Treasure Beneath The Waves",
    "stability": "Unstable"
   },
-  "download": "https://github.com/captpurpleheart/opuc1-archipelago/releases/download/v1.1.3/opuc1.apworld",
-  "release": "https://github.com/captpurpleheart/opuc1-archipelago/releases/tag/v1.1.3",
+  "download": "https://github.com/captpurpleheart/opuc1-archipelago/releases/download/v1.1.4/opuc1.apworld",
+  "release": "https://github.com/captpurpleheart/opuc1-archipelago/releases/tag/v1.1.4",
   "links": [
    "https://github.com/captpurpleheart/opuc1-archipelago/releases/latest"
   ]
@@ -11011,8 +11011,8 @@
    "game": "One Step From Eden",
    "stability": "Unstable"
   },
-  "download": "https://github.com/Surreptitious1/OSFE-APWorld/releases/download/v0.1.0/osfe.apworld",
-  "release": "https://github.com/Surreptitious1/OSFE-APWorld/releases/tag/v0.1.0",
+  "download": "https://github.com/Surreptitious1/OSFE-APWorld/releases/download/v0.1.1/osfe.apworld",
+  "release": "https://github.com/Surreptitious1/OSFE-APWorld/releases/tag/v0.1.1",
   "links": [
    "https://github.com/Surreptitious1/OSFE-APWorld/releases"
   ]
@@ -11638,7 +11638,7 @@
  },
  {
   "game": "Perfect Dark",
-  "version": "0.8.1",
+  "version": "0.8.0",
   "authors": [
    "ajeloom"
   ],
@@ -11659,8 +11659,8 @@
    "playable": "after_dark",
    "platform": "N64"
   },
-  "download": "https://github.com/ajeloom/Perfect-Dark-PC-AP/releases/download/pd-v0.8.1/perfect_dark.apworld",
-  "release": "https://github.com/ajeloom/Perfect-Dark-PC-AP/releases/tag/pd-v0.8.1",
+  "download": "https://github.com/ajeloom/Perfect-Dark-PC-AP/releases/download/pd-v0.8.0/perfect_dark.apworld",
+  "release": "https://github.com/ajeloom/Perfect-Dark-PC-AP/releases/tag/pd-v0.8.0",
   "links": [
    "https://github.com/ajeloom/Perfect-Dark-PC-AP/releases/latest"
   ]
@@ -13061,7 +13061,7 @@
  },
  {
   "game": "Ratchet & Clank: Size Matters",
-  "version": "0.6.0",
+  "version": "0.7.0",
   "authors": [
    "Pangu",
    "Amondo",
@@ -13082,8 +13082,8 @@
    "stability": "Unstable",
    "platform": "PS2"
   },
-  "download": "https://github.com/Panguu/Archipelago-RaCSM/releases/download/rac_size_matters-v0.6.0/rac_size_matters.apworld",
-  "release": "https://github.com/Panguu/Archipelago-RaCSM/releases/tag/rac_size_matters-v0.6.0",
+  "download": "https://github.com/Panguu/Archipelago-RaCSM/releases/download/rac_size_matters-v0.7.0/rac_size_matters.apworld",
+  "release": "https://github.com/Panguu/Archipelago-RaCSM/releases/tag/rac_size_matters-v0.7.0",
   "links": [
    "https://github.com/Panguu/Archipelago-RaCSM/releases?q=RaC+Size+Matters&expanded=true"
   ]
@@ -15630,8 +15630,8 @@
    "stability": "Stable",
    "platform": "GC"
   },
-  "download": "https://github.com/PhoenixAki/PhoenixAP/releases/download/AHT-v2.3.1/spyro_aht.apworld",
-  "release": "https://github.com/PhoenixAki/PhoenixAP/releases/tag/AHT-v2.3.1",
+  "download": "https://github.com/PhoenixAki/PhoenixAP/releases/download/AHT-v2.3.2/spyro_aht.apworld",
+  "release": "https://github.com/PhoenixAki/PhoenixAP/releases/tag/AHT-v2.3.2",
   "links": [
    "https://github.com/PhoenixAki/PhoenixAP/releases/latest"
   ]
@@ -16495,7 +16495,7 @@
  },
  {
   "game": "Team Fortress 2 Mann vs Machine",
-  "version": "1.18.13",
+  "version": "1.18.14",
   "authors": [
    "mathis"
   ],
@@ -16511,8 +16511,8 @@
    "stability": "Unstable",
    "platform": "PC"
   },
-  "download": "https://github.com/m-this/tf2-archipelago/releases/download/v1.18.13/tf2_mvm.apworld",
-  "release": "https://github.com/m-this/tf2-archipelago/releases/tag/v1.18.13",
+  "download": "https://github.com/m-this/tf2-archipelago/releases/download/v1.18.14/tf2_mvm.apworld",
+  "release": "https://github.com/m-this/tf2-archipelago/releases/tag/v1.18.14",
   "links": [
    "https://github.com/m-this/tf2-archipelago/releases/latest"
   ]
@@ -18114,8 +18114,8 @@
    "platform": "PC",
    "list": "index"
   },
-  "download": "https://github.com/maplehugs/umamusume_apworld/releases/download/v0.18.1/umamusume.apworld",
-  "release": "https://github.com/maplehugs/umamusume_apworld/releases/tag/v0.18.1",
+  "download": "https://github.com/maplehugs/umamusume_apworld/releases/download/v0.18.2/umamusume.apworld",
+  "release": "https://github.com/maplehugs/umamusume_apworld/releases/tag/v0.18.2",
   "links": [
    "https://github.com/maplehugs/umamusume_apworld/releases"
   ]
@@ -19352,7 +19352,7 @@
  },
  {
   "game": "Wynncraft",
-  "version": "0.5.1",
+  "version": "0.5.2",
   "authors": [
    "EpicPuppy613"
   ],
@@ -19366,8 +19366,8 @@
    "stability": "Stable",
    "platform": "PC"
   },
-  "download": "https://github.com/EpicPuppy613/Wynncraft-APWorld/releases/download/v0.5.1/wynncraft.apworld",
-  "release": "https://github.com/EpicPuppy613/Wynncraft-APWorld/releases/tag/v0.5.1",
+  "download": "https://github.com/EpicPuppy613/Wynncraft-APWorld/releases/download/v0.5.2/wynncraft.apworld",
+  "release": "https://github.com/EpicPuppy613/Wynncraft-APWorld/releases/tag/v0.5.2",
   "links": [
    "https://github.com/EpicPuppy613/Wynncraft-APWorld/releases"
   ]
