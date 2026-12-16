@@ -1,6 +1,6 @@
 {
  "ap_version": "0.6.8",
- "generated_at": "2026-12-14T22:08:18+00:00",
+ "generated_at": "2026-12-16T01:04:08+00:00",
  "games": [
   {
    "game": "'Weird Al' Yankovic Discography",
@@ -732,7 +732,7 @@
    "file": "games/banjo-tooie.json",
    "source": "custom",
    "apworld": "banjo_tooie.apworld",
-   "world_version": "4.13.2",
+   "world_version": "4.13.3",
    "guides": "guides/banjo-tooie.json",
    "sheet": {
     "game": "Banjo-Tooie",
@@ -3983,7 +3983,7 @@
    "file": "games/hollow-knight-silksong.json",
    "source": "custom",
    "apworld": "silksong.apworld",
-   "world_version": "0.6.0",
+   "world_version": "0.6.1",
    "guides": "guides/hollow-knight-silksong.json",
    "sheet": {
     "game": "Hollow Knight: Silksong (Batsong)",
@@ -4555,7 +4555,7 @@
    "file": "games/kingdom-hearts-iii.json",
    "source": "custom",
    "apworld": "kh3.apworld",
-   "world_version": "2.1.1",
+   "world_version": "2.1.3",
    "guides": "guides/kingdom-hearts-iii.json",
    "sheet": {
     "game": "Kingdom Hearts III",
@@ -5676,7 +5676,7 @@
    "file": "games/minecraft.json",
    "source": "custom",
    "apworld": "minecraft.apworld",
-   "world_version": "2.2.0",
+   "world_version": "2.3.0",
    "guides": "guides/minecraft.json",
    "sheet": {
     "game": "Minecraft",
@@ -6739,7 +6739,7 @@
    "file": "games/pizza-tower.json",
    "source": "custom",
    "apworld": "pizza_tower.apworld",
-   "world_version": "4.0.0",
+   "world_version": "4.0.1",
    "guides": "guides/pizza-tower.json",
    "sheet": {
     "game": "Pizza Tower",
@@ -7030,7 +7030,7 @@
    "file": "games/pokepark.json",
    "source": "custom",
    "apworld": "pokepark.apworld",
-   "world_version": "1.2.10",
+   "world_version": "1.2.11",
    "guides": "guides/pokepark.json",
    "sheet": {
     "game": "PokéPark Wii: Pikachu's Adventure",
@@ -8356,7 +8356,7 @@
    "file": "games/sonic-3-knuckles.json",
    "source": "custom",
    "apworld": "s3k.apworld",
-   "world_version": "0.2.0",
+   "world_version": "0.2.1",
    "guides": "guides/sonic-3-knuckles.json",
    "sheet": {
     "game": "Sonic 3 & Knuckles",
@@ -9080,7 +9080,7 @@
    "file": "games/super-mario-sunshine.json",
    "source": "custom",
    "apworld": "sms.apworld",
-   "world_version": "0.6.3",
+   "world_version": "0.6.6",
    "guides": "guides/super-mario-sunshine.json",
    "sheet": {
     "game": "Super Mario Sunshine",
@@ -11256,7 +11256,7 @@
   "pokemon_hgss": "worlds.Files.ImproperlyConfiguredAutoPatchError: Two auto patch containers are using the same file extension: <class 'worlds.pokemon_hgss.rom.PokemonHeartgoldPatch'>, <class 'output_patch.HeartGoldProcedurePatch'>",
   "pokemon_xy": "ModuleNotFoundError: No module named 'worlds.pokemon_xy'",
   "postal2": "AssertionError: Choice option 'random' cannot be manually assigned.",
-  "Salt and Sanctuary": "Did not load /tmp/tmpqz_5ameq/tmpova8gqge/custom_worlds/salt_and_sanctuary.apworld as its maximum core version Version(major=0, minor=6, build=6) is lower than current core version Version(major=0, minor=6, build=8).",
+  "Salt and Sanctuary": "Did not load /tmp/tmpyzej_thw/tmp2bs1z7d6/custom_worlds/salt_and_sanctuary.apworld as its maximum core version Version(major=0, minor=6, build=6) is lower than current core version Version(major=0, minor=6, build=8).",
   "scooby_doo_unmasked": "AssertionError: Choice option 'random' cannot be manually assigned.",
   "smash64": "AssertionError: Choice option 'random' cannot be manually assigned.",
   "spyro_seasonofice": "ModuleNotFoundError: No module named 'worlds.spyro_seasonofice'",

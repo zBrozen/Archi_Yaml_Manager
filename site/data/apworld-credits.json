@@ -215,8 +215,8 @@
    "stability": "Stable",
    "platform": "PC"
   },
-  "download": "https://github.com/1-800-thewolf/AoM-Archipelago/releases/download/v1.4.1/aom.apworld",
-  "release": "https://github.com/1-800-thewolf/AoM-Archipelago/releases/tag/v1.4.1",
+  "download": "https://github.com/1-800-thewolf/AoM-Archipelago/releases/download/v1.4.2/aom.apworld",
+  "release": "https://github.com/1-800-thewolf/AoM-Archipelago/releases/tag/v1.4.2",
   "links": [
    "https://github.com/1-800-thewolf/AoM-Archipelago/releases/latest"
   ]
@@ -844,8 +844,8 @@
    "stability": "Unstable",
    "platform": "PC"
   },
-  "download": "https://github.com/Jbaker16163/Ark-Survival-Archipelago/releases/download/v0.3.4/ark_ase.apworld",
-  "release": "https://github.com/Jbaker16163/Ark-Survival-Archipelago/releases/tag/v0.3.4",
+  "download": "https://github.com/Jbaker16163/Ark-Survival-Archipelago/releases/download/v0.3.5/ark_ase.apworld",
+  "release": "https://github.com/Jbaker16163/Ark-Survival-Archipelago/releases/tag/v0.3.5",
   "links": [
    "https://github.com/Jbaker16163/Ark-Survival-Archipelago/releases/latest"
   ]
@@ -1178,7 +1178,7 @@
  },
  {
   "game": "Banjo-Tooie",
-  "version": "4.13.2",
+  "version": "4.13.3",
   "authors": [
    "jjjj12212",
    "g0goTBC",
@@ -1197,8 +1197,8 @@
    "pr_status": "In Review",
    "platform": "N64"
   },
-  "download": "https://github.com/jjjj12212/Archipelago-BanjoTooie/releases/download/V4.13.2/banjo_tooie.apworld",
-  "release": "https://github.com/jjjj12212/Archipelago-BanjoTooie/releases/tag/V4.13.2",
+  "download": "https://github.com/jjjj12212/Archipelago-BanjoTooie/releases/download/V4.13.3/banjo_tooie.apworld",
+  "release": "https://github.com/jjjj12212/Archipelago-BanjoTooie/releases/tag/V4.13.3",
   "links": [
    "https://github.com/jjjj12212/Archipelago-BanjoTooie/releases/"
   ]
@@ -2846,8 +2846,8 @@
    "stability": "Stable",
    "platform": "PC"
   },
-  "download": "https://github.com/Nullctipus/ArchipelagoClusterTruck/releases/download/1.3.2/cluster_truck.apworld",
-  "release": "https://github.com/Nullctipus/ArchipelagoClusterTruck/releases/tag/1.3.2",
+  "download": "https://github.com/Nullctipus/ArchipelagoClusterTruck/releases/download/1.3.3/cluster_truck.apworld",
+  "release": "https://github.com/Nullctipus/ArchipelagoClusterTruck/releases/tag/1.3.3",
   "links": [
    "https://github.com/Nullctipus/ArchipelagoClusterTruck/releases/latest"
   ]
@@ -6139,8 +6139,8 @@
    "game": "GLYPHS",
    "stability": "Stable"
   },
-  "download": "https://github.com/BuffYoda21/ap-glyphs/releases/download/v2.0.0/glyphs.apworld",
-  "release": "https://github.com/BuffYoda21/ap-glyphs/releases/tag/v2.0.0",
+  "download": "https://github.com/BuffYoda21/ap-glyphs/releases/download/v2.0.2/glyphs.apworld",
+  "release": "https://github.com/BuffYoda21/ap-glyphs/releases/tag/v2.0.2",
   "links": [
    "https://github.com/BuffYoda21/ap-glyphs/releases/latest"
   ]
@@ -6933,7 +6933,7 @@
  },
  {
   "game": "Hollow Knight: Silksong",
-  "version": "0.6.0",
+  "version": "0.6.1",
   "authors": [
    "BatAtVideoGames"
   ],
@@ -6948,8 +6948,8 @@
    "game": "Hollow Knight: Silksong (Batsong)",
    "stability": "Unstable"
   },
-  "download": "https://github.com/Batatvideogames/silksong-archipelago-randomizer/releases/download/v0.6.0/silksong.apworld",
-  "release": "https://github.com/Batatvideogames/silksong-archipelago-randomizer/releases/tag/v0.6.0",
+  "download": "https://github.com/Batatvideogames/silksong-archipelago-randomizer/releases/download/v0.6.1/silksong.apworld",
+  "release": "https://github.com/Batatvideogames/silksong-archipelago-randomizer/releases/tag/v0.6.1",
   "links": [
    "https://github.com/Batatvideogames/silksong-archipelago-randomizer/releases/"
   ]
@@ -7948,7 +7948,7 @@
  },
  {
   "game": "Kingdom Hearts III",
-  "version": "2.1.1",
+  "version": "2.1.3",
   "authors": [
    "Aesais"
   ],
@@ -7964,8 +7964,8 @@
    "pr_status": "Not PRing",
    "platform": "PC"
   },
-  "download": "https://github.com/ashandarei/KH3APWorld/releases/download/2.1.1/kh3.apworld",
-  "release": "https://github.com/ashandarei/KH3APWorld/releases/tag/2.1.1",
+  "download": "https://github.com/ashandarei/KH3APWorld/releases/download/2.1.3/kh3.apworld",
+  "release": "https://github.com/ashandarei/KH3APWorld/releases/tag/2.1.3",
   "links": [
    "https://github.com/ashandarei/KH3APWorld/releases"
   ]
@@ -9821,11 +9821,13 @@
  },
  {
   "game": "Minecraft",
-  "version": "2.2.0",
+  "version": "2.3.0",
   "authors": [
    "qixils",
    "Seafo",
-   "cjmang"
+   "cjmang",
+   "Red",
+   "Mego"
   ],
   "file": "minecraft.apworld",
   "source": "https://github.com/qixils/NeoForgeAP",
@@ -9838,8 +9840,8 @@
    "game": "Minecraft",
    "stability": "Stable"
   },
-  "download": "https://github.com/qixils/NeoForgeAP/releases/download/v2.2.1/minecraft.apworld",
-  "release": "https://github.com/qixils/NeoForgeAP/releases/tag/v2.2.1",
+  "download": "https://github.com/qixils/NeoForgeAP/releases/download/v2.3.0/minecraft.apworld",
+  "release": "https://github.com/qixils/NeoForgeAP/releases/tag/v2.3.0",
   "links": [
    "https://github.com/qixils/NeoForgeAP/releases"
   ]
@@ -10739,8 +10741,8 @@
    "stability": "Unstable",
    "platform": "PC"
   },
-  "download": "https://github.com/Foxolotl713/NovaLandsMods/releases/download/ap0.2.2/novalands.apworld",
-  "release": "https://github.com/Foxolotl713/NovaLandsMods/releases/tag/ap0.2.2",
+  "download": "https://github.com/Echtergott/NovaLandsMods/releases/download/ap0.2.2/novalands.apworld",
+  "release": "https://github.com/Echtergott/NovaLandsMods/releases/tag/ap0.2.2",
   "links": [
    "https://github.com/Foxolotl713/NovaLandsMods/releases?q=ap&expanded=true"
   ]
@@ -11863,7 +11865,7 @@
  },
  {
   "game": "Pizza Tower",
-  "version": "4.0.0",
+  "version": "4.0.1",
   "authors": [
    "Skizzers",
    "Mitchell",
@@ -11884,8 +11886,8 @@
    "stability": "Stable",
    "platform": "PC"
   },
-  "download": "https://github.com/unsafetyskizzers/Archipelago/releases/download/4.0.0/pizza_tower.apworld",
-  "release": "https://github.com/unsafetyskizzers/Archipelago/releases/tag/4.0.0",
+  "download": "https://github.com/unsafetyskizzers/Archipelago/releases/download/4.0.1/pizza_tower.apworld",
+  "release": "https://github.com/unsafetyskizzers/Archipelago/releases/tag/4.0.1",
   "links": [
    "https://github.com/unsafetyskizzers/Archipelago/releases/latest/"
   ]
@@ -12498,7 +12500,7 @@
  },
  {
   "game": "PokePark",
-  "version": "1.2.10",
+  "version": "1.2.11",
   "authors": [
    "Joe Mama (Mekurushi)"
   ],
@@ -12517,8 +12519,8 @@
    "stability": "Stable",
    "platform": "Wii"
   },
-  "download": "https://github.com/Mekurushi/Archipelago_Pokepark/releases/download/1.2.10/pokepark.apworld",
-  "release": "https://github.com/Mekurushi/Archipelago_Pokepark/releases/tag/1.2.10",
+  "download": "https://github.com/Mekurushi/Archipelago_Pokepark/releases/download/1.2.11/pokepark.apworld",
+  "release": "https://github.com/Mekurushi/Archipelago_Pokepark/releases/tag/1.2.11",
   "links": [
    "https://github.com/Mekurushi/Archipelago_Pokepark/releases/latest"
   ]
@@ -14958,7 +14960,7 @@
  },
  {
   "game": "Sonic 3 & Knuckles",
-  "version": "0.2.0",
+  "version": "0.2.1",
   "authors": [
    "murshies"
   ],
@@ -14971,8 +14973,8 @@
    "game": "Sonic 3 & Knuckles",
    "stability": "Unstable"
   },
-  "download": "https://github.com/murshies/S3K_Archipelago/releases/download/v0.2.0/s3k.apworld",
-  "release": "https://github.com/murshies/S3K_Archipelago/releases/tag/v0.2.0",
+  "download": "https://github.com/murshies/S3K_Archipelago/releases/download/v0.2.1/s3k.apworld",
+  "release": "https://github.com/murshies/S3K_Archipelago/releases/tag/v0.2.1",
   "links": [
    "https://github.com/murshies/S3K_Archipelago/releases/latest"
   ]
@@ -16173,7 +16175,7 @@
  },
  {
   "game": "Super Mario Sunshine",
-  "version": "0.6.3",
+  "version": "0.6.6",
   "authors": [
    "MrsMarinaRose",
    "Joshark"
@@ -16194,8 +16196,8 @@
    "platform": "GC",
    "note": "Sometimes has issues unlocking corona mountain (goal stage)"
   },
-  "download": "https://github.com/Joshark/archipelago-sms/releases/download/0.6.5/sms.apworld",
-  "release": "https://github.com/Joshark/archipelago-sms/releases/tag/0.6.5",
+  "download": "https://github.com/Joshark/archipelago-sms/releases/download/0.6.6/sms.apworld",
+  "release": "https://github.com/Joshark/archipelago-sms/releases/tag/0.6.6",
   "links": [
    "https://github.com/Joshark/archipelago-sms/releases/"
   ]
@@ -16541,7 +16543,7 @@
   "download": "https://github.com/Evereliquest/Archipelago/releases/download/v0.3.1/teardown.apworld",
   "release": "https://github.com/Evereliquest/Archipelago/releases/tag/v0.3.1",
   "links": [
-   "https://github.com/Evereliquest/Archipelago/releases/tag/v0.1.0-beta"
+   "https://github.com/Evereliquest/Archipelago/releases/latest"
   ]
  },
  {
