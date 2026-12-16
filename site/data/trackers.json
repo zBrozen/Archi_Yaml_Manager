@@ -234,9 +234,9 @@
    {
     "page": "https://github.com/snileaf/CloverPit-poptracker/releases/latest",
     "repo": "snileaf/CloverPit-poptracker",
-    "tag": "v1.2.0",
-    "asset": "CloverPit-PopTracker.v1.2.0.zip",
-    "url": "https://github.com/snileaf/CloverPit-poptracker/releases/download/v1.2.0/CloverPit-PopTracker.v1.2.0.zip"
+    "tag": "v1.2.1",
+    "asset": "CloverPit-PopTracker.v1.2.1.zip",
+    "url": "https://github.com/snileaf/CloverPit-poptracker/releases/download/v1.2.1/CloverPit-PopTracker.v1.2.1.zip"
    }
   ],
   "Commander Keen in Goodbye, Galaxy": [
@@ -1132,9 +1132,9 @@
    {
     "page": "https://github.com/snileaf/Satisfactory-poptracker/releases/latest",
     "repo": "snileaf/Satisfactory-poptracker",
-    "tag": "v0.1.5-b2",
-    "asset": "Satisfactory-PopTracker.v0.1.5.Beta.2.zip",
-    "url": "https://github.com/snileaf/Satisfactory-poptracker/releases/download/v0.1.5-b2/Satisfactory-PopTracker.v0.1.5.Beta.2.zip"
+    "tag": "v0.1.5",
+    "asset": "Satisfactory-PopTracker.v0.1.5.zip",
+    "url": "https://github.com/snileaf/Satisfactory-poptracker/releases/download/v0.1.5/Satisfactory-PopTracker.v0.1.5.zip"
    }
   ],
   "Schedule I": [

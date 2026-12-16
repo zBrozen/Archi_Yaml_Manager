@@ -499,7 +499,7 @@
     {"game": "Metroid: Zero Mission", "stability": "Stable", "platform": "GBA"},
     {"game": "Mike Tyson's Punch-Out!!", "list": "index", "repo": "Landapanda/Mike-Tysons-Punch-Out-Archipelago", "links": ["https://github.com/Landapanda/Mike-Tysons-Punch-Out-Archipelago/releases"], "platform": "NES"},
     {"game": "Mina the Hollower", "stability": "Stable", "platform": "PC"},
-    {"game": "Mindustry", "stability": "Unstable", "platform": "PC"},
+    {"game": "Mindustry", "stability": "Unstable", "pr_status": "Not PRing", "platform": "PC"},
     {"game": "Minecraft", "stability": "Stable"},
     {"game": "Minecraft [AEM]", "stability": "Unstable"},
     {"game": "Minecraft Dig", "stability": "Stable", "platform": "PC"},
