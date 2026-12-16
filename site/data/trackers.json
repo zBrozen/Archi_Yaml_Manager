@@ -944,9 +944,9 @@
    {
     "page": "https://github.com/Radis7Noir/pokemon-bw-ap-tracker/releases/latest",
     "repo": "Radis7Noir/pokemon-bw-ap-tracker",
-    "tag": "4.1.1",
+    "tag": "4.2.0",
     "asset": "pokemon-bw-ap-tracker.zip",
-    "url": "https://github.com/Radis7Noir/pokemon-bw-ap-tracker/releases/download/4.1.1/pokemon-bw-ap-tracker.zip"
+    "url": "https://github.com/Radis7Noir/pokemon-bw-ap-tracker/releases/download/4.2.0/pokemon-bw-ap-tracker.zip"
    }
   ],
   "Pokémon Crystal": [
@@ -1177,9 +1177,9 @@
    {
     "page": "https://github.com/vonTungsten/Sekiro-Poptracker/releases/latest",
     "repo": "vonTungsten/Sekiro-Poptracker",
-    "tag": "v0.1.0",
-    "asset": "Sekiro-PopTracker-v0.1.0.zip",
-    "url": "https://github.com/vonTungsten/Sekiro-Poptracker/releases/download/v0.1.0/Sekiro-PopTracker-v0.1.0.zip"
+    "tag": "v0.2.0",
+    "asset": "Sekiro-PopTracker-v0.2.0.zip",
+    "url": "https://github.com/vonTungsten/Sekiro-Poptracker/releases/download/v0.2.0/Sekiro-PopTracker-v0.2.0.zip"
    }
   ],
   "Shivers": [
