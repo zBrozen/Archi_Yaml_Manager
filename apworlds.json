@@ -717,7 +717,7 @@
     {"game": "Silver Daze", "stability": "Unstable"},
     {"game": "Simon Tatham's Portable Puzzle Collection", "stability": "Stable", "platform": "Web"},
     {"game": "Skigill", "list": "index", "repo": "ThinkInvis/Archskipelagill", "links": ["https://github.com/ThinkInvis/Archskipelagill/releases"], "platform": "PC"},
-    {"game": "Skul: The Hero Slayer", "stability": "Stable", "pr_status": "Not PRing"},
+    {"game": "Skul: The Hero Slayer", "list": "index", "repo": "Jeffdev-Archipelago-Implementations/Archipelago-Skul", "links": ["https://github.com/Jeffdev-Archipelago-Implementations/Archipelago-Skul/releases"], "stability": "Stable"},
     {"game": "Slay the Princess — The Pristine Cut", "stability": "Unstable", "pr_status": "Not PRing", "adult": true},
     {"game": "Slay the Spire", "stability": "Stable", "pr_status": "Not PRing", "platform": "PC"},
     {"game": "Slay the Spire 2", "stability": "Stable"},
