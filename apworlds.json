@@ -634,6 +634,7 @@
     {"game": "PowerWash Simulator", "stability": "Stable", "platform": "PC"},
     {"game": "Prisma Road", "stability": "Unstable", "platform": "PC"},
     {"game": "Prodigal", "stability": "Stable", "platform": "PC"},
+    {"game": "Pronoun Palace", "stability": "Unstable", "pr_status": "Not PRing", "adult": true},
     {"game": "Pseudoregalia", "stability": "Stable", "platform": "PC"},
     {"game": "Psychonauts", "stability": "Stable", "pr_status": "In Review", "platform": "PC"},
     {"game": "Puyo Puyo Tetris", "stability": "Unstable"},
