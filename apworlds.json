@@ -281,6 +281,7 @@
     {"game": "Final Fantasy 1 (PSP)", "stability": "Unstable", "platform": "PSP"},
     {"game": "Final Fantasy: Crystal Chronicles", "stability": "Unstable", "platform": "GC"},
     {"game": "Final Fantasy IV: Free Enterprise", "stability": "Stable", "pr_status": "In Review", "platform": "SNES"},
+    {"game": "Final Fantasy Resonance", "stability": "Unstable", "pr_status": "Not PRing"},
     {"game": "Final Fantasy Tactics A2: Grimoire of the Rift", "stability": "Stable", "platform": "DS"},
     {"game": "Final Fantasy Tactics Advance", "stability": "Stable", "platform": "GBA"},
     {"game": "Final Fantasy Tactics Ivalice Island", "list": "index", "repo": "Rosalie-A/Archipelago", "links": ["https://github.com/Rosalie-A/Archipelago/releases"], "platform": "PSX"},

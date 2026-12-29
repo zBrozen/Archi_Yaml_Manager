@@ -270,9 +270,9 @@
    {
     "page": "https://github.com/EvilGod50/crash2-ap-tracker/releases/latest",
     "repo": "EvilGod50/crash2-ap-tracker",
-    "tag": "0.5.2",
+    "tag": "0.5.3",
     "asset": "crash2-ap-tracker.zip",
-    "url": "https://github.com/EvilGod50/crash2-ap-tracker/releases/download/0.5.2/crash2-ap-tracker.zip"
+    "url": "https://github.com/EvilGod50/crash2-ap-tracker/releases/download/0.5.3/crash2-ap-tracker.zip"
    }
   ],
   "Crystalis": [
@@ -641,9 +641,9 @@
    {
     "page": "https://github.com/blakelmenakle/KNiDL-Poptracker/releases",
     "repo": "blakelmenakle/KNiDL-Poptracker",
-    "tag": "v0.1.0",
-    "asset": "KNIDL-Poptracker-v-0.1.0.zip",
-    "url": "https://github.com/blakelmenakle/KNiDL-Poptracker/releases/download/v0.1.0/KNIDL-Poptracker-v-0.1.0.zip"
+    "tag": "v0.2.0",
+    "asset": "KNiDL-Poptracker-v-0-2-0.zip",
+    "url": "https://github.com/blakelmenakle/KNiDL-Poptracker/releases/download/v0.2.0/KNiDL-Poptracker-v-0-2-0.zip"
    }
   ],
   "Kirby's Dream Land 3": [
