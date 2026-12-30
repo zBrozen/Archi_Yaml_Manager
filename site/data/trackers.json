@@ -614,9 +614,9 @@
    {
     "page": "https://github.com/z3xox/kh3-archipelago-poptracker/releases/latest",
     "repo": "z3xox/kh3-archipelago-poptracker",
-    "tag": "v1.2.1",
-    "asset": "kh3-archipelago-poptracker-v1.2.1.zip",
-    "url": "https://github.com/z3xox/kh3-archipelago-poptracker/releases/download/v1.2.1/kh3-archipelago-poptracker-v1.2.1.zip"
+    "tag": "v1.3.0",
+    "asset": "kh3-archipelago-poptracker-v1.3.0.zip",
+    "url": "https://github.com/z3xox/kh3-archipelago-poptracker/releases/download/v1.3.0/kh3-archipelago-poptracker-v1.3.0.zip"
    }
   ],
   "Kirby 64 - The Crystal Shards": [
@@ -770,6 +770,12 @@
     "tag": "v0.0.2.4",
     "asset": "megaman3-ap-poptracker.zip",
     "url": "https://github.com/drothe/megaman3-ap-poptracker/releases/download/v0.0.2.4/megaman3-ap-poptracker.zip"
+   }
+  ],
+  "Mega Man 4": [
+   {
+    "page": "https://github.com/Seatori/MM4-AP-poptracker-pack/releases/latest",
+    "repo": "Seatori/MM4-AP-poptracker-pack"
    }
   ],
   "Mega Man Battle Network 3": [
