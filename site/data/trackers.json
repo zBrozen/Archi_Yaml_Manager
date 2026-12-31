@@ -1401,6 +1401,15 @@
     "page": "https://www.google.com/url?q=https://github.com/JAHapner01/Grinch-AP-Tracker/releases/latest&sa=D&source=editors&ust=1775835197578395&usg=AOvVaw3cLg7ZDJAc2K_0T7R4ZT7b"
    }
   ],
+  "The Legend of Dragoon": [
+   {
+    "page": "https://github.com/fanglavitz/lodtracker/releases/latest",
+    "repo": "fanglavitz/lodtracker",
+    "tag": "0.1.2",
+    "asset": "lodtracker-v0.1.2.zip",
+    "url": "https://github.com/fanglavitz/lodtracker/releases/download/0.1.2/lodtracker-v0.1.2.zip"
+   }
+  ],
   "The Legend of Zelda": [
    {
     "page": "https://github.com/Br00ty/tloz_brooty/releases/latest",
@@ -1658,9 +1667,9 @@
    {
     "page": "https://github.com/kumquat-ir/vsr-tracker/releases",
     "repo": "kumquat-ir/vsr-tracker",
-    "tag": "1.0.1",
-    "asset": "vsr-tracker-1.0.1.zip",
-    "url": "https://github.com/kumquat-ir/vsr-tracker/releases/download/1.0.1/vsr-tracker-1.0.1.zip"
+    "tag": "1.1.0",
+    "asset": "vsr-tracker-1.1.0.zip",
+    "url": "https://github.com/kumquat-ir/vsr-tracker/releases/download/1.1.0/vsr-tracker-1.1.0.zip"
    }
   ],
   "VVVVVV": [
