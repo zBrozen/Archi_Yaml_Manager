@@ -557,8 +557,9 @@ mise à jour collecte les objets reçus et demande à Archipelago les lieux atte
 L'adresse est `https://<utilisateur>.github.io/<dépôt>/`.
 
 Le même workflow publie aussi le site sur Cloudflare (fichiers statiques, [`hosting/wrangler.toml`](hosting/wrangler.toml)),
-à l'adresse <https://archi.brozen.fr>. Il utilise les secrets `CLOUDFLARE_API_TOKEN` et `CLOUDFLARE_ACCOUNT_ID` du service
-des rooms ; le jeton doit aussi avoir accès à la zone du domaine (*Zone → Workers Routes → Edit* sur `brozen.fr`).
+à l'adresse <https://archi.brozen.fr>. Le domaine n'est pas sur le même compte Cloudflare que le service des rooms : le
+site a donc ses propres secrets, `SITE_CLOUDFLARE_API_TOKEN` (modèle « Edit Cloudflare Workers », avec la zone
+`brozen.fr`) et `SITE_CLOUDFLARE_ACCOUNT_ID`. Sans eux, seul GitHub Pages est publié.
 Cloudflare crée l'enregistrement DNS et le certificat.
 
 Les deux adresses ne partagent pas ce que le navigateur garde (YAML, favoris, pêche, accès aux rooms) : ne pas
