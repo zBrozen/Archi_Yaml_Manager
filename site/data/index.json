@@ -1,6 +1,6 @@
 {
  "ap_version": "0.6.8",
- "generated_at": "2026-12-16T01:04:08+00:00",
+ "generated_at": "2027-01-01T22:06:33+00:00",
  "games": [
   {
    "game": "'Weird Al' Yankovic Discography",
@@ -139,7 +139,7 @@
    "file": "games/a-little-to-the-left.json",
    "source": "custom",
    "apworld": "alttl.apworld",
-   "world_version": "1.0.2",
+   "world_version": "1.0.3",
    "guides": "guides/a-little-to-the-left.json",
    "sheet": {
     "game": "A Little to the Left",
@@ -208,7 +208,7 @@
    "file": "games/age-of-empires-ii-definitive-edition.json",
    "source": "custom",
    "apworld": "age2de.apworld",
-   "world_version": "0.3.0",
+   "world_version": "0.3.1",
    "guides": "guides/age-of-empires-ii-definitive-edition.json",
    "sheet": {
     "game": "Age of Empires II: Definitive Edition",
@@ -221,7 +221,7 @@
    "file": "games/age-of-mythology-retold.json",
    "source": "custom",
    "apworld": "aom.apworld",
-   "world_version": "1.3.7",
+   "world_version": "1.4.3",
    "guides": "guides/age-of-mythology-retold.json",
    "sheet": {
     "game": "Age of Mythology: Retold",
@@ -247,7 +247,7 @@
    "file": "games/alabaster-dawn.json",
    "source": "custom",
    "apworld": "alabaster_dawn.apworld",
-   "world_version": "0.3.1",
+   "world_version": "0.3.3",
    "guides": "guides/alabaster-dawn.json",
    "sheet": {
     "game": "Alabaster Dawn",
@@ -260,7 +260,7 @@
    "file": "games/alundra.json",
    "source": "custom",
    "apworld": "alundra.apworld",
-   "world_version": "0.3.0",
+   "world_version": "0.4.0",
    "guides": "guides/alundra.json",
    "sheet": {
     "game": "Alundra",
@@ -316,7 +316,7 @@
    "file": "games/animal-crossing.json",
    "source": "custom",
    "apworld": "animal_crossing.apworld",
-   "world_version": "0.6.0",
+   "world_version": "0.7.0",
    "guides": "guides/animal-crossing.json",
    "sheet": {
     "game": "Animal Crossing (GameCube)",
@@ -328,7 +328,7 @@
    "file": "games/animal-well.json",
    "source": "custom",
    "apworld": "animal_well.apworld",
-   "world_version": "0.5.6",
+   "world_version": "0.5.7",
    "guides": "guides/animal-well.json",
    "sheet": {
     "game": "ANIMAL WELL",
@@ -364,15 +364,15 @@
    }
   },
   {
-   "game": "Another Crabs Treasure",
-   "file": "games/another-crabs-treasure.json",
+   "game": "Another Crab's Treasure",
+   "file": "games/another-crab-s-treasure.json",
    "source": "custom",
    "apworld": "another_crab.apworld",
-   "world_version": null,
-   "guides": "guides/another-crabs-treasure.json",
+   "world_version": "0.6.0",
+   "guides": "guides/another-crab-s-treasure.json",
    "sheet": {
     "game": "Another Crab's Treasure",
-    "stability": "Unstable",
+    "stability": "Stable",
     "platform": "PC"
    }
   },
@@ -528,7 +528,7 @@
    "file": "games/archipeladoku.json",
    "source": "custom",
    "apworld": "archipeladoku.apworld",
-   "world_version": "2026.11.23",
+   "world_version": "2026.12.22",
    "guides": "guides/archipeladoku.json",
    "sheet": {
     "game": "Archipeladoku (Sudoku)",
@@ -659,7 +659,7 @@
    "file": "games/baba-is-you.json",
    "source": "custom",
    "apworld": "baba_is_you.apworld",
-   "world_version": "0.3.5",
+   "world_version": "0.3.6",
    "guides": "guides/baba-is-you.json",
    "sheet": {
     "game": "Baba Is You",
@@ -826,7 +826,7 @@
    "file": "games/big-walk.json",
    "source": "custom",
    "apworld": "bigwalk.apworld",
-   "world_version": "1.0.15",
+   "world_version": "1.2.0",
    "guides": "guides/big-walk.json",
    "sheet": {
     "game": "Big Walk",
@@ -941,7 +941,7 @@
    "file": "games/blasphemous-2.json",
    "source": "custom",
    "apworld": "blasphemous2.apworld",
-   "world_version": "1.3.0",
+   "world_version": "1.3.3",
    "guides": "guides/blasphemous-2.json",
    "sheet": {
     "game": "Blasphemous II",
@@ -961,6 +961,19 @@
     "game": "Blender",
     "stability": "Unstable",
     "platform": "PC"
+   }
+  },
+  {
+   "game": "blinx",
+   "file": "games/blinx.json",
+   "source": "custom",
+   "apworld": "blinx.apworld",
+   "world_version": "1.0.0",
+   "guides": "guides/blinx.json",
+   "sheet": {
+    "game": "Blinx",
+    "playable": "unofficial",
+    "list": "index"
    }
   },
   {
@@ -1021,7 +1034,7 @@
    "file": "games/blue-prince.json",
    "source": "custom",
    "apworld": "blueprince.apworld",
-   "world_version": "0.2.0",
+   "world_version": "0.2.2",
    "guides": "guides/blue-prince.json",
    "sheet": {
     "game": "Blue Prince",
@@ -1068,7 +1081,7 @@
    "file": "games/bomberman-land-touch-2.json",
    "source": "custom",
    "apworld": "bomberman_land_2.apworld",
-   "world_version": "0.0.1",
+   "world_version": "1.1.0",
    "guides": "guides/bomberman-land-touch-2.json",
    "sheet": {
     "game": "Bomberman Land Touch! 2",
@@ -1137,7 +1150,7 @@
    "file": "games/brotato.json",
    "source": "custom",
    "apworld": "brotato.apworld",
-   "world_version": "0.18.1",
+   "world_version": "0.18.2",
    "guides": "guides/brotato.json",
    "sheet": {
     "game": "Brotato",
@@ -1150,7 +1163,7 @@
    "file": "games/bubble-bobble.json",
    "source": "custom",
    "apworld": "bubblebobble.apworld",
-   "world_version": "1.2.7",
+   "world_version": "1.2.9",
    "guides": "guides/bubble-bobble.json",
    "sheet": {
     "game": "Bubble Bobble",
@@ -1275,7 +1288,7 @@
    "file": "games/c-c-reloaded.json",
    "source": "custom",
    "apworld": "cnc_reloaded.apworld",
-   "world_version": "2.7.0",
+   "world_version": "3.0.0",
    "guides": "guides/c-c-reloaded.json",
    "sheet": {
     "game": "C&C Reloaded",
@@ -1288,7 +1301,7 @@
    "file": "games/candy-box-2.json",
    "source": "custom",
    "apworld": "candybox2.apworld",
-   "world_version": "1.20261104.1",
+   "world_version": "1.20261216.2",
    "guides": "guides/candy-box-2.json",
    "sheet": {
     "game": "Candy Box 2",
@@ -1382,7 +1395,7 @@
    "file": "games/castlevania-lords-of-shadow.json",
    "source": "custom",
    "apworld": "los.apworld",
-   "world_version": "0.7.7",
+   "world_version": "0.7.8",
    "guides": "guides/castlevania-lords-of-shadow.json",
    "sheet": {
     "game": "Castlevania: Lords of Shadow",
@@ -1408,7 +1421,7 @@
    "file": "games/casualties-unknown.json",
    "source": "custom",
    "apworld": "casualtiesunknown.apworld",
-   "world_version": "0.14.0",
+   "world_version": "0.14.1",
    "guides": "guides/casualties-unknown.json",
    "sheet": {
     "game": "Casualties: Unknown (Scav Prototype Demo)",
@@ -1484,6 +1497,21 @@
     "stability": "Unstable",
     "pr_status": "Not PRing",
     "platform": "PICO-8"
+   }
+  },
+  {
+   "game": "Celeste: Strawberry Jam",
+   "file": "games/celeste-strawberry-jam.json",
+   "source": "custom",
+   "apworld": "strawberry_jam.apworld",
+   "world_version": "0.7.3",
+   "guides": "guides/celeste-strawberry-jam.json",
+   "sheet": {
+    "game": "Celeste: Strawberry Jam",
+    "stability": "Unstable",
+    "pr_status": "Not PRing",
+    "playable": "unofficial",
+    "platform": "PC"
    }
   },
   {
@@ -1855,7 +1883,7 @@
    "file": "games/crash-bandicoot-3-warped.json",
    "source": "custom",
    "apworld": "crash3.apworld",
-   "world_version": "0.1.0",
+   "world_version": "0.3.0",
    "guides": "guides/crash-bandicoot-3-warped.json",
    "sheet": {
     "game": "Crash Bandicoot 3: Warped",
@@ -1869,7 +1897,7 @@
    "file": "games/crash-bandicoot-n-sane-trilogy.json",
    "source": "custom",
    "apworld": "crash_nst.apworld",
-   "world_version": "1.1.0",
+   "world_version": "1.1.1",
    "guides": "guides/crash-bandicoot-n-sane-trilogy.json",
    "sheet": {
     "game": "Crash Bandicoot N. Sane Trilogy",
@@ -2036,7 +2064,7 @@
    "file": "games/crystal-project.json",
    "source": "custom",
    "apworld": "crystal_project.apworld",
-   "world_version": "0.19.0",
+   "world_version": "0.20.0",
    "guides": "guides/crystal-project.json",
    "sheet": {
     "game": "Crystal Project",
@@ -2063,7 +2091,7 @@
    "file": "games/cult-of-the-lamb.json",
    "source": "custom",
    "apworld": "cult_of_the_lamb.apworld",
-   "world_version": "0.10.1",
+   "world_version": "0.10.2",
    "guides": "guides/cult-of-the-lamb.json",
    "sheet": {
     "game": "Cult of the Lamb",
@@ -2166,7 +2194,7 @@
    "file": "games/dark-souls-remastered.json",
    "source": "custom",
    "apworld": "dsr.apworld",
-   "world_version": "0.3.2",
+   "world_version": "0.3.3",
    "guides": "guides/dark-souls-remastered.json",
    "sheet": {
     "game": "Dark Souls Remastered",
@@ -2220,7 +2248,7 @@
    "file": "games/dead-rising-deluxe-remaster.json",
    "source": "custom",
    "apworld": "drdr.apworld",
-   "world_version": "1.1.1",
+   "world_version": "2.0.2",
    "guides": "guides/dead-rising-deluxe-remaster.json",
    "sheet": {
     "game": "Dead Rising Deluxe Remastered",
@@ -2273,7 +2301,7 @@
    "file": "games/death-s-door.json",
    "source": "custom",
    "apworld": "deaths_door.apworld",
-   "world_version": "0.5.0",
+   "world_version": "0.5.8",
    "guides": "guides/death-s-door.json",
    "sheet": {
     "game": "Death's Door",
@@ -2375,7 +2403,7 @@
    "file": "games/dicey-dungeons.json",
    "source": "custom",
    "apworld": "diceydungeons.apworld",
-   "world_version": "0.8.0",
+   "world_version": "0.8.4",
    "guides": "guides/dicey-dungeons.json",
    "sheet": {
     "game": "Dicey Dungeons",
@@ -2513,7 +2541,7 @@
    "file": "games/doom-eternal.json",
    "source": "custom",
    "apworld": "doometernal.apworld",
-   "world_version": "0.8.1",
+   "world_version": "0.9.1",
    "guides": "guides/doom-eternal.json",
    "sheet": {
     "game": "DOOM Eternal",
@@ -2595,6 +2623,21 @@
    "sheet": {
     "game": "Dr. Mario",
     "platform": "NES",
+    "list": "index"
+   }
+  },
+  {
+   "game": "Dr. Robotnik's Ring Racers",
+   "file": "games/dr-robotnik-s-ring-racers.json",
+   "source": "custom",
+   "apworld": "ringracers.apworld",
+   "world_version": "0.1.4",
+   "guides": "guides/dr-robotnik-s-ring-racers.json",
+   "sheet": {
+    "game": "Dr. Robotnik's Ring Racers",
+    "stability": "Stable",
+    "playable": "unofficial",
+    "platform": "PC",
     "list": "index"
    }
   },
@@ -2756,7 +2799,7 @@
    "file": "games/dungeon-defenders.json",
    "source": "custom",
    "apworld": "dungeon_defenders.apworld",
-   "world_version": "0.8.4",
+   "world_version": "0.8.5",
    "guides": "guides/dungeon-defenders.json",
    "sheet": {
     "game": "Dungeon Defenders",
@@ -2895,7 +2938,7 @@
    "file": "games/equilinox.json",
    "source": "custom",
    "apworld": "equilinox.apworld",
-   "world_version": "0.2.2",
+   "world_version": "0.3.0",
    "guides": "guides/equilinox.json",
    "sheet": {
     "game": "Equilinox",
@@ -3126,6 +3169,19 @@
    "guides": "guides/final-fantasy-mystic-quest.json"
   },
   {
+   "game": "Final Fantasy Resonance",
+   "file": "games/final-fantasy-resonance.json",
+   "source": "custom",
+   "apworld": "ff_resonance.apworld",
+   "world_version": "1.1.7",
+   "guides": "guides/final-fantasy-resonance.json",
+   "sheet": {
+    "game": "Final Fantasy Resonance",
+    "stability": "Unstable",
+    "pr_status": "Not PRing"
+   }
+  },
+  {
    "game": "Final Fantasy Tactics Ivalice Island",
    "file": "games/final-fantasy-tactics-ivalice-island.json",
    "source": "custom",
@@ -3198,7 +3254,7 @@
    "file": "games/final-fantasy-xiv.json",
    "source": "custom",
    "apworld": "ffxiv.apworld",
-   "world_version": "0.32.0",
+   "world_version": "0.32.1",
    "guides": "guides/final-fantasy-xiv.json",
    "sheet": {
     "game": "Final Fantasy XIV",
@@ -3615,8 +3671,7 @@
    "guides": "guides/grand-theft-auto-v.json",
    "sheet": {
     "game": "Grand Theft Auto 5",
-    "adult": true,
-    "playable": "after_dark",
+    "playable": "unofficial",
     "platform": "PC",
     "list": "index"
    }
@@ -3827,7 +3882,7 @@
    "file": "games/hammerwatch.json",
    "source": "custom",
    "apworld": "hammerwatch.apworld",
-   "world_version": "4.1.4",
+   "world_version": "4.1.5",
    "guides": "guides/hammerwatch.json",
    "sheet": {
     "game": "Hammerwatch",
@@ -4008,7 +4063,7 @@
    "file": "games/holocure.json",
    "source": "custom",
    "apworld": "holocure.apworld",
-   "world_version": "0.2.5",
+   "world_version": "0.2.9",
    "guides": "guides/holocure.json",
    "sheet": {
     "game": "HoloCure - Save the Fans!",
@@ -4033,7 +4088,7 @@
    "file": "games/homura-hime.json",
    "source": "custom",
    "apworld": "homura_hime.apworld",
-   "world_version": "0.4.6",
+   "world_version": "0.5.0",
    "guides": "guides/homura-hime.json",
    "sheet": {
     "game": "Homura-Hime",
@@ -4071,7 +4126,7 @@
    "file": "games/hot-lava.json",
    "source": "custom",
    "apworld": "hot_lava.apworld",
-   "world_version": "0.1.0",
+   "world_version": "0.2.0",
    "guides": "guides/hot-lava.json",
    "sheet": {
     "game": "Hot Lava",
@@ -4176,7 +4231,7 @@
    "file": "games/hyrule-warriors-age-of-calamity.json",
    "source": "custom",
    "apworld": "hyrule_warriors_aoc.apworld",
-   "world_version": "0.9.99",
+   "world_version": "0.9.106",
    "guides": "guides/hyrule-warriors-age-of-calamity.json",
    "sheet": {
     "game": "Hyrule Warriors: Age of Calamity",
@@ -4278,7 +4333,7 @@
    "file": "games/insaniquarium-deluxe.json",
    "source": "custom",
    "apworld": "insaniquarium.apworld",
-   "world_version": "0.3.1",
+   "world_version": "0.3.2",
    "guides": "guides/insaniquarium-deluxe.json",
    "sheet": {
     "game": "Insaniquarium Deluxe",
@@ -4293,6 +4348,19 @@
    "apworld": null,
    "world_version": null,
    "guides": "guides/inscryption.json"
+  },
+  {
+   "game": "Interactive Buddy",
+   "file": "games/interactive-buddy.json",
+   "source": "custom",
+   "apworld": "interactive_buddy.apworld",
+   "world_version": "0.1.0",
+   "guides": "guides/interactive-buddy.json",
+   "sheet": {
+    "game": "Interactive Buddy",
+    "playable": "unofficial",
+    "list": "index"
+   }
   },
   {
    "game": "Into the Breach",
@@ -4555,7 +4623,7 @@
    "file": "games/kingdom-hearts-iii.json",
    "source": "custom",
    "apworld": "kh3.apworld",
-   "world_version": "2.1.3",
+   "world_version": "2.3.3",
    "guides": "guides/kingdom-hearts-iii.json",
    "sheet": {
     "game": "Kingdom Hearts III",
@@ -4583,12 +4651,12 @@
    "file": "games/kirby-the-amazing-mirror.json",
    "source": "custom",
    "apworld": "kirbyam.apworld",
-   "world_version": "0.6.0",
+   "world_version": "1.0.1",
    "guides": "guides/kirby-the-amazing-mirror.json",
    "sheet": {
     "game": "Kirby & The Amazing Mirror",
-    "stability": "Unstable",
-    "platform": "GBA"
+    "platform": "GBA",
+    "list": "index"
    }
   },
   {
@@ -4609,7 +4677,7 @@
    "file": "games/kirby-nightmare-in-dream-land.json",
    "source": "custom",
    "apworld": "kirbynidl.apworld",
-   "world_version": null,
+   "world_version": "0.2.0",
    "guides": "guides/kirby-nightmare-in-dream-land.json",
    "sheet": {
     "game": "Kirby: Nightmare in Dream Land",
@@ -4637,7 +4705,7 @@
    "file": "games/kirby-super-star-ultra.json",
    "source": "custom",
    "apworld": "kssu.apworld",
-   "world_version": "0.2.21",
+   "world_version": "0.3.0",
    "guides": "guides/kirby-super-star-ultra.json",
    "sheet": {
     "game": "Kirby Super Star Ultra",
@@ -4669,11 +4737,24 @@
    }
   },
   {
+   "game": "La-Mulana",
+   "file": "games/la-mulana.json",
+   "source": "custom",
+   "apworld": "lamulana.apworld",
+   "world_version": null,
+   "guides": "guides/la-mulana.json",
+   "sheet": {
+    "game": "La-Mulana",
+    "stability": "Unstable",
+    "platform": "PC"
+   }
+  },
+  {
    "game": "La-Mulana 2",
    "file": "games/la-mulana-2.json",
    "source": "custom",
    "apworld": "lamulana2.apworld",
-   "world_version": "1.1.3",
+   "world_version": "1.2.0",
    "guides": "guides/la-mulana-2.json",
    "sheet": {
     "game": "La-Mulana 2",
@@ -4686,7 +4767,7 @@
    "file": "games/laika-aged-through-blood.json",
    "source": "custom",
    "apworld": "laika_aged_through_blood.apworld",
-   "world_version": "0.1.7",
+   "world_version": "0.1.8",
    "guides": "guides/laika-aged-through-blood.json",
    "sheet": {
     "game": "Laika: Aged Through Blood",
@@ -4797,7 +4878,7 @@
    "file": "games/lethal-crisis.json",
    "source": "custom",
    "apworld": "lethalcrisis.apworld",
-   "world_version": "0.1.0",
+   "world_version": "0.3.0",
    "guides": "guides/lethal-crisis.json",
    "sheet": {
     "game": "Lethal Crisis",
@@ -4945,7 +5026,7 @@
    "file": "games/love-live-school-idol-festival.json",
    "source": "custom",
    "apworld": "llsif.apworld",
-   "world_version": "0.2.0",
+   "world_version": "0.3.0",
    "guides": "guides/love-live-school-idol-festival.json",
    "sheet": {
     "game": "Love Live! School idol festival",
@@ -5089,7 +5170,7 @@
    "file": "games/marble-it-up-ultra.json",
    "source": "custom",
    "apworld": "miuultra.apworld",
-   "world_version": "0.3.0",
+   "world_version": "0.4.1",
    "guides": "guides/marble-it-up-ultra.json",
    "sheet": {
     "game": "Marble It Up! Ultra",
@@ -5137,7 +5218,7 @@
    "file": "games/mario-golf-64.json",
    "source": "custom",
    "apworld": "mario_golf_64.apworld",
-   "world_version": null,
+   "world_version": "0.2.0",
    "guides": "guides/mario-golf-64.json",
    "sheet": {
     "game": "Mario Golf 64",
@@ -5335,7 +5416,7 @@
    "guides": "guides/mega-man-11.json",
    "sheet": {
     "game": "Mega Man 1",
-    "stability": "Unstable",
+    "stability": "Stable",
     "platform": "NES"
    }
   },
@@ -5387,7 +5468,7 @@
    "file": "games/mega-man-x4.json",
    "source": "custom",
    "apworld": "mmx4.apworld",
-   "world_version": "0.1.4",
+   "world_version": "0.2.0",
    "guides": "guides/mega-man-x4.json",
    "sheet": {
     "game": "Mega Man X4",
@@ -5400,7 +5481,7 @@
    "file": "games/mega-man-zero-3.json",
    "source": "custom",
    "apworld": "mmzero3.apworld",
-   "world_version": "0.5.0",
+   "world_version": "0.5.1",
    "guides": "guides/mega-man-zero-3.json",
    "sheet": {
     "game": "Mega Man Zero 3",
@@ -5491,7 +5572,7 @@
    "file": "games/mental-omega.json",
    "source": "custom",
    "apworld": "mental_omega.apworld",
-   "world_version": "1.54.0",
+   "world_version": "1.57.0",
    "guides": "guides/mental-omega.json",
    "sheet": {
     "game": "Command & Conquer: Mental Omega",
@@ -5740,7 +5821,7 @@
    "file": "games/minishoot-adventures.json",
    "source": "custom",
    "apworld": "minishoot.apworld",
-   "world_version": "0.6.0",
+   "world_version": "0.7.0",
    "guides": "guides/minishoot-adventures.json",
    "sheet": {
     "game": "Minishoot' Adventures",
@@ -5799,18 +5880,6 @@
    }
   },
   {
-   "game": "MONOMOON",
-   "file": "games/monomoon.json",
-   "source": "custom",
-   "apworld": "monomoon.apworld",
-   "world_version": "0.1.4",
-   "guides": "guides/monomoon.json",
-   "sheet": {
-    "game": "MONOMOON",
-    "stability": "Unstable"
-   }
-  },
-  {
    "game": "Monster Hunter Freedom Unite",
    "file": "games/monster-hunter-freedom-unite.json",
    "source": "custom",
@@ -5841,7 +5910,7 @@
    "file": "games/monster-hunter-rise.json",
    "source": "custom",
    "apworld": "mhrise.apworld",
-   "world_version": "0.5.6",
+   "world_version": "0.5.7",
    "guides": "guides/monster-hunter-rise.json",
    "sheet": {
     "game": "Monster Hunter Rise",
@@ -5980,7 +6049,7 @@
    "file": "games/neo-the-world-ends-with-you.json",
    "source": "custom",
    "apworld": "neotwewy.apworld",
-   "world_version": "0.1.0",
+   "world_version": "0.2.0",
    "guides": "guides/neo-the-world-ends-with-you.json",
    "sheet": {
     "game": "NEO: The World Ends with You",
@@ -6005,11 +6074,11 @@
    "file": "games/new-super-mario-bros-ds.json",
    "source": "custom",
    "apworld": "nsmbds.apworld",
-   "world_version": "0.5.3",
+   "world_version": "0.6.2",
    "guides": "guides/new-super-mario-bros-ds.json",
    "sheet": {
     "game": "New Super Mario Bros DS",
-    "stability": "Unstable",
+    "stability": "Stable",
     "platform": "DS"
    }
   },
@@ -6031,7 +6100,7 @@
    "file": "games/nine-sols.json",
    "source": "custom",
    "apworld": "nine_sols.apworld",
-   "world_version": "0.7.4",
+   "world_version": "1.0.0",
    "guides": "guides/nine-sols.json",
    "sheet": {
     "game": "Nine Sols",
@@ -6532,6 +6601,18 @@
    }
   },
   {
+   "game": "Parkitect",
+   "file": "games/parkitect.json",
+   "source": "custom",
+   "apworld": "parkitect.apworld",
+   "world_version": "1.7.0",
+   "guides": "guides/parkitect.json",
+   "sheet": {
+    "game": "Parkitect",
+    "stability": "Stable"
+   }
+  },
+  {
    "game": "Path of Exile",
    "file": "games/path-of-exile.json",
    "source": "custom",
@@ -6540,7 +6621,7 @@
    "guides": "guides/path-of-exile.json",
    "sheet": {
     "game": "Path of Exile",
-    "stability": "Stable",
+    "stability": "Unstable",
     "pr_status": "Not PRing",
     "adult": true,
     "playable": "after_dark"
@@ -6608,7 +6689,7 @@
    "file": "games/perfect-dark.json",
    "source": "custom",
    "apworld": "perfect_dark.apworld",
-   "world_version": "0.8.0",
+   "world_version": "0.8.3",
    "guides": "guides/perfect-dark.json",
    "sheet": {
     "game": "Perfect Dark",
@@ -6642,6 +6723,18 @@
     "game": "Persona 5 Royal (luigiarc)",
     "stability": "Unstable",
     "pr_status": "Not PRing"
+   }
+  },
+  {
+   "game": "PGA TOUR 2K23",
+   "file": "games/pga-tour-2k23.json",
+   "source": "custom",
+   "apworld": "pga2k23.apworld",
+   "world_version": "0.5.0",
+   "guides": "guides/pga-tour-2k23.json",
+   "sheet": {
+    "game": "PGA TOUR 2K23",
+    "stability": "Unstable"
    }
   },
   {
@@ -6857,7 +6950,7 @@
    "file": "games/pokemon-black-and-white.json",
    "source": "custom",
    "apworld": "pokemon_bw.apworld",
-   "world_version": "0.4.10",
+   "world_version": "0.4.12",
    "guides": "guides/pokemon-black-and-white.json",
    "sheet": {
     "game": "Pokémon Black and White",
@@ -6870,7 +6963,7 @@
    "file": "games/pokemon-crystal.json",
    "source": "custom",
    "apworld": "pokemon_crystal.apworld",
-   "world_version": "6.0.7",
+   "world_version": "6.0.11",
    "guides": "guides/pokemon-crystal.json",
    "sheet": {
     "game": "Pokémon Crystal",
@@ -6892,7 +6985,7 @@
    "file": "games/pokemon-firered-and-leafgreen.json",
    "source": "custom",
    "apworld": "pokemon_frlg.apworld",
-   "world_version": "1.1.5",
+   "world_version": "1.1.6",
    "guides": "guides/pokemon-firered-and-leafgreen.json",
    "sheet": {
     "game": "Pokémon FireRed and LeafGreen",
@@ -7131,6 +7224,20 @@
    }
   },
   {
+   "game": "Pronoun Palace",
+   "file": "games/pronoun-palace.json",
+   "source": "custom",
+   "apworld": "pronoun_palace.apworld",
+   "world_version": "0.1.0",
+   "guides": "guides/pronoun-palace.json",
+   "sheet": {
+    "game": "Pronoun Palace",
+    "stability": "Unstable",
+    "pr_status": "Not PRing",
+    "adult": true
+   }
+  },
+  {
    "game": "Pseudoregalia",
    "file": "games/pseudoregalia.json",
    "source": "custom",
@@ -7179,6 +7286,7 @@
    "sheet": {
     "game": "Puzzle Bobble 4",
     "stability": "Unstable",
+    "pr_status": "Not PRing",
     "platform": "PSX"
    }
   },
@@ -7247,9 +7355,9 @@
    "world_version": "1.10.0",
    "guides": "guides/quest-64-recompiled.json",
    "sheet": {
-    "game": "Quest 64 (Recomp)",
-    "stability": "Unstable",
-    "pr_status": "Not PRing"
+    "game": "Quest 64 Recompiled",
+    "platform": "PC/N64",
+    "list": "index"
    }
   },
   {
@@ -7330,7 +7438,7 @@
    "file": "games/ratchet-clank-size-matters.json",
    "source": "custom",
    "apworld": "rac_size_matters.apworld",
-   "world_version": "0.7.0",
+   "world_version": "0.7.2",
    "guides": "guides/ratchet-clank-size-matters.json",
    "sheet": {
     "game": "Ratchet & Clank: Size Matters",
@@ -7356,7 +7464,7 @@
    "file": "games/ratchet-and-clank-3.json",
    "source": "custom",
    "apworld": "rac3.apworld",
-   "world_version": "0.8.1",
+   "world_version": "0.8.3",
    "guides": "guides/ratchet-and-clank-3.json",
    "sheet": {
     "game": "Ratchet & Clank 3: Up Your Arsenal",
@@ -7439,7 +7547,7 @@
    "file": "games/refunct.json",
    "source": "custom",
    "apworld": "refunct.apworld",
-   "world_version": "2.0.0",
+   "world_version": "2.2.0",
    "guides": "guides/refunct.json",
    "sheet": {
     "game": "Refunct",
@@ -7537,7 +7645,7 @@
    "file": "games/rift-of-the-necrodancer.json",
    "source": "custom",
    "apworld": "rotn.apworld",
-   "world_version": "1.1.0",
+   "world_version": "2.2.3",
    "guides": "guides/rift-of-the-necrodancer.json",
    "sheet": {
     "game": "Rift of the Necrodancer",
@@ -7771,7 +7879,7 @@
    "file": "games/schedule-i.json",
    "source": "custom",
    "apworld": "schedule_I.apworld",
-   "world_version": "3.6.6",
+   "world_version": "3.6.7",
    "guides": "guides/schedule-i.json",
    "sheet": {
     "game": "Schedule I",
@@ -7787,7 +7895,7 @@
    "file": "games/scooby-doo-night-of-100-frights.json",
    "source": "custom",
    "apworld": "no100f.apworld",
-   "world_version": "1.4.3",
+   "world_version": "1.5.0",
    "guides": "guides/scooby-doo-night-of-100-frights.json",
    "sheet": {
     "game": "Scooby-Doo! Night of 100 Frights",
@@ -7970,7 +8078,7 @@
    "file": "games/shape-of-dreams.json",
    "source": "custom",
    "apworld": "shape_of_dreams.apworld",
-   "world_version": "0.6.2",
+   "world_version": "0.6.3",
    "guides": "guides/shape-of-dreams.json",
    "sheet": {
     "game": "Shape of Dreams",
@@ -8141,7 +8249,7 @@
    "sheet": {
     "game": "Skul: The Hero Slayer",
     "stability": "Stable",
-    "pr_status": "Not PRing"
+    "list": "index"
    }
   },
   {
@@ -8215,7 +8323,7 @@
    "file": "games/slime-rancher-2.json",
    "source": "custom",
    "apworld": "slime_rancher_2.apworld",
-   "world_version": "0.17.1",
+   "world_version": "0.18.0",
    "guides": "guides/slime-rancher-2.json",
    "sheet": {
     "game": "Slime Rancher 2",
@@ -8356,7 +8464,7 @@
    "file": "games/sonic-3-knuckles.json",
    "source": "custom",
    "apworld": "s3k.apworld",
-   "world_version": "0.2.1",
+   "world_version": "0.3.0",
    "guides": "guides/sonic-3-knuckles.json",
    "sheet": {
     "game": "Sonic 3 & Knuckles",
@@ -8427,7 +8535,7 @@
    "file": "games/sonic-colours-wii.json",
    "source": "custom",
    "apworld": "sonic_colours_wii.apworld",
-   "world_version": "0.2.3",
+   "world_version": "0.3.0",
    "guides": "guides/sonic-colours-wii.json",
    "sheet": {
     "game": "Sonic Colors (Wii)",
@@ -8881,7 +8989,7 @@
    "file": "games/stray.json",
    "source": "custom",
    "apworld": "stray.apworld",
-   "world_version": "0.0.4",
+   "world_version": "0.0.5",
    "guides": "guides/stray.json",
    "sheet": {
     "game": "Stray",
@@ -9232,7 +9340,7 @@
    "file": "games/taylor-swift-discography.json",
    "source": "custom",
    "apworld": "taylorswift.apworld",
-   "world_version": "1.3.0",
+   "world_version": "1.5.0",
    "guides": "guides/taylor-swift-discography.json",
    "sheet": {
     "game": "Taylor Swift Discography",
@@ -9271,7 +9379,7 @@
    "file": "games/team-fortress-2-mann-vs-machine.json",
    "source": "custom",
    "apworld": "tf2_mvm.apworld",
-   "world_version": "1.18.14",
+   "world_version": "1.18.17",
    "guides": "guides/team-fortress-2-mann-vs-machine.json",
    "sheet": {
     "game": "Team Fortress 2 (Mann vs Machine)",
@@ -9330,7 +9438,7 @@
    "file": "games/tetris-effect-connected.json",
    "source": "custom",
    "apworld": "tetriseffect.apworld",
-   "world_version": "0.2.1",
+   "world_version": "0.3.0",
    "guides": "guides/tetris-effect-connected.json",
    "sheet": {
     "game": "Tetris Effect",
@@ -9342,7 +9450,7 @@
    "file": "games/tevi.json",
    "source": "custom",
    "apworld": "tevi.apworld",
-   "world_version": "0.7.6",
+   "world_version": "0.7.7",
    "guides": "guides/tevi.json",
    "sheet": {
     "game": "Tevi",
@@ -9355,7 +9463,7 @@
    "file": "games/the-bazaar.json",
    "source": "custom",
    "apworld": "bazaar.apworld",
-   "world_version": "0.9.5",
+   "world_version": "0.9.6",
    "guides": "guides/the-bazaar.json",
    "sheet": {
     "game": "The Bazaar",
@@ -9451,11 +9559,11 @@
    "file": "games/the-legend-of-dragoon.json",
    "source": "custom",
    "apworld": "legend_of_dragoon.apworld",
-   "world_version": "2.0.0",
+   "world_version": "2.1.2",
    "guides": "guides/the-legend-of-dragoon.json",
    "sheet": {
     "game": "The Legend of Dragoon",
-    "stability": "Unstable"
+    "stability": "Stable"
    }
   },
   {
@@ -9490,7 +9598,7 @@
    "file": "games/the-legend-of-zelda-oracle-of-seasons.json",
    "source": "custom",
    "apworld": "tloz_oos.apworld",
-   "world_version": "26.2.3",
+   "world_version": "26.2.5",
    "guides": "guides/the-legend-of-zelda-oracle-of-seasons.json",
    "sheet": {
     "game": "The Legend of Zelda: Oracle of Seasons",
@@ -9807,7 +9915,7 @@
    "file": "games/toontown.json",
    "source": "custom",
    "apworld": "toontown.apworld",
-   "world_version": "0.21.0",
+   "world_version": "0.22.2",
    "guides": "guides/toontown.json",
    "sheet": {
     "game": "Toontown",
@@ -9981,7 +10089,7 @@
    "file": "games/turok-2.json",
    "source": "custom",
    "apworld": "turok2.apworld",
-   "world_version": "0.6.1",
+   "world_version": "0.6.3",
    "guides": "guides/turok-2.json",
    "sheet": {
     "game": "Turok 2",
@@ -10032,7 +10140,7 @@
    "file": "games/ty-the-tasmanian-tiger.json",
    "source": "custom",
    "apworld": "ty_the_tasmanian_tiger.apworld",
-   "world_version": "1.5.0",
+   "world_version": "1.5.1",
    "guides": "guides/ty-the-tasmanian-tiger.json",
    "sheet": {
     "game": "Ty The Tasmanian Tiger HD Remaster (PC)",
@@ -10134,7 +10242,7 @@
    "file": "games/umamusume-pretty-derby.json",
    "source": "custom",
    "apworld": "umamusume.apworld",
-   "world_version": "0.18.1",
+   "world_version": "0.9.0",
    "guides": "guides/umamusume-pretty-derby.json",
    "sheet": {
     "game": "Umamusume: Pretty Derby",
@@ -10148,7 +10256,7 @@
    "file": "games/unbeatable-arcade.json",
    "source": "custom",
    "apworld": "unbeatable_arcade.apworld",
-   "world_version": "0.9.0",
+   "world_version": "0.10.0",
    "guides": "guides/unbeatable-arcade.json",
    "sheet": {
     "game": "UNBEATABLE",
@@ -10420,7 +10528,7 @@
    "file": "games/viva-pinata-trouble-in-paradise.json",
    "source": "custom",
    "apworld": "vp_tip.apworld",
-   "world_version": "0.0.2",
+   "world_version": "0.0.4",
    "guides": "guides/viva-pinata-trouble-in-paradise.json",
    "sheet": {
     "game": "Viva Piñata: Trouble in Paradise",
@@ -10432,7 +10540,7 @@
    "file": "games/vividlope.json",
    "source": "custom",
    "apworld": "vividlope.apworld",
-   "world_version": "1.0.0",
+   "world_version": "1.0.1",
    "guides": "guides/vividlope.json",
    "sheet": {
     "game": "VIVIDLOPE",
@@ -10523,7 +10631,7 @@
    "guides": "guides/warcraft-3.json",
    "sheet": {
     "game": "Warcraft 3",
-    "stability": "Unstable"
+    "stability": "Stable"
    }
   },
   {
@@ -10704,7 +10812,7 @@
    "file": "games/west-of-loathing.json",
    "source": "custom",
    "apworld": "westofloathing.apworld",
-   "world_version": "1.0.0",
+   "world_version": "1.0.4",
    "guides": "guides/west-of-loathing.json",
    "sheet": {
     "game": "West of Loathing",
@@ -10749,6 +10857,30 @@
     "game": "Wikipelago",
     "stability": "Unstable",
     "platform": "Web"
+   }
+  },
+  {
+   "game": "Wild Arms",
+   "file": "games/wild-arms.json",
+   "source": "custom",
+   "apworld": "wildarms.apworld",
+   "world_version": "0.1.6",
+   "guides": "guides/wild-arms.json",
+   "sheet": {
+    "game": "Wild Arms",
+    "stability": "Unstable"
+   }
+  },
+  {
+   "game": "Wildfrost Zoomlin",
+   "file": "games/wildfrost-zoomlin.json",
+   "source": "custom",
+   "apworld": "wildfrost_zoomlin.apworld",
+   "world_version": "0.5.1",
+   "guides": "guides/wildfrost-zoomlin.json",
+   "sheet": {
+    "game": "Wildfrost (Fuko13)",
+    "stability": "Unstable"
    }
   },
   {
@@ -10834,7 +10966,7 @@
    "file": "games/xenoblade-x.json",
    "source": "custom",
    "apworld": "xenobladex.apworld",
-   "world_version": "0.3.3",
+   "world_version": "0.3.4",
    "guides": "guides/xenoblade-x.json",
    "sheet": {
     "game": "Xenoblade Chronicles X",
@@ -10847,7 +10979,7 @@
    "file": "games/y2roll.json",
    "source": "custom",
    "apworld": "y2roll.apworld",
-   "world_version": "0.0.7",
+   "world_version": "0.0.8",
    "guides": "guides/y2roll.json",
    "sheet": {
     "game": "Y2ROLL",
@@ -10956,7 +11088,7 @@
    "file": "games/yargguitarherowarriorsofrock.json",
    "source": "custom",
    "apworld": "YARGGuitarHeroWarriorsOfRock.apworld",
-   "world_version": "26.9.17",
+   "world_version": "26.12.27",
    "guides": "guides/yargguitarherowarriorsofrock.json",
    "sheet": {
     "game": "YARG Guitar Hero Warriors of Rock",
@@ -11062,11 +11194,11 @@
    "file": "games/yohane-the-parhelion-blaze-in-the-deepblue.json",
    "source": "custom",
    "apworld": "yohane_deepblue.apworld",
-   "world_version": "0.2.6",
+   "world_version": "0.2.7",
    "guides": "guides/yohane-the-parhelion-blaze-in-the-deepblue.json",
    "sheet": {
     "game": "YOHANE THE PARHELION -BLAZE in the DEEPBLUE-",
-    "stability": "Unstable",
+    "stability": "Stable",
     "platform": "PC"
    }
   },
@@ -11102,7 +11234,7 @@
    "file": "games/you-have-to-win-the-game.json",
    "source": "custom",
    "apworld": "yhtwtg.apworld",
-   "world_version": "1.1.1",
+   "world_version": "1.2.0",
    "guides": "guides/you-have-to-win-the-game.json",
    "sheet": {
     "game": "You Have to Win the Game",
@@ -11209,7 +11341,7 @@
    "file": "games/zoominoes.json",
    "source": "custom",
    "apworld": "zoominoes.apworld",
-   "world_version": "0.1.2",
+   "world_version": "0.1.3",
    "guides": "guides/zoominoes.json",
    "sheet": {
     "game": "Zoominoes",
@@ -11248,15 +11380,16 @@
  "errors": {
   "batboy": "ImportError: cannot import name 'RegionType' from 'BaseClasses' (/home/runner/work/_temp/Archipelago/BaseClasses.py)",
   "bugsbunnylit": "TypeError: 'NoneType' object is not iterable",
+  "celdamage": "AssertionError: WebWorld has to be instantiated.",
   "kao2UPDATE": "ModuleNotFoundError: No module named 'worlds.kao2UPDATE'",
   "lil_gator_game": "ImportError: cannot import name 'RuleWorldMixin' from 'rule_builder' (/home/runner/work/_temp/Archipelago/rule_builder/__init__.py)",
   "LostButFound": "ModuleNotFoundError: No module named 'worlds.LostButFound'",
-  "parkitect": "ModuleNotFoundError: No module named 'worlds.parkitect.data.scenarios'",
+  "monomoon": "FileNotFoundError: [Errno 2] No such file or directory: '/home/runner/work/_temp/Archipelago/logs/monomoon_logic.log'",
   "pokemon_b2w2": "AssertionError: Duplicate options in option group Character and intro customisation",
   "pokemon_hgss": "worlds.Files.ImproperlyConfiguredAutoPatchError: Two auto patch containers are using the same file extension: <class 'worlds.pokemon_hgss.rom.PokemonHeartgoldPatch'>, <class 'output_patch.HeartGoldProcedurePatch'>",
   "pokemon_xy": "ModuleNotFoundError: No module named 'worlds.pokemon_xy'",
   "postal2": "AssertionError: Choice option 'random' cannot be manually assigned.",
-  "Salt and Sanctuary": "Did not load /tmp/tmpyzej_thw/tmp2bs1z7d6/custom_worlds/salt_and_sanctuary.apworld as its maximum core version Version(major=0, minor=6, build=6) is lower than current core version Version(major=0, minor=6, build=8).",
+  "Salt and Sanctuary": "Did not load /tmp/tmpskuf7idl/tmpq3z28mo9/custom_worlds/salt_and_sanctuary.apworld as its maximum core version Version(major=0, minor=6, build=6) is lower than current core version Version(major=0, minor=6, build=8).",
   "scooby_doo_unmasked": "AssertionError: Choice option 'random' cannot be manually assigned.",
   "smash64": "AssertionError: Choice option 'random' cannot be manually assigned.",
   "spyro_seasonofice": "ModuleNotFoundError: No module named 'worlds.spyro_seasonofice'",
