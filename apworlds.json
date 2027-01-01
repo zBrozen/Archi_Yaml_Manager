@@ -538,7 +538,7 @@
     {"game": "Natural Disaster Survival (Roblox)", "list": "index", "repo": "KLanausse/MultiworldGG", "links": ["https://github.com/KLanausse/MultiworldGG/releases"], "playable": "unofficial", "platform": "PC"},
     {"game": "Neon White", "stability": "Unstable", "pr_status": "Not PRing"},
     {"game": "NEO: The World Ends with You", "stability": "Unstable"},
-    {"game": "New Super Mario Bros DS", "stability": "Unstable", "platform": "DS"},
+    {"game": "New Super Mario Bros DS", "stability": "Stable", "platform": "DS"},
     {"game": "New Super Mario Bros Wii", "stability": "Unstable", "platform": "Wii"},
     {"game": "Nicktoons: Battle for Volcano Island", "stability": "Unstable", "platform": "GBA"},
     {"game": "Nine Sols", "stability": "Stable", "pr_status": "Not PRing", "platform": "PC"},
