@@ -24,6 +24,12 @@
 - Navigation : menu latéral (`Sidebar` dans `main.js`, barre « Menu » en haut sous 900 px, réglages repliés en bas).
   Accueil `#/` (`welcome.js`) : ce qu'est Archipelago, pour qui n'y a jamais joué ; l'éditeur est sur `#/editeur`.
   Son exemple animé (`demo.js`, bouton « Ouvrir un coffre ») est fictif.
+- Visite guidée (`tour.js`, chapitres dans `tour-steps.js`, bouton « Visite guidée » du menu) : voile sombre percé autour
+  d'un élément de la vraie page, bulle, et « Montre-moi » qui fait le geste. Toujours facultative : jamais lancée d'office
+  (invitation à la première visite de l'accueil seulement), pause par Échap, reprise (`localStorage` `tour`). Les étapes visent
+  des classes CSS : si un élément visé est renommé ou déplacé, mettre à jour `tour-steps.js`. Les chapitres sur les rooms
+  utilisent la room d'exemple (`#/rooms/exemple`, `guide-room.js`), fictive et sans aucun appel au service : si la vraie
+  page change de textes ou d'étapes, la suivre.
 - DA « Carte de l'Archipel » (`styles.css`) : pages sur une feuille de parchemin (`.sheet`, `--bg`), cartes en feuillets
   (`--surface`), menu en planche de bois (`--wood*`), titres en Grenze Gotisch, texte en Lexend. Jour = clair, nuit =
   sombre (parchemin à la lanterne). Fond : la mer en canvas (`sea.js`, îles dans les marges libres autour de `.sheet`,

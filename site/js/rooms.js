@@ -224,7 +224,8 @@ export function RoomsHome() {
   return html`<main class="home">
     <div class="intro">
       <h1>Rooms</h1>
-      <p>Rassemblez les YAML de tous les joueurs d'une partie : chacun rejoint la room avec son code et y dépose ses fichiers.</p>
+      <p>Rassemblez les YAML de tous les joueurs d'une partie : chacun rejoint la room avec son code et y dépose ses fichiers.
+        ${" "}<a href="#/rooms/exemple">Essayer avec une room d'exemple</a></p>
     </div>
 
     <form class="card stack" onSubmit=${join}>
