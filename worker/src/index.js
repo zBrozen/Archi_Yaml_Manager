@@ -29,6 +29,9 @@ const LIMITS = {
   maxSlots: 20,
   wishes: 100, // objets par wishlist
   wishName: 120,
+  fishingCards: 5000, // cartes pêchées gardées par inscrit
+  shots: 600, // photos des cartes par room
+  shotSize: 40 * 1024, // octets par photo (320 × 240 en WebP ou JPEG)
 };
 const ROOM_LIFETIME_DAYS = 90; // rooms sans activité supprimées par la tâche planifiée
 const ENDED_LIFETIME_DAYS = 7; // rooms clôturées supprimées par la tâche planifiée, une semaine après la clôture
@@ -289,13 +292,15 @@ function slotGoal(content) {
 }
 
 async function getRoom(request, env, room) {
-  const [admin, me, players, slots, wishes] = await Promise.all([
+  const [admin, me, players, slots, wishes, fishing, shots] = await Promise.all([
     isAdmin(request, room),
     currentPlayer(request, env, room),
     env.DB.prepare("SELECT id, pseudo, spoiler_access, created_at FROM players WHERE room_code = ? ORDER BY created_at").bind(room.code).all(),
     env.DB.prepare("SELECT id, player_id, name, game, filename, issues, content, updated_at FROM slots WHERE room_code = ? ORDER BY created_at")
       .bind(room.code).all(),
     env.DB.prepare("SELECT slot, items FROM wishlists WHERE room_code = ?").bind(room.code).all(),
+    env.DB.prepare("SELECT who, cards, shiny, gold, updated_at FROM fishing WHERE room_code = ?").bind(room.code).all(),
+    env.DB.prepare("SELECT shot FROM card_shots WHERE room_code = ?").bind(room.code).all(),
   ]);
   return json({
     room: publicRoom(room),
@@ -311,8 +316,13 @@ async function getRoom(request, env, room) {
     apworlds: await roomApworlds(env, room.code),
     me: me ? { id: me.id, pseudo: me.pseudo, spoiler_access: !!me.spoiler_access } : null,
     // Copie du spoiler (onglet « Avancement ») : pour l'hôte et les joueurs à qui il l'a ouvert.
-    ...(admin || me?.spoiler_access ? { shared_spoiler: JSON.parse(room.shared_spoiler || "null") } : {}),
+    ...(admin || me?.spoiler_access ? {
+      shared_spoiler: JSON.parse(room.shared_spoiler || "null"),
+      shared_balance: JSON.parse(room.shared_balance || "null"),
+    } : {}),
     wishlists: Object.fromEntries(wishes.results.map((w) => [w.slot, JSON.parse(w.items)])),
+    fishing: fishingSummary(fishing.results, players.results),
+    shots: shots.results.map((r) => r.shot),
     players: players.results.map(({ spoiler_access, ...p }) => ({
       ...p,
       ...(admin ? { spoiler_access: !!spoiler_access } : {}),
@@ -350,16 +360,20 @@ async function deleteFiles(env, code) {
 }
 
 const sharedSpoilerKey = (code) => `${code}/shared-spoiler`;
+const sharedBalanceKey = (code) => `${code}/shared-balance`;
 
 // Fichiers et lignes d'une room supprimée (par l'hôte ou faute d'activité).
 async function purgeRoom(env, code) {
   await deleteFiles(env, code);
-  if (env.FILES) await env.FILES.delete(sharedSpoilerKey(code));
+  if (env.FILES) await Promise.all([env.FILES.delete(sharedSpoilerKey(code)), env.FILES.delete(sharedBalanceKey(code))]);
+  await deleteShots(env, code, null);
   await Promise.all((await roomApworlds(env, code)).map((a) => deleteApworldFiles(env, code, a.file)));
   await env.DB.batch([
     env.DB.prepare("DELETE FROM slots WHERE room_code = ?").bind(code),
     env.DB.prepare("DELETE FROM players WHERE room_code = ?").bind(code),
     env.DB.prepare("DELETE FROM wishlists WHERE room_code = ?").bind(code),
+    env.DB.prepare("DELETE FROM fishing WHERE room_code = ?").bind(code),
+    env.DB.prepare("DELETE FROM card_shots WHERE room_code = ?").bind(code),
     env.DB.prepare("DELETE FROM overlay_links WHERE room_code = ?").bind(code),
     env.DB.prepare("DELETE FROM room_apworlds WHERE room_code = ?").bind(code),
     env.DB.prepare("DELETE FROM rooms WHERE code = ?").bind(code),
@@ -420,11 +434,13 @@ async function removePlayer(request, env, room, playerId) {
   if (!room.direct) requireOpen(room); // retirer un joueur retire aussi ses YAML et ses apworlds
   const apworlds = (await roomApworlds(env, room.code)).filter((a) => a.player_id === playerId);
   await Promise.all(apworlds.map((a) => deleteApworldFiles(env, room.code, a.file)));
+  await deleteShots(env, room.code, playerId);
   const links = (await overlayLinks(env, room)).filter((l) => l.player_id === playerId);
   await env.DB.batch([
     env.DB.prepare("DELETE FROM overlay_links WHERE room_code = ? AND player_id = ?").bind(room.code, playerId),
     env.DB.prepare("DELETE FROM room_apworlds WHERE room_code = ? AND player_id = ?").bind(room.code, playerId),
     env.DB.prepare("DELETE FROM slots WHERE room_code = ? AND player_id = ?").bind(room.code, playerId),
+    env.DB.prepare("DELETE FROM fishing WHERE room_code = ? AND who = ?").bind(room.code, playerId),
     env.DB.prepare("DELETE FROM players WHERE room_code = ? AND id = ?").bind(room.code, playerId),
     touch(env, room),
   ]);
@@ -550,23 +566,58 @@ async function shareSpoiler(request, env, room) {
   return json({ shared_spoiler: JSON.parse(shared) });
 }
 
+// Retire aussi la copie de l'équilibre entre les joueurs, envoyée avec le spoiler.
 async function unshareSpoiler(request, env, room) {
   await requireAdmin(request, room);
-  if (env.FILES) await env.FILES.delete(sharedSpoilerKey(room.code));
+  if (env.FILES) await Promise.all([env.FILES.delete(sharedSpoilerKey(room.code)), env.FILES.delete(sharedBalanceKey(room.code))]);
   await env.DB.batch([
-    env.DB.prepare("UPDATE rooms SET shared_spoiler = NULL WHERE code = ?").bind(room.code),
+    env.DB.prepare("UPDATE rooms SET shared_spoiler = NULL, shared_balance = NULL WHERE code = ?").bind(room.code),
     env.DB.prepare("UPDATE players SET spoiler_access = 0 WHERE room_code = ?").bind(room.code),
   ]);
-  return json({ shared_spoiler: null });
+  return json({ shared_spoiler: null, shared_balance: null });
 }
 
-async function getSharedSpoiler(request, env, room) {
+async function requireSpoilerAccess(request, env, room) {
   if (!(await isAdmin(request, room)) && !(await requirePlayer(request, env, room)).spoiler_access) {
     throw new HttpError(403, "L'hôte ne vous a pas ouvert l'onglet « Avancement ».");
   }
+}
+
+async function getSharedSpoiler(request, env, room) {
+  await requireSpoilerAccess(request, env, room);
   const file = room.shared_spoiler && env.FILES ? await env.FILES.get(sharedSpoilerKey(room.code), "stream") : null;
   if (!file) throw new HttpError(404, "L'hôte n'a pas partagé de spoiler.");
   return new Response(file, { headers: { "Content-Type": "text/plain; charset=utf-8", ...CORS } });
+}
+
+// Équilibre entre les joueurs : résumé de la partie générée calculé par le navigateur de l'hôte (balance.js), lu par
+// les joueurs qui ont accès à l'onglet « Avancement ». Il dit où sont les objets, comme le spoiler.
+async function shareBalance(request, env, room) {
+  await requireAdmin(request, room);
+  if (!env.FILES) throw new HttpError(501, "Le partage n'est pas configuré sur ce serveur.");
+  const params = new URL(request.url).searchParams;
+  const name = text(params.get("name"), "nom du fichier", LIMITS.filename);
+  const at = Number(params.get("at"));
+  if (!Number.isFinite(at)) throw new HttpError(400, "Date de la partie invalide.");
+  const data = await request.text();
+  if (!data || data.length > MAX_FILE_SIZE) throw new HttpError(413, "Résumé vide ou trop gros (25 Mo au maximum).");
+  let summary;
+  try { summary = JSON.parse(data); } catch { summary = null; }
+  if (!summary || !Array.isArray(summary.players) || !Number.isInteger(summary.spheres)
+    || !summary.locations || typeof summary.locations !== "object" || Array.isArray(summary.locations)) {
+    throw new HttpError(400, "Ce n'est pas un résumé de partie.");
+  }
+  const shared = JSON.stringify({ name, at, size: data.length });
+  await env.FILES.put(sharedBalanceKey(room.code), data);
+  await env.DB.prepare("UPDATE rooms SET shared_balance = ? WHERE code = ?").bind(shared, room.code).run();
+  return json({ shared_balance: JSON.parse(shared) });
+}
+
+async function getSharedBalance(request, env, room) {
+  await requireSpoilerAccess(request, env, room);
+  const file = room.shared_balance && env.FILES ? await env.FILES.get(sharedBalanceKey(room.code), "stream") : null;
+  if (!file) throw new HttpError(404, "L'hôte n'a pas partagé l'équilibre entre les joueurs.");
+  return new Response(file, { headers: { "Content-Type": "application/json; charset=utf-8", ...CORS } });
 }
 
 // --- Partie hébergée -----------------------------------------------------------------
@@ -906,7 +957,7 @@ const OVERLAY_LINKS = { count: 10, perPlayer: 3, name: 40 };
 
 // Tous les espaces de la room, avec le pseudo de leur créateur (`by`, null pour l'hôte).
 const overlayLinks = async (env, room) => (await env.DB.prepare(
-  `SELECT l.id, l.name, l.key, l.created_at, l.player_id, l.config, l.featured, p.pseudo AS by FROM overlay_links l
+  `SELECT l.id, l.name, l.key, l.created_at, l.player_id, l.config, l.featured, l.sound, p.pseudo AS by FROM overlay_links l
    LEFT JOIN players p ON p.id = l.player_id WHERE l.room_code = ? ORDER BY l.created_at`,
 ).bind(room.code).all()).results.map((l) => ({ ...l, config: JSON.parse(l.config || "null") }));
 
@@ -1079,14 +1130,16 @@ function spaceConfig(value) {
   return saved;
 }
 
-// Ce que l'overlay d'un espace reçoit : ses réglages, l'écran en vedette, et son créateur (`owner`, null pour l'hôte),
-// dont les objets sont surlignés dans les messages quand l'espace ne choisit pas ses joueurs.
-const spaceOf = (row) => ({ config: JSON.parse(row.config || "null"), featured: row.featured || null, owner: row.player_id || null });
+// Ce que l'overlay d'un espace reçoit : ses réglages, l'écran en vedette, le son entendu (`sound`, voir setSound), et
+// son créateur (`owner`, null pour l'hôte), dont les objets sont surlignés dans les messages quand l'espace ne choisit pas ses joueurs.
+const spaceOf = (row) => ({
+  config: JSON.parse(row.config || "null"), featured: row.featured || null, sound: row.sound || null, owner: row.player_id || null,
+});
 
 // Les overlays ouverts avec cet espace suivent tout de suite ses réglages et son écran en vedette.
 async function pushSpace(env, room, linkId) {
   if (!env.SCREENS) return;
-  const row = await env.DB.prepare("SELECT config, featured, player_id FROM overlay_links WHERE room_code = ? AND id = ?").bind(room.code, linkId).first();
+  const row = await env.DB.prepare("SELECT config, featured, sound, player_id FROM overlay_links WHERE room_code = ? AND id = ?").bind(room.code, linkId).first();
   if (!row) return;
   await screens(env, room).fetch(`https://screens/space?link=${encodeURIComponent(linkId)}`, { method: "POST", body: JSON.stringify(spaceOf(row)) });
 }
@@ -1109,6 +1162,16 @@ async function setFeatured(request, env, room, linkId) {
   return json({ links: await overlayLinks(env, room) });
 }
 
+// `player` : joueur dont l'overlay fait entendre le son, "vedette" (celui de l'écran en vedette) ou null (aucun son).
+async function setSound(request, env, room, linkId) {
+  await ownedLink(request, env, room, linkId);
+  const { player } = await readJson(request);
+  const sound = player == null ? null : player === "vedette" ? "vedette" : layoutId(player);
+  await env.DB.prepare("UPDATE overlay_links SET sound = ? WHERE room_code = ? AND id = ?").bind(sound, room.code, linkId).run();
+  await pushSpace(env, room, linkId);
+  return json({ links: await overlayLinks(env, room) });
+}
+
 // Les overlays ouverts reçoivent tout de suite les nouvelles dispositions.
 async function saveLayouts(request, env, room) {
   await requireAdmin(request, room);
@@ -1121,6 +1184,12 @@ async function saveLayouts(request, env, room) {
 // Jeu affiché à côté du nom d'un joueur qui partage : celui qu'il choisit parmi ses jeux, aucun ("aucun"), ou tous.
 const shownGames = (all, game) => (game === "aucun" ? [] : all.includes(game) ? [game] : all);
 
+// Pistes de son d'un joueur qui en portent ({ jeu, voix }, null sans son). `true` des anciennes versions : le jeu.
+function audioFlags(audio) {
+  const flags = audio === true ? { jeu: true, voix: false } : { jeu: audio?.jeu === true, voix: audio?.voix === true };
+  return flags.jeu || flags.voix ? flags : null;
+}
+
 const sendTo = (ws, message) => {
   try { ws.send(JSON.stringify(message)); } catch { /* connexion déjà fermée */ }
 };
@@ -1128,11 +1197,12 @@ const sendTo = (ws, message) => {
 // Protocole (messages JSON) :
 //   client → service : { type: "hello", role: "player", token } ou { type: "hello", role: "overlay", key },
 //                      puis { type: "signal", to, data } (relayé à un joueur s'il vient d'un overlay, et inversement),
-//                      et pour un joueur { type: "game", game } (jeu affiché à côté de son nom, voir shownGames).
+//                      et pour un joueur { type: "game", game } (jeu affiché à côté de son nom, voir shownGames)
+//                      et { type: "audio", audio } (pistes de son qui en portent : { jeu, voix } ; aussi dans « hello »).
 //   service → client : { type: "welcome", id }, { type: "error", message } (puis fermeture),
 //                      { type: "signal", from, data }, { type: "left", id } (aux joueurs : un overlay est parti),
-//                      { type: "streams", list: [{ id, player, label, games }] } (aux overlays : joueurs qui partagent),
-//                      { type: "space", space: { config, featured, owner } } (aux overlays d'un espace : ses réglages ont changé).
+//                      { type: "streams", list: [{ id, player, label, games, audio }] } (aux overlays : joueurs qui partagent),
+//                      { type: "space", space: { config, featured, sound, owner } } (aux overlays d'un espace : ses réglages ont changé).
 // Un joueur connecté est un joueur qui partage son écran : arrêter le partage ferme la connexion.
 export class ScreenRoom extends DurableObject {
   constructor(ctx, env) {
@@ -1192,8 +1262,8 @@ export class ScreenRoom extends DurableObject {
   // Liste des joueurs qui partagent, envoyée à tous les overlays (ou à un seul, qui vient d'arriver).
   publish(except = null, only = null) {
     const list = this.sockets("player", except).map((ws) => {
-      const { id, player, label, games } = ws.deserializeAttachment();
-      return { id, player, label, games };
+      const { id, player, label, games, audio } = ws.deserializeAttachment();
+      return { id, player, label, games, audio: audio || null };
     });
     for (const ws of only ? [only] : this.sockets("overlay", except)) sendTo(ws, { type: "streams", list });
   }
@@ -1207,6 +1277,11 @@ export class ScreenRoom extends DurableObject {
     if (!me.role) return this.hello(ws, me, msg);
     if (msg.type === "game" && me.role === "player") {
       me.games = shownGames(me.allGames || [], msg.game);
+      ws.serializeAttachment(me);
+      return this.publish();
+    }
+    if (msg.type === "audio" && me.role === "player") {
+      me.audio = audioFlags(msg.audio);
       ws.serializeAttachment(me);
       return this.publish();
     }
@@ -1224,7 +1299,7 @@ export class ScreenRoom extends DurableObject {
       if (msg.role === "overlay") {
         // Un lien de la liste, ou l'ancienne clé unique tant qu'elle n'y a pas été reprise.
         const link = typeof msg.key === "string"
-          ? await this.env.DB.prepare("SELECT id, config, featured, player_id FROM overlay_links WHERE room_code = ? AND key = ?").bind(room.code, msg.key).first()
+          ? await this.env.DB.prepare("SELECT id, config, featured, sound, player_id FROM overlay_links WHERE room_code = ? AND key = ?").bind(room.code, msg.key).first()
           : null;
         const legacy = !link && typeof msg.key === "string" && !!room.overlay_hash && (await sha256(msg.key)) === room.overlay_hash;
         if (!link && !legacy) {
@@ -1246,7 +1321,7 @@ export class ScreenRoom extends DurableObject {
           if (other.deserializeAttachment().player === player.id) this.refuse(other, "Partage repris depuis une autre page.");
         }
         const allGames = [...new Set(results.map((r) => r.game))];
-        Object.assign(me, { role: "player", player: player.id, label: player.pseudo, allGames, games: shownGames(allGames, msg.game) });
+        Object.assign(me, { role: "player", player: player.id, label: player.pseudo, allGames, games: shownGames(allGames, msg.game), audio: audioFlags(msg.audio) });
       } else {
         throw new HttpError(400, "Rôle inconnu.");
       }
@@ -1317,6 +1392,114 @@ async function saveWishlist(request, env, room, slot) {
   return json({ slot: name, items });
 }
 
+// --- Pêche au large ---------------------------------------------------------------
+// Collection de cartes de chaque inscrit (site/js/fishing.js) : visible par toute la room, avec la collection commune
+// (toutes les cartes pêchées par quelqu'un). Rien de secret : les cartes sont des objets déjà envoyés dans la partie.
+function fishingSummary(rows, players) {
+  if (!rows.length) return null;
+  const union = new Set();
+  const list = rows.map((row) => {
+    const cards = row.cards ? row.cards.split(",") : [];
+    for (const key of cards) union.add(key);
+    const pseudo = row.who === "host" ? "Hôte" : players.find((p) => p.id === row.who)?.pseudo;
+    return pseudo && { pseudo, cards: cards.length, shiny: row.shiny, gold: row.gold, updated_at: row.updated_at };
+  }).filter(Boolean).sort((a, b) => b.cards - a.cards || b.gold - a.gold);
+  return { players: list, union: [...union] };
+}
+
+async function saveFishing(request, env, room) {
+  const admin = await isAdmin(request, room);
+  const player = admin ? null : await requirePlayer(request, env, room);
+  const body = await readJson(request);
+  if (!Array.isArray(body.cards)) throw new HttpError(400, "Liste de cartes attendue.");
+  const cards = [...new Set(body.cards.map(String))].filter((key) => /^\d{1,4}:\d{1,6}$/.test(key));
+  if (cards.length > LIMITS.fishingCards) throw new HttpError(400, `Au plus ${LIMITS.fishingCards} cartes.`);
+  const count = (value) => Math.min(cards.length, Math.max(0, Math.floor(Number(value) || 0)));
+  await env.DB.prepare(
+    `INSERT INTO fishing (room_code, who, cards, shiny, gold, updated_at) VALUES (?, ?, ?, ?, ?, ?)
+     ON CONFLICT (room_code, who) DO UPDATE SET cards = excluded.cards, shiny = excluded.shiny, gold = excluded.gold,
+       updated_at = excluded.updated_at`,
+  ).bind(room.code, player?.id || "host", cards.join(","), count(body.shiny), count(body.gold), Date.now()).run();
+  return json({ ok: true });
+}
+
+// --- Photos des cartes ------------------------------------------------------------
+// Image de l'écran partagé d'un joueur au moment où il trouve un objet important (site/js/screens.js). Envoyée par
+// l'inscrit qui joue ce joueur de la partie (ou l'hôte), lisible par qui a le code de la room, comme la carte qu'elle
+// illustre. Une photo par check, jamais remplacée ; chacun peut supprimer les siennes.
+const shotKey = (code, shot) => `${code}/shot/${shot}`;
+const shotId = (value) => {
+  if (!/^\d{1,4}-\d{1,12}$/.test(String(value))) throw new HttpError(400, "Photo inconnue.");
+  return String(value);
+};
+const isImage = (data) => (data[0] === 0xff && data[1] === 0xd8) // JPEG
+  || (String.fromCharCode(...data.slice(0, 4)) === "RIFF" && String.fromCharCode(...data.slice(8, 12)) === "WEBP");
+
+async function saveShot(request, env, room, shot) {
+  shot = shotId(shot);
+  if (!env.FILES) throw new HttpError(501, "Les photos ne sont pas configurées sur ce serveur.");
+  const admin = await isAdmin(request, room);
+  const player = admin ? null : await requirePlayer(request, env, room);
+  const name = text(new URL(request.url).searchParams.get("name"), "joueur", LIMITS.pseudo);
+  // Seul celui qui joue ce joueur de la partie photographie ses trouvailles.
+  if (player) {
+    const own = room.direct ? player.pseudo.toLowerCase() === name.toLowerCase()
+      : !!(await env.DB.prepare("SELECT 1 FROM slots WHERE room_code = ? AND player_id = ? AND name = ? COLLATE NOCASE")
+        .bind(room.code, player.id, name).first());
+    if (!own) throw new HttpError(403, "Seul ce joueur peut photographier ses trouvailles.");
+  }
+  const data = new Uint8Array(await request.arrayBuffer());
+  if (!data.length || data.length > LIMITS.shotSize) throw new HttpError(413, "Photo vide ou trop lourde (40 Ko au maximum).");
+  if (!isImage(data)) throw new HttpError(400, "Image WebP ou JPEG attendue.");
+  const known = await env.DB.prepare("SELECT 1 FROM card_shots WHERE room_code = ? AND shot = ?").bind(room.code, shot).first();
+  if (known) return json({ ok: true, kept: true });
+  const { count } = await env.DB.prepare("SELECT COUNT(*) AS count FROM card_shots WHERE room_code = ?").bind(room.code).first();
+  if (count >= LIMITS.shots) throw new HttpError(409, `${LIMITS.shots} photos au maximum par room.`);
+  await env.FILES.put(shotKey(room.code, shot), data, { metadata: { type: data[0] === 0xff ? "image/jpeg" : "image/webp" } });
+  await env.DB.prepare("INSERT INTO card_shots (room_code, shot, slot_name, player_id, size, created_at) VALUES (?, ?, ?, ?, ?, ?)")
+    .bind(room.code, shot, name, player?.id ?? null, data.length, Date.now()).run();
+  return json({ ok: true }, 201);
+}
+
+async function getShot(env, room, shot) {
+  shot = shotId(shot);
+  const file = env.FILES ? await env.FILES.getWithMetadata(shotKey(room.code, shot), "stream") : null;
+  if (!file?.value) throw new HttpError(404, "Photo introuvable.");
+  return new Response(file.value, {
+    headers: { "Content-Type": file.metadata?.type || "image/webp", "Cache-Control": "public, max-age=86400", ...CORS },
+  });
+}
+
+// `playerId` : les photos d'un inscrit ; null : toutes celles de la room.
+async function deleteShots(env, code, playerId) {
+  const query = playerId === null
+    ? env.DB.prepare("SELECT shot FROM card_shots WHERE room_code = ?").bind(code)
+    : env.DB.prepare("SELECT shot FROM card_shots WHERE room_code = ? AND player_id = ?").bind(code, playerId);
+  const { results } = await query.all();
+  if (env.FILES) await Promise.all(results.map((r) => env.FILES.delete(shotKey(code, r.shot))));
+  await (playerId === null
+    ? env.DB.prepare("DELETE FROM card_shots WHERE room_code = ?").bind(code)
+    : env.DB.prepare("DELETE FROM card_shots WHERE room_code = ? AND player_id = ?").bind(code, playerId)).run();
+  return results.length;
+}
+
+// Un joueur supprime les siennes ; l'hôte, celles qu'il a envoyées, ou toutes avec `?all=1`.
+async function removeShots(request, env, room) {
+  const admin = await isAdmin(request, room);
+  const player = admin ? null : await requirePlayer(request, env, room);
+  const all = admin && new URL(request.url).searchParams.get("all") === "1";
+  let removed;
+  if (all) removed = await deleteShots(env, room.code, null);
+  else if (player) removed = await deleteShots(env, room.code, player.id);
+  else {
+    const { results } = await env.DB.prepare("SELECT shot FROM card_shots WHERE room_code = ? AND player_id IS NULL").bind(room.code).all();
+    if (env.FILES) await Promise.all(results.map((r) => env.FILES.delete(shotKey(room.code, r.shot))));
+    await env.DB.prepare("DELETE FROM card_shots WHERE room_code = ? AND player_id IS NULL").bind(room.code).run();
+    removed = results.length;
+  }
+  return json({ ok: true, removed });
+}
+
 // --- Packs PopTracker ------------------------------------------------------------
 
 // Relais des packs PopTracker et des apworlds (releases GitHub, voir tools/fetch_trackers.py et les crédits
@@ -1365,8 +1548,17 @@ async function route(request, env) {
     if (method === "GET") return getSharedSpoiler(request, env, room);
     if (method === "PUT") return shareSpoiler(request, env, room);
     if (method === "DELETE") return unshareSpoiler(request, env, room);
+  } else if (sub === "balance" && !id) {
+    if (method === "GET") return getSharedBalance(request, env, room);
+    if (method === "PUT") return shareBalance(request, env, room);
   } else if (sub === "wishlists" && id && method === "PUT") {
     return saveWishlist(request, env, room, id);
+  } else if (sub === "fishing" && !id && method === "PUT") {
+    return saveFishing(request, env, room);
+  } else if (sub === "shots") {
+    if (id && method === "PUT") return saveShot(request, env, room, id);
+    if (id && method === "GET") return getShot(env, room, id);
+    if (!id && method === "DELETE") return removeShots(request, env, room);
   } else if (sub === "export" && method === "GET") {
     return exportSlots(request, env, room);
   } else if (sub === "ap-links" && !id && method === "GET") {
@@ -1390,6 +1582,7 @@ async function route(request, env) {
     if (id === "links" && linkId && !parts[6] && method === "PATCH") return updateOverlayLink(request, env, room, linkId);
     if (id === "links" && linkId && parts[6] === "config" && method === "PUT") return saveSpaceConfig(request, env, room, linkId);
     if (id === "links" && linkId && parts[6] === "featured" && method === "PUT") return setFeatured(request, env, room, linkId);
+    if (id === "links" && linkId && parts[6] === "sound" && method === "PUT") return setSound(request, env, room, linkId);
     if (id === "links" && linkId && !parts[6] && method === "DELETE") return deleteOverlayLink(request, env, room, linkId);
     if (id === "layouts" && method === "PUT") return saveLayouts(request, env, room);
   } else if (sub === "generator") {

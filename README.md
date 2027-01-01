@@ -52,6 +52,27 @@ sans éditer le code à la main.
 - **Trackers** : les packs [PopTracker](https://github.com/black-sliver/PopTracker) des jeux s'ouvrent
   directement dans le site (objets, cartes, lieux accessibles), et la logique du jeu donne les lieux en logique,
   comme Universal Tracker, pour tous les jeux. Le tout suit la partie en direct. Voir la section « Trackers ».
+- **Pêche au large** (bouton « Aller pêcher » du menu, `site/js/fishing.js`) : un petit jeu d'attente pour un joueur
+  bloqué. La feuille se roule et laisse la mer. Chaque poisson porte une carte : un check de la room ouverte (sinon
+  d'une partie de démonstration, avec des cartes fictives). Son espèce et son étiquette disent la rareté de l'objet
+  (sardine : ordinaire ; rouget ou poisson-lanterne : utile ; raie, espadon ou kraken : progression ; murène : piège ;
+  poisson doré : objet d'une wishlist) ; plus la carte est précieuse, plus le poisson est rusé (méfiant, caché,
+  rapide, nocturne) et plus il résiste à la remontée. On lance la ligne près de celui qu'on veut, on ferre quand il
+  mord, on le remonte : il saute jusqu'au compteur et sa carte rejoint le catalogue (un onglet par joueur de la room,
+  cartes face visible ou de dos pour celles à pêcher). Les doubles donnent des doublons, qui achètent des cartes au
+  trésor (le prochain poisson porte une carte manquante de l'île choisie). On pêche dans toute la partie ou au large
+  d'une île (le monde d'un joueur) pour la compléter : changer de lieu, c'est une traversée, et chaque île a son
+  paysage (tropical, forêt, rochers et phare, volcan, glaces, ruines), tiré du nom du joueur et de son jeu. Les cartes
+  nouvelles sont rares exprès (8 % de chance, un peu plus à chaque double d'affilée, certaine après 25 doubles ; carte
+  au trésor à 200 doublons, soit environ une demi-heure de pêche) : environ une prise sur cinq ou six, soit un bon
+  quart d'heure pour une île d'une douzaine de cartes. Une carte repêchée s'améliore : argentée au 3ᵉ exemplaire,
+  dorée au 6ᵉ. L'adresse paie en chance : un « Parfait ! » et les prises enchaînées rendent les cartes rares,
+  nouvelles et brillantes plus fréquentes. Chaque nouveau check de la partie amène un banc, qui porte ces checks tout
+  frais. Quand un objet de progression ou de wishlist arrive pour l'un de vos joueurs, le jeu vous renvoie jouer. La
+  collection est sauvegardée dans le navigateur ; celle d'un joueur inscrit (ou de l'hôte) est aussi envoyée à la room
+  (`PUT /api/rooms/CODE/fishing`, table `fishing`) : la page de la room montre la collection commune (checks pêchés
+  par quelqu'un), ses paliers (25, 50, 75 %, toute la partie) et le classement des pêcheurs. Aucun spoiler : les
+  cartes sont des objets déjà envoyés dans la partie. Jamais sur l'overlay.
 
 Hors rooms, tout se passe dans le navigateur : les fichiers des joueurs ne sont envoyés nulle part.
 
@@ -70,6 +91,15 @@ Les options ne sont pas recopiées à la main. Le workflow GitHub
 5. il construit `site/data/ap-core.zip`, la copie d'Archipelago utilisée par le navigateur pour lire
    les apworlds des joueurs ([`tools/build_ap_core.py`](tools/build_ap_core.py)) ;
 6. si quelque chose a changé, il enregistre les données et republie le site.
+
+Le genre des jeux (filtre « Genre » du choix du jeu) vient de [Wikidata](https://www.wikidata.org)
+([`tools/fetch_genres.py`](tools/fetch_genres.py), dans `site/data/genres.json`) : un jeu n'y est retenu que si
+son nom ou un alias est exactement celui du jeu, et ses genres sont ramenés à une vingtaine de genres du site.
+Wikidata limitant fort les requêtes, chaque passage ne cherche que les jeux nouveaux (un jeu non trouvé est
+recherché de nouveau un mois plus tard), pendant dix minutes au plus. Les jeux faits pour Archipelago n'y sont
+souvent pas : on corrige à la main dans `apworlds.json`, clé `"genres"`, par nom de jeu, avec une liste de genres
+du site (`"APQuest": ["puzzle"]`) ou l'élément Wikidata du jeu (`"Nom du jeu": "Q…"`). Les favoris
+(étoile sur un jeu) restent dans le navigateur.
 
 On peut aussi le lancer à la main depuis l'onglet **Actions** de GitHub (« Mettre à jour les options »),
 éventuellement en indiquant une version précise d'Archipelago.
@@ -96,11 +126,27 @@ Tous les jeux de la [liste des jeux du Discord d'Archipelago](https://docs.googl
    un jeu par ligne du tableur, avec sa stabilité (`Stable`, `Unstable`, `Broken on Main`), son statut
    d'intégration (`In Review`, `Not PRing`) et l'indication 18+. Les jeux déjà officiels (`Core`) et ceux
    sans lien GitHub ou GitLab (apworld publié sur Discord, itch.io…) sont laissés de côté.
+   La [liste des apworlds de johatrot](https://docs.google.com/spreadsheets/d/11rQWNdF4dAuVq-bfsECvZnONyJujcp5O6Q_2Strish0)
+   (feuille « APWorlds », tenue sur le serveur non officiel, qui rassemble plusieurs listes dont ce tableur)
+   complète la liste :
+   - pour un jeu du tableur, l'endroit où il se joue s'il est banni du serveur principal (`playable` :
+     `after_dark` pour le serveur 18+, `unofficial` pour le serveur non officiel), sa plateforme
+     (`platform`) et la remarque de la liste (`note`) ;
+   - ses jeux absents du tableur, s'ils ont un lien GitHub ou GitLab et ne sont pas inclus à Archipelago, sont
+     ajoutés avec `"list": "index"`, leur dépôt et leur lien recopiés. Leur stabilité vient de cette liste
+     (`Yes`/`Fairly` → `Stable`, `No`/`Probably Not` → `Unstable`, `Broken` → `Broken on Main`, rien pour
+     `Unknown`), qui ne la donne qu'à titre indicatif. Les autres versions d'un jeu (« (Alternate - …) »)
+     et un jeu dont le dépôt ne publie que lui, déjà dans le tableur sous un autre nom, sont laissés de côté.
+   Si cette liste est illisible, ce qu'elle avait apporté à la dernière synchronisation est gardé.
 2. [`tools/fetch_apworlds.py`](tools/fetch_apworlds.py) trouve le dépôt de chaque jeu dans la colonne
    « Links & Downloads » et télécharge l'apworld de sa dernière release. Si le dépôt publie plusieurs jeux,
-   il prend le fichier qui porte le nom du jeu, et refuse un apworld d'un autre jeu.
+   il prend le fichier qui porte le nom du jeu, et refuse un apworld d'un autre jeu. Les jeux de la seule liste
+   de johatrot passent en dernier : celui dont l'apworld (nom de fichier ou jeu de son `archipelago.json`) est
+   déjà fourni par un autre jeu est écarté.
 3. Sur le site, ces jeux apparaissent dans la liste de choix, rangés par stabilité, avec une mention 18+,
-   et leur page affiche les mêmes badges.
+   et leur page affiche les mêmes badges, ainsi que « After Dark » ou « Serveur non officiel ». La page
+   « Installer un jeu » montre aussi la plateforme et la remarque de la liste de johatrot, et la vérification
+   d'une room signale les jeux interdits sur le Discord d'Archipelago.
 
 Un jeu sans release avec un `.apworld` est simplement ignoré (résumé à la fin du journal du workflow).
 Les apworlds téléchargés et les réponses de l'API GitHub sont gardés en cache d'une exécution à l'autre :
@@ -199,7 +245,10 @@ leur nom dans la partie, qui sert à retrouver leurs fichiers.
    (`/generic_tracker/…`, qui le compte avec les objets reçus) et le site en retire les objets reçus de l'API,
    seulement quand les deux lectures sont du même moment. Elle propose aussi un
    **client texte** : chat et commandes (`!hint`, `!remaining`…) depuis le navigateur, avec
-   [archipelago.js](https://github.com/ThePhar/archipelago.js) (`site/vendor/archipelago.js`). Les objets reçus ou
+   [archipelago.js](https://github.com/ThePhar/archipelago.js) (`site/vendor/archipelago.js`). Pendant la saisie de
+   `!hint` ou `!hint_location`, il propose les noms exacts (objets du jeu du joueur connecté, lieux de son monde dans
+   la partie), en signalant les objets déjà reçus, les lieux déjà faits et les indices déjà obtenus, et il affiche
+   les points d'indice du joueur et le coût d'un indice (`CommandInput` dans `room-live.js`). Les objets reçus ou
    envoyés par vos joueurs (et le joueur connecté) y sont surlignés, sauf les objets sans importance, et un aperçu
    épuré de l'inventaire du joueur choisi (progression, utiles, pièges, indices à trouver, inventaire de départ
    replié) s'affiche à côté. Des cases (gardées dans le navigateur) masquent le lieu des objets envoyés, ajoutent
@@ -219,10 +268,17 @@ leur nom dans la partie, qui sert à retrouver leurs fichiers.
    Pour chaque joueur : ses checks requis restants, les objets requis qu'il attend et de qui, ou s'il a déjà tout
    reçu pour finir. Le spoiler reste dans le navigateur de l'hôte (IndexedDB) ; un spoiler d'une autre génération
    est repéré en comparant les objets déjà reçus. Une case masque objets et lieux pour un stream.
+   En tête de l'onglet, la carte repliable **Équilibre entre les joueurs** (aussi dans l'onglet Hôte dès la génération) lit la
+   partie générée elle-même (fichier `.archipelago` du `.zip`) : sphère par sphère, la part du monde de chaque joueur
+   accessible si chacun fait ce qu'il peut. Un joueur qui démarre avec bien moins que les autres est signalé avant
+   même de jouer, avec les réglages qui l'aident (`progression_balancing`, `early_items`, `start_inventory`). Pendant
+   la partie, croisée avec le tracker : les checks sûrs qui restent à chacun, ce qui lui ouvre la suite (objets chez
+   qui, trouvables maintenant ou non) et les objets clés qu'il peut donner aux autres. Aucun objet n'est nommé.
    L'hôte peut ouvrir l'onglet à des joueurs (« Ouvrir l'onglet à des joueurs », une case par joueur) : son
    navigateur envoie alors au service une copie du spoiler (KV, clé `CODE/shared-spoiler`, renvoyée quand l'hôte
    change de spoiler), lisible par ces joueurs seulement, et retirée quand il décoche le dernier. Ces joueurs
-   reçoivent tout le spoiler ; l'onglet leur masque d'abord objets et lieux.
+   reçoivent tout le spoiler ; l'onglet leur masque d'abord objets et lieux. Le résumé de la partie pour
+   l'équilibre entre les joueurs part avec (clé `CODE/shared-balance`) : ils voient le même dépliable.
 7. Pour un stream, les joueurs peuvent partager la fenêtre de leur jeu, et l'hôte l'afficher dans OBS
    (voir « Écrans des joueurs » ci-dessous).
 
@@ -275,6 +331,16 @@ Streamlabs, XSplit…).
   réellement (définition, images par seconde, débit, codec et encodeur), le débit que le navigateur
   s'autorise, la latence et les pertes, et explique ce qui réduit l'image : débit de la qualité choisie,
   estimation encore en train de monter, réseau qui perd des paquets ou encodage trop lourd.
+- **Photos des cartes** (`site/js/card-shots.js`, case à cocher de « Partager mon jeu », décochée par défaut) :
+  pendant le partage, le navigateur du joueur écoute la partie (connexion « TextOnly », comme l'overlay) ; quand il
+  trouve un objet important (progression, utile ou piège), il prend une image de son propre partage, la recadre (tout
+  l'écran, ou un cadre au format de la carte qu'il place et zoome sur l'aperçu, réglé pour chacun de ses jeux), la
+  réduit à 320 × 240 (WebP, ou JPEG, moins de 40 Ko) et l'envoie à la room (`PUT /api/rooms/CODE/shots/JOUEUR-LIEU`,
+  table `card_shots`, migration 0016, fichier dans le KV). La carte de ce check, dans la pêche, montre alors l'écran de
+  celui qui l'a trouvé. Seul l'inscrit qui joue ce joueur de la partie (ou l'hôte) l'envoie ; une photo par check,
+  jamais remplacée, 600 par room ; chacun supprime les siennes (« Supprimer mes photos de cette room »), et elles
+  partent avec le joueur ou la room. Une capture peut montrer plus que le jeu (notification, autre fenêtre) : d'où la
+  case à cocher, le cadre et le bouton « Essayer », qui montre la photo sans l'envoyer.
 - **Streamers** : « Créer un espace » donne une adresse secrète (`#/overlay/CODE/CLÉ`) à mettre en source
   **Navigateur** du logiciel de stream (1920 × 1080, fond transparent). L'hôte et chaque joueur créent leurs
   espaces (3 au plus par joueur). Tous les inscrits voient la liste et peuvent copier n'importe quel espace ;
@@ -306,6 +372,19 @@ Streamlabs, XSplit…).
   **roulement** (toutes les 15 s à 2 min), l'overlay passe de lui-même au joueur suivant, et un choix en direct
   repart de ce joueur. Le goal est lu dans le YAML de chaque joueur (`slotGoal` : option `goal` ou proche, ou
   celle qui a le plus de poids), donc absent dans une room de partie déjà hébergée.
+
+  **Son** : chaque joueur peut envoyer avec son image le son du jeu seul, tout le son de l'ordinateur (case de la
+  fenêtre de choix du navigateur, ou une capture de l'écran à part avec la caméra d'OBS) et/ou son micro, mélangés avec
+  un volume chacun (Opus stéréo, 128 kbit/s). Le navigateur ne sait pas isoler le son d'une fenêtre : pour le jeu seul,
+  un guide fait installer un câble audio virtuel (VB-Cable) et y envoyer le jeu depuis le mélangeur de volume de
+  Windows ; le site trouve le câble parmi les entrées audio, rejoue le son du jeu sur le casque du joueur (choisi, ou
+  trouvé seul quand Windows a pris le câble comme sortie par défaut) et vérifie que le son arrive. Il signale un câble
+  devenu haut-parleur ou micro par défaut (fréquent à l'installation) et explique comment tout remettre comme avant.
+  Le son du jeu et la voix partent sur deux pistes séparées : au survol d'un écran de l'overlay (dans OBS :
+  « Interagir »), chacune se coupe et se règle à part (réglages gardés par la source, par joueur). L'overlay ne fait entendre qu'un joueur
+  à la fois : celui choisi en direct dans la vue « Overlay » (colonne `sound` : un joueur, `vedette` ou aucun), ou
+  d'un clic sur le haut-parleur d'un écran (dans OBS : « Interagir »), jusqu'au prochain choix depuis la room. Pour
+  régler le volume dans OBS, cocher « Contrôler l'audio via OBS » dans la source Navigateur.
 
   Les objets de progression et les pièges sont marqués ★ et ⚠, en plus de leur couleur. Dans les messages, les objets
   reçus ou envoyés par les joueurs montrés de l'espace (sinon par son créateur) sont surlignés, sauf les objets sans
@@ -537,6 +616,8 @@ npx wrangler dev
 | `site/js/room-live.js` | Partie en cours : progression des joueurs et client texte |
 | `site/js/wishlist.js` | Wishlists des joueurs et bandeau des objets attendus reçus |
 | `site/js/spoiler.js` | Onglet « Avancement » de l'hôte : spoiler (sphères du chemin de victoire) croisé avec le tracker |
+| `site/js/balance.js` | Équilibre entre les joueurs : sphères de la partie générée (`.archipelago`), croisées avec le tracker |
+| `site/js/pickle.js` | Lecture des données d'une partie `.archipelago` (pickle Python lu comme données, rien n'est exécuté) |
 | `site/js/tracker-*.js`, `site/js/trackers.js`, `site/js/unzip.js` | Trackers des packs PopTracker (voir « Trackers ») |
 | `site/js/ut.js`, `site/js/ut-worker.js`, `site/py/ut_core.py` | Logique du jeu à la manière d'Universal Tracker (voir « Trackers ») |
 | `site/js/guides.js`, `site/js/markdown.js` | Page « Installer un jeu » et affichage des guides |

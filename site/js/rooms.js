@@ -1,17 +1,19 @@
 // Pages des rooms : créer ou rejoindre une room, déposer ses YAML, vérifier et préparer la génération (hôte),
 // puis retrouver la partie hébergée sur archipelago.gg (adresse, tracker, fichiers de chaque joueur).
 import { html, useState, useEffect, useRef } from "../vendor/preact-htm.js";
-import { apVersion, apworldFileOf, gameEntry, knownGames, localGameData, localGames, serverEntry, setRoomGames } from "./data.js";
+import { apVersion, apworldFileOf, gameEntry, knownGames, localGameData, serverEntry, setRoomGames } from "./data.js";
 import { useApworldLoader } from "./apworld.js";
 import { gamesOf, parseFile, splitFile } from "./yaml-model.js";
 import { checkText, nameProblem, MAX_NAME } from "./check.js";
 import { ForecastSummary, forecastRoom } from "./forecast.js";
-import { CopyButton, GamePicker, SheetBadges, download, loadCredits, plural, useAction, useSetting } from "./ui.js";
+import { CopyButton, GamePickerModal, SheetBadges, download, loadCredits, plural, useAction, useSetting } from "./ui.js";
 import { makeZip } from "./zip.js";
 import { guideLink } from "./guides.js";
 import { ItemsPanel, ProgressPanel, TextClient, defaultItemSlots, useTracker } from "./room-live.js";
 import { ScreensTab } from "./screens.js";
 import { AdvancementView } from "./spoiler.js";
+import { BalanceCard, useBalance } from "./balance.js";
+import { FishingRoomCard, useFishingFeed } from "./fishing.js";
 import { WishNotice, WishlistView, useWishNotices, useWishState } from "./wishlist.js";
 import {
   api, apRoomStatus, forgetAccess, hostLink, inviteLink, knownRooms, normalizeCode, playerLink,
@@ -324,6 +326,12 @@ export function RoomPage({ index, code, onCreate, onEdit }) {
     return () => clearInterval(timer);
   }, []);
 
+  // Lien personnel ou d'hôte collé dans l'adresse alors que la room est déjà ouverte : main.js mémorise le jeton, on recharge.
+  useEffect(() => {
+    window.addEventListener("hashchange", refresh);
+    return () => window.removeEventListener("hashchange", refresh);
+  }, []);
+
   useRoomApworlds(code, data?.apworlds);
   const online = useApStatus(data?.room);
   // Tracker lu ici une fois pour tous les onglets : progression, wishlists et leur bandeau.
@@ -331,6 +339,8 @@ export function RoomPage({ index, code, onCreate, onEdit }) {
   const mine = mineOf(data);
   const wishes = useWishState(online.status, tracker, data?.wishlists);
   const notices = useWishNotices(code, wishes, mine);
+  // La partie en cours alimente les bouteilles de la pêche au large (fishing.js).
+  useFishingFeed(code, online.status, tracker, mine, data?.wishlists, data?.shots);
 
   if (error && !data) {
     return html`<main class="home">
@@ -377,6 +387,7 @@ export function RoomPage({ index, code, onCreate, onEdit }) {
 
   return html`<main class="room">
     <${RoomHeader} room=${room} online=${online} />
+    <${AccessBar} room=${room} me=${me} admin=${admin} refresh=${refresh} />
     <nav class="room-tabs" role="tablist" aria-label="Vues de la room">${tabs.map(([id, label]) => html`<button type="button"
       role="tab" aria-selected=${active === id} class=${active === id ? "active" : ""} onClick=${() => go(id)}>${label}</button>`)}
     </nav>
@@ -385,7 +396,7 @@ export function RoomPage({ index, code, onCreate, onEdit }) {
       online=${online} tracker=${tracker} join=${!me && yaml} go=${go} />`}
     ${active === "joueurs" && html`${yaml}
       <${PlayersList} room=${room} players=${players} me=${me} admin=${admin} refresh=${refresh} />`}
-    ${active === "partie" && html`<${GameView} room=${room} online=${online} tracker=${tracker} mine=${mine} />`}
+    ${active === "partie" && html`<${GameView} room=${room} online=${online} tracker=${tracker} mine=${mine} fishing=${data.fishing} />`}
     ${active === "avancement" && html`<${AdvancementView} room=${room} online=${online} tracker=${tracker}
       data=${data} setData=${setData} admin=${admin} />`}
     ${active === "wishlist" && (online.status
@@ -472,6 +483,31 @@ function ServerAddress({ room, online }) {
   </div>`;
 }
 
+// Accès de cet appareil à la room (hôte, joueur, simple visiteur) : on peut s'en défaire sans rien supprimer dans la
+// room (un lien d'hôte ouvert par erreur, l'appareil d'un ami…), ou en prendre un autre avec un lien.
+function AccessBar({ room, me, admin, refresh }) {
+  const [switching, setSwitching] = useState(false);
+  const access = savedAccess(room.code);
+  const who = [admin && "hôte", me && `joueur « ${me.pseudo} »`].filter(Boolean).join(" et ");
+  const drop = (field) => {
+    const link = field === "admin" ? hostLink(room.code, access.admin) : playerLink(room.code, access.player);
+    const what = field === "admin" ? "l'accès d'hôte" : `l'accès de ${me.pseudo}`;
+    if (!confirm(`Retirer ${what} de cet appareil ? Rien n'est supprimé dans la room ; le lien suivant le redonne :\n\n${link}`)) return;
+    saveAccess(room.code, field === "admin" ? { admin: null } : { player: null, pseudo: null });
+    refresh();
+  };
+  return html`<section class="card stack access-bar">
+    <div class="row full">
+      <span class="grow">Sur cet appareil, vous êtes <strong>${who || "visiteur"}</strong>.</span>
+      ${admin && html`<button type="button" class="ghost small" onClick=${() => drop("admin")}>Ne plus être hôte ici</button>`}
+      ${me && html`<button type="button" class="ghost small" onClick=${() => drop("player")}>Se déconnecter de ${me.pseudo}</button>`}
+      <button type="button" class="ghost small" aria-expanded=${switching}
+        onClick=${() => setSwitching(!switching)}>${switching ? "Fermer" : "Utiliser un autre lien"}</button>
+    </div>
+    ${switching && html`<${ReclaimForm} room=${room} refresh=${() => { setSwitching(false); refresh(); }} />`}
+  </section>`;
+}
+
 function JoinForm({ room, admin, refresh }) {
   const [pseudo, setPseudo] = useState("");
   const join = useAction();
@@ -484,9 +520,12 @@ function JoinForm({ room, admin, refresh }) {
     });
   };
   if (!room.open) {
-    return html`<section class="card"><p>Les dépôts sont fermés : cette room n'accepte plus de nouveaux joueurs${admin ? " (rouvrez-les pour jouer aussi)" : ""}.</p></section>`;
+    return html`<section class="card stack">
+      <p>Les dépôts sont fermés : cette room n'accepte plus de nouveaux joueurs${admin ? " (rouvrez-les pour jouer aussi)" : ""}.</p>
+      <${ReclaimForm} room=${room} refresh=${refresh} />
+    </section>`;
   }
-  return html`<form class="card stack" onSubmit=${submit}>
+  return html`<div class="stack"><form class="card stack" onSubmit=${submit}>
     <h2>${admin ? "Jouer aussi dans cette room" : "Rejoindre la room"}</h2>
     <div class="row full">
       <input type="text" class="grow" required maxLength="32" placeholder=${room.direct ? "Votre nom dans la partie" : "Votre pseudo"}
@@ -496,7 +535,46 @@ function JoinForm({ room, admin, refresh }) {
     ${join.error && html`<div class="notice error full">${join.error}</div>`}
     ${room.direct && html`<p class="hint">Avec votre nom dans la partie, la room met en avant vos fichiers et votre progression ;
       rejoindre permet aussi de partager votre écran pour le stream.</p>`}
-    <p class="hint">Déjà inscrit sur un autre appareil ? Ouvrez plutôt votre lien personnel.</p>
+  </form>
+  <section class="card"><${ReclaimForm} room=${room} refresh=${refresh} /></section></div>`;
+}
+
+// Retrouver son accès sur un autre appareil, quel que soit l'état de la room : on colle son lien personnel ou son
+// lien d'hôte (#/room/CODE/p/JETON ou #/room/CODE/h/JETON). Un lien que la room ne reconnaît pas est oublié.
+function ReclaimForm({ room, refresh }) {
+  const [link, setLink] = useState("");
+  const reclaim = useAction();
+  const submit = (e) => {
+    e.preventDefault();
+    reclaim.run(async () => {
+      const found = /#\/room\/([A-Za-z0-9]+)\/([ph])\/([A-Za-z0-9_-]+)/.exec(link.trim());
+      if (!found) throw new Error("Collez le lien complet : il contient …/room/CODE/p/… (joueur) ou …/room/CODE/h/… (hôte).");
+      if (normalizeCode(found[1]) !== room.code) throw new Error(`Ce lien est celui de la room ${normalizeCode(found[1])}, pas de celle-ci.`);
+      const host = found[2] === "h";
+      const before = savedAccess(room.code);
+      const field = host ? "admin" : "player";
+      saveAccess(room.code, { [field]: found[3] });
+      let result;
+      try { result = await api.get(room.code); } catch (err) { saveAccess(room.code, { [field]: before[field] ?? null }); throw err; }
+      if (host ? !result.admin : !result.me) {
+        saveAccess(room.code, { [field]: before[field] ?? null });
+        throw new Error(host ? "Ce lien d'hôte n'est pas reconnu par la room."
+          : "Ce lien personnel n'est plus valable : l'hôte peut vous en créer un nouveau depuis la liste des joueurs.");
+      }
+      setLink("");
+      refresh();
+    });
+  };
+  return html`<form class="stack" onSubmit=${submit}>
+    <h3>Déjà inscrit sur un autre appareil ?</h3>
+    <div class="row full">
+      <input type="text" class="grow" placeholder="Collez votre lien personnel ou votre lien d'hôte" value=${link}
+        onInput=${(e) => setLink(e.target.value)} autocomplete="off" aria-label="Lien personnel ou lien d'hôte" />
+      <button type="submit" class="ghost" disabled=${reclaim.busy || !link.trim()}>Retrouver mon accès</button>
+    </div>
+    ${reclaim.error && html`<div class="notice error full">${reclaim.error}</div>`}
+    <p class="hint">Copiez-le depuis l'appareil où vous vous étiez inscrit (bouton « Lien personnel » de vos YAML, ou « Lien d'hôte »
+      de l'onglet Hôte), ou demandez à l'hôte un nouveau lien personnel.</p>
   </form>`;
 }
 
@@ -668,22 +746,9 @@ function MySlots({ index, room, me, admin, players, slots, allSlots, apworlds, r
     ${action.error && html`<div class="notice error full">${action.error}</div>`}
     ${canEdit && html`<button type="button" class="link" onClick=${leave}>Quitter la room</button>`}
 
-    ${picking && html`<${PickerModal} index=${index} value=${game} onChange=${setGame} onClose=${() => setPicking(false)}
+    ${picking && html`<${GamePickerModal} index=${index} value=${game} onChange=${setGame} onClose=${() => setPicking(false)}
       onCreate=${(g) => onCreate(g, freeName(target.pseudo, allSlots), own ? null : target.id)} />`}
   </section>`;
-}
-
-function PickerModal({ index, value, onChange, onClose, onCreate }) {
-  const imported = localGames();
-  const all = index.games.filter((g) => !imported.some((i) => i.game === g.game));
-  return html`<div class="modal" onClick=${(e) => e.target === e.currentTarget && onClose()}>
-    <div class="modal-box">
-      <div class="toolbar-row"><strong>Choisir un jeu</strong><span class="spacer"></span>
-        <button type="button" class="ghost" onClick=${onClose}>Fermer</button></div>
-      <${GamePicker} core=${all.filter((g) => g.source === "core")} custom=${all.filter((g) => g.source !== "core")}
-        imported=${imported} value=${value} onChange=${onChange} onCreate=${onCreate} />
-    </div>
-  </div>`;
 }
 
 function IssueList({ issues }) {
@@ -710,6 +775,8 @@ function PlayersList({ room, players, me, admin, refresh }) {
     try { setDone(await uploadYaml(room, files, player, player.id === me?.id)); } finally { refresh(); }
   });
   const manage = admin && room.open; // dépôts fermés : plus aucun retrait ni ajout
+  // Un nouveau lien personnel reste possible dépôts fermés ou room clôturée (joueur qui change d'appareil).
+  const links = admin;
 
   return html`
   ${manage && html`<${AddPlayer} room=${room} onAdded=${(player, token) => {
@@ -719,7 +786,7 @@ function PlayersList({ room, players, me, admin, refresh }) {
   <section class="card stack">
     <h2>Joueurs et jeux</h2>
     ${link && html`<div class="notice player-link full" role="status">
-      <p><strong>Lien personnel de ${link.pseudo}</strong> : envoyez-le-lui, il y retrouvera ses YAML et pourra les modifier.
+      <p><strong>Lien personnel de ${link.pseudo}</strong> : envoyez-le-lui, il y retrouvera ses YAML${room.open ? " et pourra les modifier" : " et sa place dans la room"}.${link.added ? "" : " L'ancien lien ne marche plus."}
         ${link.added ? " Vous pouvez aussi déposer ses YAML vous-même (« Déposer un YAML » sur sa ligne)." : ""}</p>
       <div class="row full">
         <code class="grow">${link.url}</code>
@@ -729,19 +796,19 @@ function PlayersList({ room, players, me, admin, refresh }) {
     </div>`}
     ${players.length === 0 && html`<p class="hint">Personne n'a encore rejoint la room. Partagez le code !</p>`}
     ${players.length > 0 && html`<div class="table-wrap full"><table class="room-table">
-      <thead><tr><th>Joueur</th><th>Nom dans la partie</th><th>Jeu</th>${manage && html`<th></th>`}</tr></thead>
+      <thead><tr><th>Joueur</th><th>Nom dans la partie</th><th>Jeu</th>${(manage || links) && html`<th></th>`}</tr></thead>
       <tbody>${players.map((p) => (p.slots.length ? p.slots : [null]).map((slot, i) => html`<tr class=${i === 0 ? "first" : ""}>
         <td>${i === 0 && html`<strong>${p.pseudo}</strong>${me?.id === p.id && html` <span class="hint">(vous)</span>`}`}</td>
         <td>${slot ? slot.name : html`<span class="hint">aucun YAML</span>`}</td>
         <td>${slot && html`${slot.game} <${GameBadges} game=${slot.game} />`}</td>
-        ${manage && html`<td class="actions">
-          ${slot && html`<button type="button" class="icon" title="Retirer ce YAML" onClick=${() => removeSlot(slot)}>✕</button>`}
+        ${(manage || links) && html`<td class="actions">
+          ${manage && slot && html`<button type="button" class="icon" title="Retirer ce YAML" onClick=${() => removeSlot(slot)}>✕</button>`}
           ${i === 0 && html`<span class="player-actions">
-            ${p.slots.length < room.max_slots && html`<label class="button ghost small" title=${`Déposer des YAML pour ${p.pseudo}`}>
+            ${manage && p.slots.length < room.max_slots && html`<label class="button ghost small" title=${`Déposer des YAML pour ${p.pseudo}`}>
               <input type="file" accept=".yaml,.yml,.txt" multiple hidden disabled=${action.busy}
                 onChange=${(e) => { depositFor(p, e.target.files); e.target.value = ""; }} />Déposer un YAML</label>`}
             ${me?.id !== p.id && html`<button type="button" class="ghost small" onClick=${() => newLink(p)}>Lien personnel</button>`}
-            <button type="button" class="link" onClick=${() => kick(p)}>Retirer le joueur</button>
+            ${manage && html`<button type="button" class="link" onClick=${() => kick(p)}>Retirer le joueur</button>`}
           </span>`}
         </td>`}
       </tr>`))}</tbody>
@@ -820,8 +887,10 @@ function HostPanel({ room, setData, data }) {
     <div class="row full">
       <h2 class="grow">Espace de l'hôte</h2>
       <${CopyButton} text=${hostLink(room.code, savedAccess(room.code).admin)} label="Lien d'hôte" />
+      ${savedAccess(room.code).player && html`<${CopyButton} text=${playerLink(room.code, savedAccess(room.code).player)} label="Lien joueur" />`}
     </div>
-    <p class="hint">Le lien d'hôte donne accès à cet espace depuis un autre appareil : gardez-le pour vous.</p>
+    <p class="hint">Le lien d'hôte donne accès à cet espace depuis un autre appareil : gardez-le pour vous.
+      ${savedAccess(room.code).player && " Vous jouez aussi : le lien joueur vous redonne votre place de joueur dans la room."}</p>
 
     <details class="group full" open=${changed}>
       <summary>Réglages de la room</summary>
@@ -866,8 +935,15 @@ function HostPanel({ room, setData, data }) {
   </section>
   ${!room.direct && html`<section class="card stack"><${RoomCheck} room=${room} /></section>
   <section class="card stack"><${Generation} room=${room} setData=${setData} data=${data} online=${data.online_generation} /></section>`}
+  ${!room.ap_room_url && html`<${BalancePreview} room=${room} />`}
   <section class="card stack"><${HostedRoom} room=${room} setData=${setData} data=${data} /></section>
   <button type="button" class="link danger-link" onClick=${destroy}>Supprimer la room</button>`;
+}
+
+// Avant l'hébergement : l'équilibre entre les joueurs se voit dès la génération (ensuite, onglet « Avancement »).
+function BalancePreview({ room }) {
+  const balance = useBalance(room);
+  return html`<${BalanceCard} balance=${balance} />`;
 }
 
 // Vérification de toute la room : chaque YAML (dans le navigateur de l'hôte) et les règles du type de partie.
@@ -908,8 +984,12 @@ async function checkRoom(room, players, slots, roomApworlds = []) {
   if (unstable.length && room.mode === "async") {
     notes.push({ level: "warn", text: `Jeux instables : ${unstable.join(", ")}. Une partie async dure longtemps : un bug bloquant pèse sur tout le monde.` });
   }
-  const adult = [...games].filter((g) => gameEntry(g)?.sheet?.adult);
+  const adult = [...games].filter((g) => gameEntry(g)?.sheet?.adult || gameEntry(g)?.sheet?.playable === "after_dark");
   if (adult.length) notes.push({ level: "info", text: `Jeux 18+ : ${adult.join(", ")}.` });
+  const unofficial = [...games].filter((g) => gameEntry(g)?.sheet?.playable === "unofficial");
+  if (unofficial.length) {
+    notes.push({ level: "info", text: `Jeux interdits sur le Discord d'Archipelago : ${unofficial.join(", ")}. Pour annoncer la partie, passez par le serveur non officiel ou restez entre vous.` });
+  }
 
   // Apworlds déposés dans la room (par l'hôte ou avec les YAML d'un joueur) : vérification et génération se font avec eux.
   const inRoom = new Map(roomApworlds.map((a) => [a.game, a]));
@@ -1252,6 +1332,11 @@ function Overview({ room, me, admin, mine, players, online, tracker, join, go })
           ${inBase(s.game) && html`<a class="small" href=${guideLink(s.game)} target="_blank" rel="noopener">Installer le jeu</a>`}</li>`)}</ul>`
         : html`<p class="hint">Aucun YAML déposé${room.open ? " pour l'instant." : "."}</p>`}
     </section>`}
+    ${me && room.direct && html`<section class="card stack">
+      <div class="row full"><h2 class="grow">Votre accès <span class="hint">(${me.pseudo})</span></h2>
+        <${CopyButton} text=${playerLink(room.code, savedAccess(room.code).player)} label="Lien personnel" /></div>
+      <p class="hint">Le lien personnel permet de reprendre depuis un autre appareil ; ne le partagez pas.</p>
+    </section>`}
     ${!room.direct && html`<section class="card stack">
       <div class="row full"><h2 class="grow">Joueurs</h2>
         <button type="button" class="ghost small" onClick=${() => go("joueurs")}>Voir le détail</button></div>
@@ -1318,7 +1403,7 @@ function OnlineSummary({ room, online, tracker, mine, go }) {
   </section>`;
 }
 
-function GameView({ room, online, tracker, mine }) {
+function GameView({ room, online, tracker, mine, fishing }) {
   const { status, error } = online;
   // Joueurs cochés dans « Objets reçus », mémorisés par room dans ce navigateur.
   const [itemSlots, setItemSlots] = useSetting(`itemPlayers:${room.code}`, null);
@@ -1336,6 +1421,7 @@ function GameView({ room, online, tracker, mine }) {
     <${ItemsPanel} status=${status} tracker=${tracker} mine=${mine} selected=${selected} onSelected=${setItemSlots}
       code=${room.code} />
   </section>`}
+  <${FishingRoomCard} fishing=${fishing} tracker=${tracker} />
   ${status.slots.some((s) => s.download) && html`<details class="group">
     <summary>Fichiers des joueurs</summary>
     <div class="group-body table-wrap"><table class="room-table">

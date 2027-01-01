@@ -105,14 +105,26 @@ export const api = {
   deleteOverlayLink: (code, id) => call("DELETE", at(code, `/screens/links/${id}`), { code }),
   saveSpaceConfig: (code, id, config) => call("PUT", at(code, `/screens/links/${id}/config`), { code, body: { config } }),
   setFeatured: (code, id, player) => call("PUT", at(code, `/screens/links/${id}/featured`), { code, body: { player } }),
+  setSound: (code, id, player) => call("PUT", at(code, `/screens/links/${id}/sound`), { code, body: { player } }),
   saveLayouts: (code, layouts) => call("PUT", at(code, "/screens/layouts"), { code, body: { layouts } }),
   setSpoilerAccess: (code, id, on) => call("PATCH", at(code, `/players/${id}`), { code, body: { spoiler_access: on } }),
   shareSpoiler: (code, { name, at: when, text }) => call("PUT", at(code, `/spoiler?name=${encodeURIComponent(name)}&at=${when}`),
     { code, body: new Blob([text], { type: "text/plain" }) }),
   unshareSpoiler: (code) => call("DELETE", at(code, "/spoiler"), { code }),
   sharedSpoiler: (code) => call("GET", at(code, "/spoiler"), { code, file: true }),
+  // Équilibre entre les joueurs (balance.js) : résumé de la partie, envoyé avec le spoiler, retiré avec lui.
+  shareBalance: (code, { name, at: when, data }) => call("PUT", at(code, `/balance?name=${encodeURIComponent(name)}&at=${when}`),
+    { code, body: new Blob([JSON.stringify(data)], { type: "application/json" }) }),
+  sharedBalance: (code) => call("GET", at(code, "/balance"), { code }),
   saveWishlist: (code, slot, items) => call("PUT", at(code, `/wishlists/${encodeURIComponent(slot)}`), { code, body: { items } }),
+  saveFishing: (code, body) => call("PUT", at(code, "/fishing"), { code, body }),
+  // Photos des cartes : `shot` « joueur-lieu », `name` le joueur de la partie qui a trouvé l'objet.
+  saveShot: (code, shot, name, blob) => call("PUT", at(code, `/shots/${shot}?name=${encodeURIComponent(name)}`), { code, body: blob }),
+  deleteShots: (code) => call("DELETE", at(code, "/shots"), { code }),
 };
+
+// Adresse d'une photo de carte (lisible par qui a le code de la room, comme une image ordinaire).
+export const shotUrl = (code, shot) => `${ROOMS_API}/api/rooms/${encodeURIComponent(code)}/shots/${shot}`;
 
 // --- Partie hébergée sur archipelago.gg (ou un autre site Archipelago) ---------------
 

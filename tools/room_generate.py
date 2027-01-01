@@ -33,9 +33,13 @@ import threading
 import urllib.error
 import urllib.request
 import zipfile
+from inspect import getsource
 from pathlib import Path
 
 from fetch_apworlds import apworld_problem
+
+sys.path.insert(0, str(Path(__file__).resolve().parent.parent / "site" / "py"))
+from ap_extract import restore_world_versions  # noqa: E402
 
 ROOT = Path(__file__).resolve().parent.parent
 GENERATION_TIMEOUT = 25 * 60
@@ -43,7 +47,9 @@ SPOILER_LEVEL = 2  # objets et chemin de victoire, sans le détail des trajets (
 
 # Lancé dans le dossier d'Archipelago : applique les réglages du serveur choisis par l'hôte
 # (ils sont enregistrés dans la partie générée), puis génère comme Generate.py.
-WRAPPER = """
+# Les annotations des fonctions recopiées (getsource) citent des noms absents d'ici (`Any`) : sans l'import
+# « __future__ », Python 3.12 les évalue à la définition et le script s'arrête sur un NameError.
+WRAPPER = """from __future__ import annotations
 import json, sys
 sys.path.insert(0, ".")
 options = json.loads(sys.argv[1])
@@ -56,11 +62,15 @@ settings.no_gui = True  # une ROM manquante est une erreur, pas une fenêtre « 
 server = settings.get_settings().server_options
 for key in ("release_mode", "collect_mode", "remaining_mode", "hint_cost"):
     setattr(server, key, type(getattr(server, key))(options[key]))
+# Version des apworlds dont le manifeste vise un Archipelago plus récent (voir ap_extract.restore_world_versions).
+from worlds import AutoWorldRegister
+restore_world_versions(AutoWorldRegister.world_types)
 sys.argv = ["Generate.py", *sys.argv[2:]]
 import Generate, Main
 erargs, seed = Generate.main()
 Main.main(erargs, seed)
 """
+WRAPPER = WRAPPER.replace("import settings\n", "import settings\n" + getsource(restore_world_versions), 1)
 
 
 class Failure(Exception):

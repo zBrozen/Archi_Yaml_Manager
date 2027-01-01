@@ -6,6 +6,7 @@ on:
     branches: [main]
     paths:
       - "site/**"
+      - ".github/workflows/deploy.yml"
   workflow_dispatch:
   workflow_call:
 
@@ -23,7 +24,7 @@ jobs:
     runs-on: ubuntu-latest
     environment:
       name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
+      url: ${{ steps.deployment.outputs.page_url || steps.retry.outputs.page_url }}
     steps:
       - uses: actions/checkout@v4
         with:
@@ -44,9 +45,30 @@ jobs:
 
       - uses: actions/configure-pages@v5
 
+      # Un nom par tentative : « Re-run » garde les artefacts des tentatives précédentes du même run, et
+      # deploy-pages refuse de choisir entre deux artefacts du même nom.
       - uses: actions/upload-pages-artifact@v3
         with:
           path: site
+          name: github-pages-${{ github.run_attempt }}
 
+      # GitHub Pages laisse parfois un déploiement « en cours » sans jamais le terminer, alors que le même
+      # artefact passe à l'essai suivant. deploy-pages n'attend pas plus de 10 min (délai plus long ignoré) et
+      # annule alors le déploiement : une seconde tentative, un peu plus tard, avec le même artefact.
       - id: deployment
+        continue-on-error: true
         uses: actions/deploy-pages@v4
+        with:
+          artifact_name: github-pages-${{ github.run_attempt }}
+
+      - name: Attendre avant la seconde tentative
+        if: steps.deployment.outcome == 'failure'
+        run: |
+          echo "::warning::Premier déploiement sur GitHub Pages échoué, seconde tentative dans une minute"
+          sleep 60
+
+      - id: retry
+        if: steps.deployment.outcome == 'failure'
+        uses: actions/deploy-pages@v4
+        with:
+          artifact_name: github-pages-${{ github.run_attempt }}
