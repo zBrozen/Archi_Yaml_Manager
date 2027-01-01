@@ -19,7 +19,8 @@ const EVENTS = [
 const KINDS = { progression: "★ Progression", useful: "◆ Utile" };
 const WISHES = ["Mantis Claw", "Crystal Heart"];
 
-const FRESH = { tab: "joueurs", players: [ME], inviting: false, checked: false, gen: null, online: false, log: [], turn: 0 };
+const FRESH = { tab: "joueurs", players: [ME], inviting: false, checked: false, gen: null, online: false, log: [], turn: 0,
+  sharing: false, shots: false, found: false };
 let state = FRESH;
 let timers = [];
 const listeners = new Set();
@@ -46,6 +47,11 @@ export const exampleRoom = {
   generated() {
     exampleRoom.checked();
     if (state.gen !== "done") { stopTimers(); set({ gen: "done" }); }
+  },
+  // Partage d'écran en cours, photos des cartes activées ou non (étapes de la pêche).
+  sharing(shots = state.shots) {
+    exampleRoom.online("ecrans");
+    set({ sharing: true, shots });
   },
   online(tab) {
     if (state.online) { set({ tab }); return; }
@@ -91,7 +97,7 @@ export function ExampleRoom() {
   const room = useExample();
   const tabs = [
     ["joueurs", `Joueurs (${room.players.length})`],
-    ...(room.online ? [["partie", "Progression"], ["wishlist", "Wishlist"]] : []),
+    ...(room.online ? [["partie", "Progression"], ["wishlist", "Wishlist"], ["ecrans", "Écrans"]] : []),
     ["hote", "Hôte"],
   ];
   return html`<main class="room example-room">
@@ -123,6 +129,7 @@ export function ExampleRoom() {
     ${room.tab === "hote" && html`<${Host} room=${room} />`}
     ${room.tab === "partie" && html`<${Progress} room=${room} />`}
     ${room.tab === "wishlist" && html`<${Wishes} room=${room} />`}
+    ${room.tab === "ecrans" && html`<${Screens} room=${room} />`}
   </main>`;
 }
 
@@ -199,4 +206,47 @@ function Wishes({ room }) {
       <span class="wish-state">${got.has(name) ? "✓ Reçu" : "✗ Pas encore reçu"}</span><strong class="wish-name">${name}</strong></li>`)}</ul>
     <button type="button" class="ghost ex-play" onClick=${play}>Jouer un moment</button>
   </section>`;
+}
+
+// Écran de jeu fictif : une grotte, le joueur, un coffre (ouvert une fois l'objet trouvé).
+const GameScreen = ({ found, crop = false }) => html`<svg viewBox=${crop ? "120 20 160 120" : "0 0 320 180"} role="img"
+    aria-label=${found ? "Écran de jeu fictif : le coffre est ouvert" : "Écran de jeu fictif : une grotte et un coffre fermé"}>
+  <rect width="320" height="180" fill="#1d2b45" /><circle cx="160" cy="70" r="80" fill="#2c4468" /><circle cx="160" cy="76" r="48" fill="#3f6189" />
+  <path d="M0 0h320v22l-22 26-18-22-26 34-20-34-30 20-34-26-26 24-32-22-22 34-26-30-24 26-20-22-20 18z" fill="#111a2c" />
+  <path d="M0 136h320v44H0z" fill="#0f1726" /><path d="M0 136h320v5H0z" fill="#55779b" />
+  <path d="M158 136v-22q0-14 11-14t11 14v22z" fill="#dfe8f2" /><circle cx="169" cy="96" r="10" fill="#f6f9fc" />
+  <path d="M161 90l-5-15 9 8zM177 90l5-15-9 8z" fill="#f6f9fc" /><circle cx="173" cy="97" r="2.4" fill="#111a2c" />
+  <rect x="206" y="114" width="40" height="22" rx="2" fill="#8a5a2c" /><rect x="222" y="118" width="8" height="8" fill="#f2c25b" />
+  ${found
+    ? html`<path d="M206 112l4-20h34l2 20z" fill="#6b431f" /><circle cx="226" cy="80" r="20" fill="#f2c25b" opacity=".35" />
+        <path d="M226 64l5 11 12 1-9 8 3 12-11-6-11 6 3-12-9-8 12-1z" fill="#ffe08a" />`
+    : html`<path d="M206 113v-5q0-10 20-10t20 10v5z" fill="#a8703a" />`}
+</svg>`;
+
+// Onglet Écrans : partage d'écran et photos des cartes de la pêche (card-shots.js), sans rien capturer.
+function Screens({ room }) {
+  return html`<section class="card stack ex-share">
+      <div class="row full"><h2 class="grow">Votre écran</h2>
+        <button type="button" disabled=${room.sharing} onClick=${() => set({ sharing: true })}>${room.sharing ? "Partage en cours ✓" : "Partager mon écran"}</button></div>
+      <p class="hint">Dans une vraie room, le navigateur vous demande quelle fenêtre montrer.</p>
+      ${room.sharing && html`<div class="ex-screen"><${GameScreen} found=${room.found} /></div>`}
+    </section>
+    <section class="card stack ex-shots">
+      <h3>Photos des cartes de la pêche <span class="hint">(${room.shots ? "activées" : "désactivées"})</span></h3>
+      <label class="row"><input type="checkbox" checked=${room.shots} onChange=${(e) => set({ shots: e.target.checked })} />
+        <strong>Photographier mes trouvailles importantes</strong></label>
+      <p class="hint">Seulement pendant votre partage, pour un objet de progression, utile ou piège.</p>
+    </section>
+    <section class="card stack ex-find">
+      <div class="row full"><h3 class="grow">La carte de votre trouvaille</h3>
+        <button type="button" disabled=${!room.sharing || room.found} onClick=${() => set({ found: true })}>Ouvrir le coffre</button></div>
+      ${!room.found ? html`<p class="hint">${room.sharing ? "Ouvrez le coffre pour trouver un objet." : "Lancez d'abord le partage."}</p>`
+        : html`<div class="row"><div class="tcard kind-progression ex-card">
+            <span class="tcard-top"><span class="fishing-tag kind-progression" aria-hidden="true">★</span><span>Rare</span></span>
+            <span class="tcard-art" style="--hue: 210">${room.shots ? html`<${GameScreen} found crop />` : html`<span>PH</span>`}</span>
+            <span class="tcard-name" lang="en">Progressive Hoe</span><span class="tcard-meta">pour Sam-SDV</span></div>
+          <p class="grow">${room.shots ? html`<strong>📷 Votre écran est sur la carte.</strong> Vos amis le verront en la pêchant.`
+            : "L'option n'est pas cochée, donc la carte n'a pas de photo. Cochez la case et recommencez."}</p></div>`}
+      ${room.found && html`<button type="button" class="link" onClick=${() => set({ found: false })}>Refermer le coffre</button>`}
+    </section>`;
 }

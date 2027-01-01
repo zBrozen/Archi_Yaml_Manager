@@ -1493,7 +1493,7 @@ export function FishingMode({ onClose }) {
     addEventListener("resize", relayout);
     return () => {
       p.stop(); observer.disconnect(); removeEventListener("resize", relayout);
-      document.querySelector(".side-fishing")?.focus();
+      document.querySelector(".side-fishing:not(.side-tour)")?.focus();
     };
   }, []);
   useEffect(() => { pond.current?.setReduced(reduced); }, [reduced]);
