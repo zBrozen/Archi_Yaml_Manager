@@ -185,9 +185,12 @@ jobs:
 
       - name: Installer Argos Translate
         run: |
-          # Version de PyTorch sans GPU, bien plus légère.
-          pip install torch --index-url https://download.pytorch.org/whl/cpu
-          pip install argostranslate docutils
+          pip install docutils
+          # Version de PyTorch sans GPU, bien plus légère. Figée : PyTorch 2.16 refuse de lire le modèle de
+          # découpage en phrases d'Argos (ancien format). Avant de la changer, essayer une vraie traduction.
+          pip install torch==2.15.0 --index-url https://download.pytorch.org/whl/cpu \
+            && pip install argostranslate \
+            || echo "::warning::Argos Translate non installé, nouvelles descriptions laissées en anglais"
 
       - name: Traduire les descriptions
         run: python tools/translate_docs.py --data site/data --cache translations/fr.json --max-minutes 20

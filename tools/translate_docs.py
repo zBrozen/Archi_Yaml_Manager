@@ -12,7 +12,8 @@ textes nouveaux ou modifiés sont traduits. On peut corriger une traduction à l
 ce fichier, elle sera reprise à la mise à jour suivante. Les entrées qui ne servent plus
 sont retirées.
 
-Si Argos Translate n'est pas disponible, seul le cache est utilisé.
+Si Argos Translate n'est pas disponible ou tombe en panne, seul le cache est utilisé : les nouvelles
+descriptions restent en anglais, sans bloquer la mise à jour des options.
 """
 from __future__ import annotations
 
@@ -21,6 +22,7 @@ import json
 import re
 import sys
 import time
+import traceback
 from pathlib import Path
 from typing import Callable
 
@@ -134,7 +136,12 @@ def main() -> int:
 
     docs = sorted({option["doc"] for option in options if option.get("doc")})
     missing = [doc for doc in docs if doc not in cache]
-    translate = load_translator() if missing else None
+    translate = None
+    if missing:
+        try:
+            translate = load_translator()
+        except Exception as error:  # modèle introuvable, bibliothèque incompatible…
+            print(f"Chargement d'Argos Translate : {error!r}", file=sys.stderr)
     if missing and translate is None:
         print(f"::warning::Argos Translate indisponible : {len(missing)} descriptions restent en anglais.")
     elif missing:
@@ -143,7 +150,13 @@ def main() -> int:
             if deadline and time.monotonic() > deadline:
                 print(f"Durée maximale atteinte : {len(missing) - n + 1} descriptions restent pour la prochaine fois.")
                 break
-            cache[doc] = translate_doc(doc, translate)
+            try:
+                cache[doc] = translate_doc(doc, translate)
+            except Exception:
+                traceback.print_exc()
+                print(f"::warning::Traduction en panne (voir le journal) : {len(missing) - n + 1} descriptions "
+                      "restent en anglais.")
+                break
             if n % 100 == 0:
                 print(f"  {n}/{len(missing)}", flush=True)
 
