@@ -35,6 +35,7 @@ function pickKind() {
 export function ChestDemo() {
   const [got, setGot] = useState(() => PLAYERS.map((p) => p.got));
   const [log, setLog] = useState(FIRST_LOG);
+  const [opened, setOpened] = useState(0); // lu par la visite guidée (tour-steps.js)
   const tiles = useRef(null);
   const flight = useRef(null);
   const lastFrom = useRef(-1);
@@ -67,6 +68,7 @@ export function ChestDemo() {
     do to = Math.floor(Math.random() * PLAYERS.length); while (to === from);
     lastFrom.current = from;
     const id = nextId.current++;
+    setOpened(id + 1);
     const entry = { id, from, to, item: pick(PLAYERS[to].items), kind: pickKind() };
     setGot((all) => all.map((n, i) => (i === from ? Math.min(PLAYERS[i].all, n + 1) : n)));
     const arrive = () => {
@@ -98,7 +100,7 @@ export function ChestDemo() {
     coin.animate(path, { ...FLIGHT, fill: "forwards" }).onfinish = () => { coin.remove(); arrive(); };
   }
 
-  return html`<section class="demo" aria-labelledby="exemple">
+  return html`<section class="demo" data-opened=${opened} aria-labelledby="exemple">
     <div class="demo-head">
       <div class="demo-intro">
         <h2 id="exemple">Un exemple, en direct</h2>

@@ -11,6 +11,8 @@ import { ScreensOverlay } from "./overlay.js";
 import { SharingBanner } from "./screens.js";
 import { GuidesPage, guideLink } from "./guides.js";
 import { Welcome } from "./welcome.js";
+import { Tour, openTour } from "./tour.js";
+import { ExampleRoom } from "./guide-room.js";
 import { Sea } from "./sea.js";
 import { FishingMode } from "./fishing.js";
 import { Compass } from "./art.js";
@@ -541,6 +543,7 @@ const NAV_ICONS = {
   installer: "M12 4v11M7 10l5 5 5-5M4 20h16",
   rooms: "M9 11.5a3.5 3.5 0 1 0 0-7 3.5 3.5 0 0 0 0 7zM2.5 20c.8-3.6 3.4-5.5 6.5-5.5s5.7 1.9 6.5 5.5M17 11.5a2.5 2.5 0 1 0 0-5M17 14.5c2.4 0 4 1.5 4.5 4",
   tracker: "M3 6l6-2 6 2 6-2v14l-6 2-6-2-6 2zM9 4v14M15 6v14",
+  tour: "M12 21a9 9 0 1 0 0-18 9 9 0 0 0 0 18zM15.5 8.5l-2 5-5 2 2-5z",
   fishing: "M2.5 12c2.6-3.6 7-5.4 10.6-3.5 1.5.8 2.6 2 3.3 3.5-.7 1.5-1.8 2.7-3.3 3.5-3.6 1.9-8 .1-10.6-3.5zM16.4 12l5.1-4v8zM8.5 11.5v.01",
 };
 const NavIcon = ({ name }) => html`<svg class="nav-icon" viewBox="0 0 24 24" aria-hidden="true"><path d=${NAV_ICONS[name]} /></svg>`;
@@ -587,7 +590,7 @@ function Sidebar({ page, advanced, setAdvanced, docLanguage, setDocLanguage, the
     ["editor", "#/editeur", "Éditeur", page === "editor"],
     ["installer", "#/installer", "Installer un jeu", page === "installer"],
     ...(roomsEnabled() ? [
-      ["rooms", "#/rooms", "Rooms", page === "rooms" || page === "room"],
+      ["rooms", "#/rooms", "Rooms", ["rooms", "room", "example"].includes(page)],
       ["tracker", "#/tracker", "Trackers", page === "tracker"],
     ] : []),
   ];
@@ -601,6 +604,8 @@ function Sidebar({ page, advanced, setAdvanced, docLanguage, setDocLanguage, the
       <nav class="site-nav" aria-label="Principale">${links.map(([id, href, label, active]) => html`<a href=${href}
         class=${active ? "active" : ""} aria-current=${active ? "page" : undefined}><${NavIcon} name=${id} />${label}</a>`)}
       </nav>
+      <button type="button" class="side-fishing side-tour" title="Le site expliqué pas à pas, chapitre par chapitre"
+        onClick=${() => { setOpen(false); setFishing(false); openTour(); }}><${NavIcon} name="tour" />Visite guidée</button>
       <button type="button" class=${`side-fishing ${fishing ? "active" : ""}`} title="Petit jeu d'attente sur la mer, pendant qu'on est bloqué"
         onClick=${() => { setOpen(false); setFishing(!fishing); }}><${NavIcon} name="fishing" />${fishing ? "Dérouler la carte" : "Aller pêcher"}</button>
       <details class="side-settings">
@@ -633,7 +638,7 @@ function Sidebar({ page, advanced, setAdvanced, docLanguage, setDocLanguage, the
 }
 
 // Adresse de la page : #/ (accueil : ce qu'est Archipelago), #/editeur (éditeur), #/installer?game=… (guide
-// d'installation), #/rooms, #/room/CODE. Les liens personnels
+// d'installation), #/rooms, #/rooms/exemple (room fictive à manipuler, guide-room.js), #/room/CODE. Les liens personnels
 // (#/room/CODE/p/JETON, #/room/CODE/h/JETON) sont mémorisés puis retirés de l'adresse.
 // #/overlay/CODE/CLÉ?max=…&console=…&objets=… : écrans des joueurs et messages de la partie pour OBS,
 // page à part (ni en-tête ni pied de page).
@@ -642,6 +647,7 @@ function readRoute() {
   const [path, query = ""] = location.hash.replace(/^#\/?/, "").split("?");
   const parts = path.split("/").filter(Boolean);
   if (parts[0] === "editeur") return { page: "editor" };
+  if (parts[0] === "rooms" && parts[1] === "exemple") return { page: "example" };
   if (parts[0] === "rooms") return { page: "rooms" };
   if (parts[0] === "installer") return { page: "installer", game: new URLSearchParams(query).get("game") || "" };
   if (parts[0] === "tracker") return { page: "tracker", params: Object.fromEntries(new URLSearchParams(query)) };
@@ -719,6 +725,8 @@ function App() {
     else document.documentElement.dataset.theme = theme;
   }, [theme]);
 
+  const createYaml = (game) => setFile({ name: null, original: null, docs: [{ source: 0, js: newDocument(index, game), original: {}, dirty: [] }] });
+
   let body;
   if (error) body = html`<main class="home"><div class="notice error">Impossible de charger la liste des jeux : ${error}</div></main>`;
   else if (!index) body = html`<main class="home"><p class="hint center">Chargement…</p></main>`;
@@ -726,9 +734,11 @@ function App() {
     body = html`<${Editor} index=${index} file=${file} setFile=${setFile} advanced=${advanced} onClose=${() => setFile(null)} onSend=${sendToRoom} />`;
   } else if (route.page === "installer") {
     body = html`<${GuidesPage} key=${route.game} index=${index} game=${route.game}
-      onCreate=${(game) => setFile({ name: null, original: null, docs: [{ source: 0, js: newDocument(index, game), original: {}, dirty: [] }] })} />`;
+      onCreate=${createYaml} />`;
   } else if (route.page === "rooms") {
     body = html`<${RoomsHome} />`;
+  } else if (route.page === "example") {
+    body = html`<${ExampleRoom} />`;
   } else if (route.page === "tracker") {
     body = html`<${TrackerRoute} key=${location.hash} params=${route.params} />`;
   } else if (route.page === "room") {
@@ -736,7 +746,7 @@ function App() {
       onCreate=${(game, name, playerId) => createForRoom(route.code, game, name, playerId)} onEdit=${(slot) => openFromRoom(route.code, slot)} />`;
   } else if (route.page === "editor") {
     body = html`<${EditorHome} index=${index} onOpen=${setFile}
-      onCreate=${(game) => setFile({ name: null, original: null, docs: [{ source: 0, js: newDocument(index, game), original: {}, dirty: [] }] })} />`;
+      onCreate=${createYaml} />`;
   } else {
     body = html`<${Welcome} index=${index} />`;
   }
@@ -750,7 +760,8 @@ function App() {
       <${SharingBanner} code=${route.page === "room" ? route.code : null} />${body}<${Footer} />
     </div></div>
   </div>
-  ${fishing && html`<${FishingMode} onClose=${() => setFishing(false)} />`}`;
+  ${fishing && html`<${FishingMode} onClose=${() => setFishing(false)} />`}
+  ${index && html`<${Tour} hidden=${fishing} page=${route.page} file=${file} createYaml=${createYaml} closeFile=${() => setFile(null)} />`}`;
 }
 
 function Footer() {

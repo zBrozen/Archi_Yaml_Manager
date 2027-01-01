@@ -52,6 +52,9 @@ sans éditer le code à la main.
 - **Trackers** : les packs [PopTracker](https://github.com/black-sliver/PopTracker) des jeux s'ouvrent
   directement dans le site (objets, cartes, lieux accessibles), et la logique du jeu donne les lieux en logique,
   comme Universal Tracker, pour tous les jeux. Le tout suit la partie en direct. Voir la section « Trackers ».
+- **Visite guidée** (bouton « Visite guidée » du menu, `site/js/tour.js`) : six chapitres courts qui éclairent chaque
+  élément et disent quoi en faire, avec « Montre-moi » pour voir le geste. On la met en pause ou on la quitte quand on
+  veut. Une **room d'exemple** (`#/rooms/exemple`) montre une partie fictive, de l'invitation aux objets reçus.
 - **Pêche au large** (bouton « Aller pêcher » du menu, `site/js/fishing.js`) : un petit jeu d'attente pour un joueur
   bloqué. La feuille se roule et laisse la mer. Chaque poisson porte une carte : un check de la room ouverte (sinon
   d'une partie de démonstration, avec des cartes fictives). Son espèce et son étiquette disent la rareté de l'objet

@@ -4,6 +4,7 @@ import { html } from "../vendor/preact-htm.js";
 import { roomsEnabled } from "./rooms-api.js";
 import { Compass } from "./art.js";
 import { ChestDemo } from "./demo.js";
+import { openTour } from "./tour.js";
 
 const AP_SITE = "https://archipelago.gg";
 
@@ -54,6 +55,7 @@ export function Welcome({ index }) {
         <a class="button" href="#/editeur">Préparer mon YAML</a>
         ${roomsEnabled() && html`<a class="button ghost" href="#/rooms">Jouer avec des amis</a>`}
         <a class="button ghost" href="#/installer">Installer un jeu</a>
+        <button type="button" class="ghost" onClick=${openTour}>Visite guidée</button>
       </div>
     </section>
 
