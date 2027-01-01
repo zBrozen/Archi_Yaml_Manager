@@ -28,8 +28,9 @@
   d'un élément de la vraie page, bulle, et « Montre-moi » qui fait le geste. Toujours facultative : jamais lancée d'office
   (invitation à la première visite de l'accueil seulement), pause par Échap, reprise (`localStorage` `tour`). Les étapes visent
   des classes CSS : si un élément visé est renommé ou déplacé, mettre à jour `tour-steps.js`. Les chapitres sur les rooms
-  utilisent la room d'exemple (`#/rooms/exemple`, `guide-room.js`), fictive et sans aucun appel au service : si la vraie
-  page change de textes ou d'étapes, la suivre.
+  (et les photos des cartes, onglet Écrans) utilisent la room d'exemple (`#/rooms/exemple`, `guide-room.js`), fictive et sans aucun appel au service : si la vraie
+  page change de textes ou d'étapes, la suivre. Chapitre « Aller pêcher » : étapes `fishing: true`, seules affichées pendant la
+  pêche ; « Montre-moi » y joue une vraie prise en lisant le libellé du bouton de la ligne (`catchFish`).
 - DA « Carte de l'Archipel » (`styles.css`) : pages sur une feuille de parchemin (`.sheet`, `--bg`), cartes en feuillets
   (`--surface`), menu en planche de bois (`--wood*`), titres en Grenze Gotisch, texte en Lexend. Jour = clair, nuit =
   sombre (parchemin à la lanterne). Fond : la mer en canvas (`sea.js`, îles dans les marges libres autour de `.sheet`,

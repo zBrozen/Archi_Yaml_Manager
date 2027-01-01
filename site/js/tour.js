@@ -23,6 +23,7 @@ const chapterOf = (id) => CHAPTERS.find((c) => c.id === id);
 export const openTour = () => window.dispatchEvent(new Event("tour:open"));
 export const startTour = (id) => window.dispatchEvent(new CustomEvent("tour:start", { detail: id }));
 
+const atSea = () => document.documentElement.classList.contains("fishing-open");
 const visible = (node) => !!node && node.getClientRects().length > 0;
 function findTarget(step) {
   for (const selector of [].concat(step.target || [])) {
@@ -37,12 +38,13 @@ function topEdge(target) {
   const side = document.querySelector(".side-top"), bar = document.querySelector(".toolbar");
   let top = 0;
   if (narrow() && side && !target?.closest(".site-side")) top = Math.max(0, side.getBoundingClientRect().bottom);
-  if (bar && !bar.contains(target) && getComputedStyle(bar).position === "sticky") top = Math.max(top, bar.getBoundingClientRect().height);
+  if (bar && !atSea() && !bar.contains(target) && getComputedStyle(bar).position === "sticky") top = Math.max(top, bar.getBoundingClientRect().height);
   return top;
 }
 
 // Amène l'élément à l'écran en gardant la place de la bulle à côté.
 function bringIntoView(target, bubble) {
+  if (atSea()) return; // la page est roulée, rien à faire défiler
   if (target.closest(".site-side")) { target.scrollIntoView({ block: "nearest" }); return; }
   const r = target.getBoundingClientRect(), head = topEdge(target) + GAP + PAD, room = innerHeight - head;
   if (target.closest(".toolbar") && r.top >= 0 && r.bottom < innerHeight) return;
@@ -52,8 +54,17 @@ function bringIntoView(target, bubble) {
 }
 
 // Zone éclairée et place de la bulle. Élément plus grand que l'écran : sa partie haute est éclairée, la bulle dessous.
-function layout(target, bubble) {
+function layout(target, bubble, step) {
   const w = document.documentElement.clientWidth, h = innerHeight, bw = bubble.offsetWidth, bh = bubble.offsetHeight;
+  // Pêche : toute la mer est éclairée, la bulle se range à droite, au-dessus du bouton de la ligne, ou sur le tableau de bord en écran étroit.
+  if (step.sea) {
+    const hud = document.querySelector(".fishing-hud")?.getBoundingClientRect(), bar = document.querySelector(".fishing-actions")?.getBoundingClientRect();
+    const side = document.querySelector(".site-side").getBoundingClientRect();
+    if (hud && bar) {
+      const hole = { l: narrow() ? 2 : side.right + 2, t: hud.bottom + 4, r: w - 2, b: h - 2 };
+      return { hole, left: w - bw - GAP, top: narrow() ? side.bottom + GAP : bar.top - bh - GAP };
+    }
+  }
   const center = { left: (w - bw) / 2, top: Math.max(GAP, (h - bh) / 2) };
   if (!target) return { hole: null, ...center };
   const r = target.getBoundingClientRect(), min = topEdge(target) + 2;
@@ -76,16 +87,16 @@ const holePath = ({ l, t, r, b }) => {
   return `M${l + c} ${t}H${r - c}A${c} ${c} 0 0 1 ${r} ${t + c}V${b - c}A${c} ${c} 0 0 1 ${r - c} ${b}H${l + c}A${c} ${c} 0 0 1 ${l} ${b - c}V${t + c}A${c} ${c} 0 0 1 ${l + c} ${t}Z`;
 };
 
-export function Tour({ hidden, page, file, createYaml, closeFile }) {
+export function Tour({ fishing, setFishing, page, file, createYaml, closeFile }) {
   const [saved, setSaved] = useSetting("tour", NONE);
   // null : rien d'ouvert ; menu : sommaire ; run, pause, end : chapitre `id`, étape `i`.
   const [view, setView] = useState(null);
   const ctx = useRef(null);
-  ctx.current = { file, createYaml, closeFile, saved, view };
+  ctx.current = { fishing, setFishing, file, createYaml, closeFile, saved, view };
 
   const save = (patch) => setSaved({ ...ctx.current.saved, ...patch });
   // Changer de page ou refermer le YAML ferait perdre des modifications : on demande avant.
-  const mayLeave = (step) => step.editor || !isDirty(ctx.current.file)
+  const mayLeave = (step) => step.editor || step.fishing || !isDirty(ctx.current.file)
     || confirm("Votre YAML a des modifications non téléchargées : elles seront perdues si la visite continue. Continuer ?");
 
   const go = (id, i) => {
@@ -116,7 +127,8 @@ export function Tour({ hidden, page, file, createYaml, closeFile }) {
     return () => { window.removeEventListener("tour:open", open); window.removeEventListener("tour:start", begin); };
   }, []);
 
-  if (hidden) return null; // pêche au large : la visite attend le retour de la page
+  // Pêche au large : la visite attend le retour de la page, sauf le chapitre qui en parle.
+  if (fishing && !(["run", "pause"].includes(view?.mode) && chapterOf(view.id).steps.some((s) => s.fishing))) return null;
   if (view?.mode === "menu") {
     return html`<${TourMenu} page=${page} saved=${saved} onStart=${start} onClose=${() => { save({ invited: true }); setView(null); }} />`;
   }
@@ -180,7 +192,7 @@ function TourMenu({ page, saved, onStart, onClose }) {
   return html`<${Dialog} label="Visite guidée" onClose=${onClose}>
     <div class="row full"><h2 class="grow">Visite guidée</h2>
       <button type="button" class="ghost small" onClick=${onClose}>Fermer</button></div>
-    <p>Prenez seulement ce qui vous intéresse, dans l'ordre que vous voulez.
+    <p>Faites les chapitres dans l'ordre que vous voulez.
       ${count > 0 && html` <span class="hint">${count} / ${CHAPTERS.length} chapitres vus.</span>`}</p>
     <ol class="tour-chapters">${CHAPTERS.map((c) => {
       const done = saved.done[c.id], at = saved.at[c.id] || 0;
@@ -202,7 +214,7 @@ function ChapterEnd({ chapter, next, onStart, onMenu, onClose }) {
     <div class="tour-end">
       <${Compass} class="tour-compass" />
       <h2>${next ? "Chapitre terminé" : "Visite terminée"}</h2>
-      <p>${next ? html`« ${chapter.title} » n'a plus de secret pour vous.` : "Vous avez fait le tour du site. Bon voyage !"}
+      <p>${next ? html`Vous avez terminé « ${chapter.title} ».` : "Vous avez vu tous les chapitres."}
         ${" "}La visite reste disponible dans le menu.</p>
       <div class="row">
         ${next && html`<button type="button" onClick=${() => onStart(next.id)}>Suite : ${next.title}</button>`}
@@ -224,7 +236,8 @@ function Step({ chapter, i, ctx, go, onPause, onQuit }) {
   live.current = { go, onPause, step, i };
 
   // Une étape est en place quand sa page est ouverte (et qu'aucun YAML ne la recouvre), ou que l'éditeur est ouvert.
-  const inPlace = (s) => (s.editor ? !!ctx.current.file : !ctx.current.file && pageOf() === s.page);
+  const inPlace = (s) => (s.fishing ? ctx.current.fishing : ctx.current.fishing ? false
+    : s.editor ? !!ctx.current.file : !ctx.current.file && pageOf() === s.page);
 
   useEffect(() => {
     let alive = true, frame = 0, settled = false, target = null, foundAt = 0, placedAt = 0, offset = 0, isDone = false, isLost = false, focused = false;
@@ -233,12 +246,15 @@ function Step({ chapter, i, ctx, go, onPause, onQuit }) {
     setLost(false);
 
     (async () => {
-      if (!inPlace(step)) {
+      if (step.fishing) {
+        if (!ctx.current.fishing) ctx.current.setFishing(true);
+      } else if (!inPlace(step)) {
+        ctx.current.setFishing(false);
         const wanted = step.editor ? "#/editeur" : step.page;
         if (pageOf() !== wanted) {
           location.hash = wanted;
           await sleep(60); // le changement d'adresse referme le YAML ouvert : on n'en crée un qu'après
-        } else if (!step.editor) ctx.current.closeFile();
+        } else if (!step.editor && ctx.current.file) ctx.current.closeFile();
         if (alive && step.editor && !ctx.current.file) ctx.current.createYaml("A Short Hike");
       }
     })();
@@ -265,7 +281,8 @@ function Step({ chapter, i, ctx, go, onPause, onQuit }) {
         }
         offset = y;
       }
-      const place = layout(target, bubble.current);
+      if (step.sea) foundAt ||= now;
+      const place = layout(target, bubble.current, step);
       const t = reduced() || !from ? 1 : Math.min(1, (now - (foundAt || now)) / MOVE), ease = 1 - (1 - t) ** 3;
       let hole = place.hole;
       if (hole && t < 1) hole = Object.fromEntries(Object.entries(hole).map(([k, v]) => [k, from[k] + (v - from[k]) * ease]));
@@ -280,24 +297,30 @@ function Step({ chapter, i, ctx, go, onPause, onQuit }) {
       lastHole.current = hole;
       if (!!place.lost !== isLost) { isLost = !!place.lost; setLost(isLost); }
       // Laisse à la page le temps de se dessiner avant de juger si c'est fait.
-      const nowDone = !!step.done && now - placedAt > 150 && step.done();
-      if (nowDone !== isDone) { isDone = nowDone; setDone(nowDone); }
+      const nowDone = isDone || (!!step.done && now - placedAt > 150 && step.done());
+      if (nowDone !== isDone) {
+        isDone = nowDone;
+        setDone(nowDone);
+        // Le résultat agrandit souvent l'élément : on le recadre une fois affiché.
+        setTimeout(() => { if (alive && target?.isConnected) bringIntoView(target, bubble.current); }, 250);
+      }
       if (nowDone && step.auto) live.current.go(i + 1);
     };
     frame = requestAnimationFrame(draw);
-    return () => { alive = false; cancelAnimationFrame(frame); };
+    return () => { alive = false; cancelAnimationFrame(frame); if (settled) step.leave?.(); };
   }, [chapter.id, i]);
 
   useEffect(() => {
     const onKey = (e) => {
       if (e.defaultPrevented || document.querySelector(".modal")) return;
-      if (e.key === "Escape") { e.preventDefault(); live.current.onPause(); return; }
+      if (e.key === "Escape") { e.preventDefault(); e.stopPropagation(); live.current.onPause(); return; }
       if (e.ctrlKey || e.metaKey || e.altKey || !bubble.current?.contains(document.activeElement)) return;
+      if (e.key.startsWith("Arrow")) e.stopPropagation(); // à la pêche, les flèches visent
       if (e.key === "ArrowRight") live.current.go(live.current.i + 1);
       if (e.key === "ArrowLeft" && live.current.i > 0 && !live.current.step.noBack) live.current.go(live.current.i - 1);
     };
-    document.addEventListener("keydown", onKey);
-    return () => document.removeEventListener("keydown", onKey);
+    window.addEventListener("keydown", onKey, true); // avant les raccourcis de la page
+    return () => window.removeEventListener("keydown", onKey, true);
   }, []);
 
   // Marge en bas de page (styles.css), pour pouvoir remonter le dernier élément au-dessus de la bulle.
@@ -323,7 +346,8 @@ function Step({ chapter, i, ctx, go, onPause, onQuit }) {
         { duration: calm ? 300 : 750, easing: "cubic-bezier(0.45, 0, 0.2, 1)", fill: "forwards" }).finished;
       hand.classList.add("press");
       await sleep(220);
-      if (live.current.step === step) (act || ((n) => n.click()))(node, ctx.current);
+      const wanted = () => live.current.step === step && !!bubble.current;
+      if (wanted()) await (act || ((n) => n.click()))(node, ctx.current, wanted);
       await sleep(260);
     } finally {
       if (cursor.current) { cursor.current.classList.remove("press"); cursor.current.style.opacity = 0; }

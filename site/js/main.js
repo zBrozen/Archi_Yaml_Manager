@@ -761,7 +761,7 @@ function App() {
     </div></div>
   </div>
   ${fishing && html`<${FishingMode} onClose=${() => setFishing(false)} />`}
-  ${index && html`<${Tour} hidden=${fishing} page=${route.page} file=${file} createYaml=${createYaml} closeFile=${() => setFile(null)} />`}`;
+  ${index && html`<${Tour} fishing=${fishing} setFishing=${setFishing} page=${route.page} file=${file} createYaml=${createYaml} closeFile=${() => setFile(null)} />`}`;
 }
 
 function Footer() {
