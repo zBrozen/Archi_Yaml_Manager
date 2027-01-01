@@ -549,12 +549,20 @@ mise à jour collecte les objets reçus et demande à Archipelago les lieux atte
 - **Limites** : jeux dont le monde demande un module natif absent de Pyodide ; cartes d'Universal Tracker
   (intégration aux packs PopTracker) et entrées découvertes en cours de partie non gérées.
 
-## Mise en ligne (GitHub Pages)
+## Mise en ligne (GitHub Pages et Cloudflare)
 
 1. Dans le dépôt GitHub : **Settings → Pages → Build and deployment → Source : GitHub Actions**.
 2. Poussez sur `main` : le workflow « Publier le site » met en ligne le dossier `site/`.
 
 L'adresse est `https://<utilisateur>.github.io/<dépôt>/`.
+
+Le même workflow publie aussi le site sur Cloudflare (fichiers statiques, [`hosting/wrangler.toml`](hosting/wrangler.toml)),
+à l'adresse <https://archi.brozen.fr>. Il utilise les secrets `CLOUDFLARE_API_TOKEN` et `CLOUDFLARE_ACCOUNT_ID` du service
+des rooms ; le jeton doit aussi avoir accès à la zone du domaine (*Zone → Workers Routes → Edit* sur `brozen.fr`).
+Cloudflare crée l'enregistrement DNS et le certificat.
+
+Les deux adresses ne partagent pas ce que le navigateur garde (YAML, favoris, pêche, accès aux rooms) : ne pas
+rediriger l'ancienne vers la nouvelle sans prévoir la reprise de ces données.
 
 ## Travailler en local
 

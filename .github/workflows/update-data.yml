@@ -242,6 +242,7 @@ jobs:
     needs: [sync, commit]
     if: always() && (needs.sync.outputs.changed == 'true' || needs.commit.outputs.changed == 'true')
     uses: ./.github/workflows/deploy.yml
+    secrets: inherit # jeton Cloudflare
     permissions:
       contents: read
       pages: write

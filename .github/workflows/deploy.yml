@@ -1,4 +1,5 @@
-# Publie le dossier site/ sur GitHub Pages.
+# Publie le dossier site/ sur GitHub Pages et sur Cloudflare (hosting/wrangler.toml).
+# Cloudflare : mêmes secrets que deploy-worker.yml ; sans eux, seul GitHub Pages est publié.
 name: Publier le site
 
 on:
@@ -6,6 +7,7 @@ on:
     branches: [main]
     paths:
       - "site/**"
+      - "hosting/**"
       - ".github/workflows/deploy.yml"
   workflow_dispatch:
   workflow_call:
@@ -22,6 +24,8 @@ concurrency:
 jobs:
   deploy:
     runs-on: ubuntu-latest
+    env:
+      CLOUDFLARE: ${{ secrets.CLOUDFLARE_API_TOKEN != '' && secrets.CLOUDFLARE_ACCOUNT_ID != '' }}
     environment:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url || steps.retry.outputs.page_url }}
@@ -72,3 +76,13 @@ jobs:
         uses: actions/deploy-pages@v4
         with:
           artifact_name: github-pages-${{ github.run_attempt }}
+
+      # Même si GitHub Pages a échoué : les deux publications sont indépendantes.
+      - name: Publier sur Cloudflare
+        if: ${{ !cancelled() && env.CLOUDFLARE == 'true' }}
+        uses: cloudflare/wrangler-action@v3
+        with:
+          apiToken: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          accountId: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+          workingDirectory: hosting
+          command: deploy
