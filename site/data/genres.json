@@ -202,10 +202,10 @@
    "wikidata": "Q16267613",
    "checked": "2026-11-03"
   },
-  "Another Crabs Treasure": {
+  "Another Crab's Treasure": {
    "genres": [],
-   "wikidata": null,
-   "checked": "2026-12-04"
+   "wikidata": "Q111968487",
+   "checked": "2027-01-02"
   },
   "An Untitled Story": {
    "genres": [
@@ -509,6 +509,11 @@
    "wikidata": null,
    "checked": "2026-12-04"
   },
+  "blinx": {
+   "genres": [],
+   "wikidata": null,
+   "checked": "2027-01-02"
+  },
   "Blockupelago": {
    "genres": [],
    "wikidata": null,
@@ -786,6 +791,11 @@
    "genres": [],
    "wikidata": null,
    "checked": "2026-12-04"
+  },
+  "Celeste: Strawberry Jam": {
+   "genres": [],
+   "wikidata": null,
+   "checked": "2027-01-02"
   },
   "Chained Echoes": {
    "genres": [
@@ -1454,6 +1464,11 @@
    "wikidata": "Q1198580",
    "checked": "2026-11-16"
   },
+  "Dr. Robotnik's Ring Racers": {
+   "genres": [],
+   "wikidata": "Q133521942",
+   "checked": "2027-01-02"
+  },
   "DuckGame": {
    "genres": [],
    "wikidata": null,
@@ -1681,6 +1696,13 @@
    ],
    "wikidata": "Q1249187",
    "checked": "2026-11-03"
+  },
+  "Final Fantasy Resonance": {
+   "genres": [
+    "rpg"
+   ],
+   "wikidata": "Q140139957",
+   "checked": "2027-01-02"
   },
   "Final Fantasy Tactics Ivalice Island": {
    "genres": [],
@@ -2262,6 +2284,13 @@
    "wikidata": "Q109051201",
    "checked": "2026-11-03"
   },
+  "Interactive Buddy": {
+   "genres": [
+    "simulation"
+   ],
+   "wikidata": "Q130219625",
+   "checked": "2027-01-02"
+  },
   "Into the Breach": {
    "genres": [
     "strategie"
@@ -2489,6 +2518,14 @@
    ],
    "wikidata": "Q119853219",
    "checked": "2026-11-03"
+  },
+  "La-Mulana": {
+   "genres": [
+    "plateforme",
+    "metroidvania"
+   ],
+   "wikidata": "Q3206240",
+   "checked": "2027-01-02"
   },
   "La-Mulana 2": {
    "genres": [
@@ -3080,11 +3117,6 @@
    "wikidata": null,
    "checked": "2026-12-04"
   },
-  "MONOMOON": {
-   "genres": [],
-   "wikidata": "Q142305407",
-   "checked": "2026-11-29"
-  },
   "Monster Hunter Freedom Unite": {
    "genres": [
     "action",
@@ -3499,6 +3531,13 @@
    "wikidata": "Q121141865",
    "checked": "2026-11-03"
   },
+  "Parkitect": {
+   "genres": [
+    "simulation"
+   ],
+   "wikidata": "Q21850283",
+   "checked": "2027-01-02"
+  },
   "Path of Exile": {
    "genres": [
     "action",
@@ -3554,6 +3593,13 @@
    "genres": [],
    "wikidata": null,
    "checked": "2026-12-26"
+  },
+  "PGA TOUR 2K23": {
+   "genres": [
+    "sport"
+   ],
+   "wikidata": "Q113687336",
+   "checked": "2027-01-02"
   },
   "Phantasy Star II": {
    "genres": [
@@ -3800,6 +3846,13 @@
    "genres": [],
    "wikidata": null,
    "checked": "2026-12-17"
+  },
+  "Pronoun Palace": {
+   "genres": [
+    "roguelike"
+   ],
+   "wikidata": "Q140135016",
+   "checked": "2027-01-02"
   },
   "Pseudoregalia": {
    "genres": [
@@ -5709,6 +5762,18 @@
    "genres": [],
    "wikidata": null,
    "checked": "2026-12-04"
+  },
+  "Wild Arms": {
+   "genres": [
+    "rpg"
+   ],
+   "wikidata": "Q2164524",
+   "checked": "2027-01-02"
+  },
+  "Wildfrost Zoomlin": {
+   "genres": [],
+   "wikidata": null,
+   "checked": "2027-01-02"
   },
   "Witchspring R": {
    "genres": [
