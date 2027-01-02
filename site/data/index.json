@@ -1,6 +1,6 @@
 {
  "ap_version": "0.6.8",
- "generated_at": "2027-01-01T22:06:33+00:00",
+ "generated_at": "2027-01-02T12:06:22+00:00",
  "games": [
   {
    "game": "'Weird Al' Yankovic Discography",
@@ -1288,7 +1288,7 @@
    "file": "games/c-c-reloaded.json",
    "source": "custom",
    "apworld": "cnc_reloaded.apworld",
-   "world_version": "3.0.0",
+   "world_version": "3.1.0",
    "guides": "guides/c-c-reloaded.json",
    "sheet": {
     "game": "C&C Reloaded",
@@ -1421,7 +1421,7 @@
    "file": "games/casualties-unknown.json",
    "source": "custom",
    "apworld": "casualtiesunknown.apworld",
-   "world_version": "0.14.1",
+   "world_version": "0.14.2",
    "guides": "guides/casualties-unknown.json",
    "sheet": {
     "game": "Casualties: Unknown (Scav Prototype Demo)",
@@ -2194,7 +2194,7 @@
    "file": "games/dark-souls-remastered.json",
    "source": "custom",
    "apworld": "dsr.apworld",
-   "world_version": "0.3.3",
+   "world_version": "0.3.4",
    "guides": "guides/dark-souls-remastered.json",
    "sheet": {
     "game": "Dark Souls Remastered",
@@ -2492,7 +2492,7 @@
    "file": "games/donkey-kong-64.json",
    "source": "custom",
    "apworld": "dk64.apworld",
-   "world_version": "2.0.13",
+   "world_version": "2.0.14",
    "guides": "guides/donkey-kong-64.json",
    "sheet": {
     "game": "Donkey Kong 64",
@@ -4231,7 +4231,7 @@
    "file": "games/hyrule-warriors-age-of-calamity.json",
    "source": "custom",
    "apworld": "hyrule_warriors_aoc.apworld",
-   "world_version": "0.9.106",
+   "world_version": "0.9.107",
    "guides": "guides/hyrule-warriors-age-of-calamity.json",
    "sheet": {
     "game": "Hyrule Warriors: Age of Calamity",
@@ -5572,7 +5572,7 @@
    "file": "games/mental-omega.json",
    "source": "custom",
    "apworld": "mental_omega.apworld",
-   "world_version": "1.57.0",
+   "world_version": "1.58.0",
    "guides": "guides/mental-omega.json",
    "sheet": {
     "game": "Command & Conquer: Mental Omega",
@@ -7464,7 +7464,7 @@
    "file": "games/ratchet-and-clank-3.json",
    "source": "custom",
    "apworld": "rac3.apworld",
-   "world_version": "0.8.3",
+   "world_version": "0.8.4",
    "guides": "guides/ratchet-and-clank-3.json",
    "sheet": {
     "game": "Ratchet & Clank 3: Up Your Arsenal",
@@ -8323,7 +8323,7 @@
    "file": "games/slime-rancher-2.json",
    "source": "custom",
    "apworld": "slime_rancher_2.apworld",
-   "world_version": "0.18.0",
+   "world_version": "0.18.1",
    "guides": "guides/slime-rancher-2.json",
    "sheet": {
     "game": "Slime Rancher 2",
@@ -11012,7 +11012,7 @@
    "file": "games/yarg.json",
    "source": "custom",
    "apworld": "yarg.apworld",
-   "world_version": "1.4.0",
+   "world_version": "1.5.0",
    "guides": "guides/yarg.json",
    "sheet": {
     "game": "Yet Another Rhythm Game (YARG)",
@@ -11389,7 +11389,7 @@
   "pokemon_hgss": "worlds.Files.ImproperlyConfiguredAutoPatchError: Two auto patch containers are using the same file extension: <class 'worlds.pokemon_hgss.rom.PokemonHeartgoldPatch'>, <class 'output_patch.HeartGoldProcedurePatch'>",
   "pokemon_xy": "ModuleNotFoundError: No module named 'worlds.pokemon_xy'",
   "postal2": "AssertionError: Choice option 'random' cannot be manually assigned.",
-  "Salt and Sanctuary": "Did not load /tmp/tmpskuf7idl/tmpq3z28mo9/custom_worlds/salt_and_sanctuary.apworld as its maximum core version Version(major=0, minor=6, build=6) is lower than current core version Version(major=0, minor=6, build=8).",
+  "Salt and Sanctuary": "Did not load /tmp/tmp6lrb9206/tmpotv9zoew/custom_worlds/salt_and_sanctuary.apworld as its maximum core version Version(major=0, minor=6, build=6) is lower than current core version Version(major=0, minor=6, build=8).",
   "scooby_doo_unmasked": "AssertionError: Choice option 'random' cannot be manually assigned.",
   "smash64": "AssertionError: Choice option 'random' cannot be manually assigned.",
   "spyro_seasonofice": "ModuleNotFoundError: No module named 'worlds.spyro_seasonofice'",

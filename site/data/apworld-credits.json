@@ -2458,7 +2458,7 @@
  },
  {
   "game": "Casualties: Unknown",
-  "version": "0.14.1",
+  "version": "0.14.2",
   "authors": [
    "Nichologeam"
   ],
@@ -2473,8 +2473,8 @@
    "pr_status": "Not PRing",
    "adult": true
   },
-  "download": "https://github.com/Nichologeam/CUAP/releases/download/v0.14.1/casualtiesunknown.apworld",
-  "release": "https://github.com/Nichologeam/CUAP/releases/tag/v0.14.1",
+  "download": "https://github.com/Nichologeam/CUAP/releases/download/v0.14.2/casualtiesunknown.apworld",
+  "release": "https://github.com/Nichologeam/CUAP/releases/tag/v0.14.2",
   "links": [
    "https://github.com/Nichologeam/CUAP/releases/"
   ]
@@ -2550,7 +2550,7 @@
  },
  {
   "game": "C&C Reloaded",
-  "version": "3.0.0",
+  "version": "3.1.0",
   "authors": [
    "C&C Reloaded Randomizer contributors"
   ],
@@ -2566,8 +2566,8 @@
    "stability": "Unstable",
    "pr_status": "Not PRing"
   },
-  "download": "https://github.com/Heinki/Reloaded-Randomizer/releases/download/V3.0/cnc_reloaded.apworld",
-  "release": "https://github.com/Heinki/Reloaded-Randomizer/releases/tag/V3.0",
+  "download": "https://github.com/Heinki/Reloaded-Randomizer/releases/download/V3.1/cnc_reloaded.apworld",
+  "release": "https://github.com/Heinki/Reloaded-Randomizer/releases/tag/V3.1",
   "links": [
    "https://github.com/Heinki/Reloaded-Randomizer/releases"
   ]
@@ -3791,7 +3791,7 @@
  },
  {
   "game": "Dark Souls Remastered",
-  "version": "0.3.3",
+  "version": "0.3.4",
   "authors": [
    "Noka",
    "ArsonAssassin"
@@ -3809,8 +3809,8 @@
    "pr_status": "Not PRing",
    "platform": "PC"
   },
-  "download": "https://github.com/tathxo/DSAP/releases/download/v0.3.3/dsr.apworld",
-  "release": "https://github.com/tathxo/DSAP/releases/tag/v0.3.3",
+  "download": "https://github.com/tathxo/DSAP/releases/download/v0.3.4/dsr.apworld",
+  "release": "https://github.com/tathxo/DSAP/releases/tag/v0.3.4",
   "links": [
    "https://github.com/tathxo/DSAP/releases"
   ]
@@ -4340,7 +4340,7 @@
  },
  {
   "game": "Donkey Kong 64",
-  "version": "2.0.13",
+  "version": "2.0.14",
   "authors": [
    "2dos",
    "AlmostSeagull",
@@ -4363,8 +4363,8 @@
    "stability": "Stable",
    "platform": "N64"
   },
-  "download": "https://github.com/2dos/DK64-Randomizer-Dev/releases/download/v2.0.13/dk64.apworld",
-  "release": "https://github.com/2dos/DK64-Randomizer-Dev/releases/tag/v2.0.13",
+  "download": "https://github.com/2dos/DK64-Randomizer-Dev/releases/download/v2.0.14/dk64.apworld",
+  "release": "https://github.com/2dos/DK64-Randomizer-Dev/releases/tag/v2.0.14",
   "links": [
    "https://github.com/2dos/DK64-Randomizer-Dev/releases/latest"
   ]
@@ -7382,7 +7382,7 @@
  },
  {
   "game": "Hyrule Warriors Age of Calamity",
-  "version": "0.9.106",
+  "version": "0.9.107",
   "authors": [],
   "file": "hyrule_warriors_aoc.apworld",
   "source": "https://github.com/DrPuffball/aoc-archipelago",
@@ -7397,8 +7397,8 @@
    "platform": "Switch",
    "list": "index"
   },
-  "download": "https://github.com/DrPuffball/aoc-archipelago/releases/download/v0.9.106/hyrule_warriors_aoc.apworld",
-  "release": "https://github.com/DrPuffball/aoc-archipelago/releases/tag/v0.9.106",
+  "download": "https://github.com/DrPuffball/aoc-archipelago/releases/download/v0.9.107/hyrule_warriors_aoc.apworld",
+  "release": "https://github.com/DrPuffball/aoc-archipelago/releases/tag/v0.9.107",
   "links": [
    "https://github.com/DrPuffball/aoc-archipelago/releases"
   ]
@@ -9658,7 +9658,7 @@
  },
  {
   "game": "Mental Omega",
-  "version": "1.57.0",
+  "version": "1.58.0",
   "authors": [
    "Mental Omega Randomizer contributors"
   ],
@@ -9674,8 +9674,8 @@
    "stability": "Unstable",
    "pr_status": "Not PRing"
   },
-  "download": "https://github.com/Heinki/Mental-Omega-Randomizer/releases/download/V1.57/mental_omega.apworld",
-  "release": "https://github.com/Heinki/Mental-Omega-Randomizer/releases/tag/V1.57",
+  "download": "https://github.com/Heinki/Mental-Omega-Randomizer/releases/download/V1.58/mental_omega.apworld",
+  "release": "https://github.com/Heinki/Mental-Omega-Randomizer/releases/tag/V1.58",
   "links": [
    "https://github.com/Heinki/Mental-Omega-Randomizer/releases/latest"
   ]
@@ -13219,8 +13219,8 @@
    "stability": "Stable",
    "platform": "PS2"
   },
-  "download": "https://github.com/Taoshix/Archipelago-RaC3/releases/download/v0.8.3/rac3.apworld",
-  "release": "https://github.com/Taoshix/Archipelago-RaC3/releases/tag/v0.8.3",
+  "download": "https://github.com/Taoshix/Archipelago-RaC3/releases/download/v0.8.4/rac3.apworld",
+  "release": "https://github.com/Taoshix/Archipelago-RaC3/releases/tag/v0.8.4",
   "links": [
    "https://github.com/Taoshix/Archipelago-RaC3/releases/latest"
   ]
@@ -14891,7 +14891,7 @@
  },
  {
   "game": "Slime Rancher 2",
-  "version": "0.18.0",
+  "version": "0.18.1",
   "authors": [
    "Rhelys"
   ],
@@ -14905,8 +14905,8 @@
    "stability": "Stable",
    "platform": "PC"
   },
-  "download": "https://github.com/Rhelys/SlimeRancher2-AP/releases/download/v0.18.0/slime_rancher_2.apworld",
-  "release": "https://github.com/Rhelys/SlimeRancher2-AP/releases/tag/v0.18.0",
+  "download": "https://github.com/Rhelys/SlimeRancher2-AP/releases/download/v0.18.1/slime_rancher_2.apworld",
+  "release": "https://github.com/Rhelys/SlimeRancher2-AP/releases/tag/v0.18.1",
   "links": [
    "https://github.com/Rhelys/SlimeRancher2-AP/releases"
   ]
@@ -19741,7 +19741,7 @@
  },
  {
   "game": "YARG",
-  "version": "1.4.0",
+  "version": "1.5.0",
   "authors": [
    "Energymaster22",
    "thedrummonger"
@@ -19757,8 +19757,8 @@
    "game": "Yet Another Rhythm Game (YARG)",
    "stability": "Unstable"
   },
-  "download": "https://github.com/energymaster22/YARGArchipelago/releases/download/1.4.0/yarg.apworld",
-  "release": "https://github.com/energymaster22/YARGArchipelago/releases/tag/1.4.0",
+  "download": "https://github.com/energymaster22/YARGArchipelago/releases/download/1.5.0/yarg.apworld",
+  "release": "https://github.com/energymaster22/YARGArchipelago/releases/tag/1.5.0",
   "links": [
    "https://github.com/energymaster22/YARGArchipelago/releases/latest"
   ]
